@@ -1,0 +1,36 @@
+{
+ "id": "8eeda18dc1f0e0ac",
+ "categoryId": "latam-history",
+ "title": "Comprendiendo la Historiografía",
+ "subtitle": "El estudio de la escritura y el análisis del pasado humano",
+ "date": "2026-12-08T04:26:53.555Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "La manera en que conocemos y narramos el pasado de la humanidad no es un hecho aislado, sino el resultado de un complejo proceso de estudio y reflexión metodológica. Para adentrarse en este universo, es necesario comprender el significado y el alcance de la disciplina encargada de analizar cómo se ha escrito la historia a lo largo del tiempo.",
+ "sections": [
+  {
+   "title": "El origen y la naturaleza de la historiografía",
+   "body": "El término proviene de palabras griegas que significan literalmente el que escribe o describe la historia. Esta disciplina abarca tanto el arte de escribirla como la ciencia encargada de estudiarla. El debate sobre si predomina su condición artística o científica ha generado importantes discusiones metodológicas entre intelectuales y especialistas a lo largo del tiempo.\n\nMientras que algunos expertos consideran que los productos de esta actividad deben entenderse en plural debido a su naturaleza de relato, la mayoría de los historiadores contemporáneos defienden la necesidad de mantener un carácter científico, o al menos aspirar a él, viendo ambas cualidades como complementarias y no necesariamente incompatibles."
+  },
+  {
+   "title": "Las herramientas y los conceptos relacionados",
+   "body": "Para llevar a cabo el análisis historiográfico se emplean diversas disciplinas agrupadas bajo el nombre de ciencias y técnicas historiográficas. Entre ellas se encuentran la paleografía, que incluye la epigrafía y la papirología, además de la documentación, la sigilografía, la diplomática, la codicología y la numismática, siendo el historiógrafo el especialista dedicado a esta labor.\n\nPara definir el conocimiento del pasado, es útil distinguir entre varios conceptos que a menudo se superponen. Por un lado se encuentra la historia, entendida como los hechos del pasado y sometida al método científico en un nivel comparable al de otras ciencias sociales. Por otro lado se ubica la historiología, término propuesto por José Ortega y Gasset para referirse a la teoría de la historia y al estudio de las leyes y condiciones de la realidad histórica."
+  },
+  {
+   "title": "Filosofía, historicismo y análisis de la escritura histórica",
+   "body": "Es importante separar estos conceptos de la filosofía de la historia, que es la rama filosófica encargada de investigar el posible significado, diseño o finalidad del desarrollo humano. Cuestiones como la existencia de un progreso o si la historia es cíclica o lineal escapan al ámbito de la historiografía propiamente dicha. Asimismo, el historicismo, que subordina el punto de vista filosófico a la historicidad viendo la realidad como producto de un devenir, tampoco aporta de manera sustancial a la comprensión de la ciencia histórica.\n\nUna vez delimitados estos términos, la labor central de la historiografía consiste en analizar la historia escrita y las descripciones del pasado. Esto comprende la revisión de los enfoques narrativos, las interpretaciones, las visiones de mundo, la utilización de fuentes y la metodología de los historiadores, quienes actúan simultáneamente como sujetos y objetos de esta ciencia."
+  }
+ ],
+ "facts": [
+  "El término historiografía proviene de la unión de los conceptos griegos para historia y escribir o describir.",
+  "El filósofo José Ortega y Gasset propuso el término historiología para referirse a la teoría de la historia.",
+  "La paleografía incluye dentro de su campo de estudio a disciplinas como la epigrafía y la papirología."
+ ],
+ "conclusion": "En definitiva, la historiografía representa el estudio crítico de cómo se ha escrito el pasado. Al examinar los métodos, las fuentes y los relatos elaborados por los especialistas, esta disciplina permite comprender mejor no solo los hechos acaecidos, sino también la manera en que la humanidad interpreta su propia trayectoria a través del tiempo.",
+ "sources": [
+  {
+   "name": "Wikipedia: Historiografía (artículo revisado por la comunidad, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Historiograf%C3%ADa"
+  }
+ ]
+}

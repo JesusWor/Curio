@@ -1,0 +1,40 @@
+{
+ "id": "7c0b5a3fc612153a",
+ "categoryId": "events",
+ "title": "El Paleolítico y los Orígenes de la Humanidad",
+ "subtitle": "Un recorrido por la etapa más larga de la existencia humana, su tecnología, clima y creencias.",
+ "eventDate": "Desde hace unos 2,59 millones de años hasta hace unos 12 000 años",
+ "date": "2026-12-08T04:22:39.979Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "El Paleolítico representa el periodo más extenso en la historia de la humanidad, abarcando aproximadamente el noventa y nueve por ciento de la misma. Esta etapa crucial se extiende desde hace millones de años hasta el fin de las últimas fases glaciares y es fundamental para comprender el desarrollo físico y cultural de nuestros ancestros.",
+ "sections": [
+  {
+   "title": "Definición y Periodización Tradicional",
+   "body": "El término Paleolítico fue acuñado en el siglo XIX por el arqueólogo John Lubbock para referirse a la piedra antigua, diferenciándola del periodo posterior conocido como Neolítico. Esta era forma parte de la Edad de Piedra, llamada así porque la creación de utensilios líticos ha permitido a los especialistas caracterizarla frente a la Edad de los Metales.\n\nTradicionalmente, esta etapa se divide en tres periodos principales denominados inferior, medio y superior. No obstante, los expertos señalan que esta periodización solo es válida de forma completa para Europa y las regiones de Asia y África más próximas, mientras que en el resto del mundo aún no existen acuerdos definitivos."
+  },
+  {
+   "title": "Evolución de los Homininos",
+   "body": "El estudio de este periodo se centra en las especies del género Homo que utilizaron herramientas de piedra, dejando fuera a otros ancestros como los australopitecos. Entre los primeros representantes se encuentra el Homo habilis, caracterizado por una capacidad craneal específica y una estatura reducida que vivió en África.\n\nCon el paso del tiempo surgieron diversas especies como Homo erectus, Homo antecessor y Homo neanderthaliensis, cada una con adaptaciones corporales y cerebrales particulares. Finalmente, nuestra propia especie, Homo sapiens, apareció en el continente africano hace aproximadamente doscientos mil años."
+  },
+  {
+   "title": "Cambios Climáticos y Métodos de Estudio",
+   "body": "El clima terrestre ha experimentado numerosas variaciones a lo largo del tiempo, siendo las glaciaciones del periodo Cuaternario las más estudiadas. Antiguamente se creía en largos periodos fríos alternados con etapas templadas estables, pero en la actualidad los científicos consideran que ocurrieron múltiples cambios climáticos de corta duración.\n\nPara medir estas variaciones climáticas globales de manera precisa desde hace unos setecientos mil años, los investigadores emplean las curvas de paleotemperaturas de isótopos de oxígeno. Este método analiza las proporciones de isótopos presentes en las conchas de animales marinos fosilizadas mediante sondeos estratigráficos."
+  },
+  {
+   "title": "Economía Depredadora y Subsistencia",
+   "body": "La economía durante este periodo dependía fundamentalmente de la depredación a través de la caza y la recolección para cubrir necesidades básicas como alimento y materiales. En los inicios, la actividad cazadora tuvo poca relevancia, predominando la recolección de vegetales y el aprovechamiento de carroña.\n\nA medida que los seres humanos progresaron a nivel físico y tecnológico, la práctica de la caza adquirió mayor protagonismo. Especies posteriores como los neandertales y los humanos modernos incorporaron también la pesca mediante el uso de redes, anzuelos o arpones."
+  }
+ ],
+ "facts": [
+  "El Paleolítico abarca aproximadamente el noventa y nueve por ciento de toda la existencia del ser humano en la Tierra.",
+  "Se han descubierto lanzas de madera en Alemania con una antigüedad estimada de cuatrocientos mil años que demuestran las capacidades de caza de los homininos."
+ ],
+ "conclusion": "El estudio del Paleolítico revela un extenso periodo de transformación física, tecnológica y social en el cual nuestros antepasados transitaron desde una existencia puramente oportunista hasta el desarrollo de complejas expresiones culturales, tecnológicas y simbólicas que sentaron las bases de las sociedades humanas posteriores.",
+ "sources": [
+  {
+   "name": "Wikipedia: Paleolítico (artículo revisado por la comunidad, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Paleol%C3%ADtico"
+  }
+ ]
+}

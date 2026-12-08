@@ -1,0 +1,41 @@
+{
+ "id": "3403301889cffc1c",
+ "categoryId": "society",
+ "title": "La Evolución de la Literatura LGBT en Argentina",
+ "subtitle": "Un recorrido por las obras, autores y transformaciones sociales de la diversidad sexual en las letras nacionales",
+ "eventDate": "Siglo XIX a Siglo XXI",
+ "date": "2026-12-08T04:16:36.421Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "La literatura escrita por autores argentinos que aborda tramas o personajes de la diversidad sexual posee una rica tradición que se remonta al siglo XIX. Sin embargo, su consolidación como una categoría propia dentro de las letras del país no se produjo sino hasta finales de la década de 1950 y principios de la de 1960, coincidiendo de forma paralela con el nacimiento del movimiento en pro de los derechos LGBT en el territorio nacional.",
+ "sections": [
+  {
+   "title": "Orígenes y representaciones negativas decimonónicas",
+   "body": "Durante el siglo XIX y las primeras décadas del siglo XX, las primeras representaciones de relaciones entre personas del mismo sexo en la literatura argentina mostraron una connotación predominantemente negativa. Estas tramas se empleaban con frecuencia para ilustrar la idea de una supuesta degradación social en las clases populares y funcionaban como un paradigma antagónico del proyecto de nación que se deseaba promover en aquella época.\n\nEl cuento «El matadero» (1838), escrito por Esteban Echeverría y considerado un clásico de las letras nacionales, contiene la representación más antigua de este tipo al utilizar el sexo entre hombres como una metáfora directa del salvajismo. Por otro lado, académicos como Gustavo Geirola y Adrián Melo han señalado elementos homoeróticos en las relaciones de amistad profunda y afecto exclusivo que protagonizan clásicos de la literatura gauchesca como Martín Fierro (1872) y Juan Moreira (1879)."
+  },
+  {
+   "title": "Cambio de paradigma y contexto político en el siglo XX",
+   "body": "Un cambio significativo comenzó a gestarse en 1959 con la publicación del cuento «La narración de la historia», de Carlos Correas, el cual se convirtió en la primera obra literaria argentina donde la homosexualidad se mostró como un rasgo normal del protagonista y no como un elemento pernicioso. No obstante, este hito generó controversia, derivando en un proceso judicial por supuesta inmoralidad y pornografía contra el autor.\n\nA lo largo de la segunda mitad del siglo XX, diversos autores incorporaron actos o personajes LGBT en tramas cargadas de subtexto político relacionadas con el peronismo o con las dictaduras militares. En este ámbito destaca la figura de Manuel Puig, cuya novela El beso de la mujer araña (1976) es considerada una de las obras más reconocidas de la literatura LGBT latinoamericana y de las mejores en lengua española del siglo XX."
+  },
+  {
+   "title": "Narrativa lésbica y la censura dictatorial",
+   "body": "Durante la última dictadura militar argentina, un periodo marcado por la censura de libros que carecieran de un mensaje occidental y cristiano, vieron la luz las dos novelas consideradas fundacionales de la narrativa lésbica en el país: Monte de Venus (1976), de Reina Roffé, y En breve cárcel (1981), de Sylvia Molloy. Ambas obras se vieron severamente afectadas por la censura oficial debido a su temática."
+  },
+  {
+   "title": "Visibilidad y contemporaneidad en el siglo XXI",
+   "body": "Durante el siglo XXI, la literatura LGBT ha ganado una mayor visibilidad en Argentina gracias al éxito comercial y crítico obtenido por diversas autoras. Entre ellas sobresalen Gabriela Cabezón Cámara, quien comenzó a explorar la diversidad sexual en su novela La Virgen Cabeza (2009) y alcanzó fama internacional con Las aventuras de la China Iron (2017), y Camila Sosa Villada, quien consolidó su reconocimiento nacional e internacional con la novela Las malas (2019)."
+  }
+ ],
+ "facts": [
+  "La primera novela LGBT argentina fue Asfalto, publicada en 1964 por Renato Pellegrini, cuya temática le costó al autor una condena de cuatro meses de cárcel por el delito de obscenidad.",
+  "En la novela Plata quemada (1997) de Ricardo Piglia, inspirada en un crimen real de 1965, una pareja de criminales homosexuales que asalta un banco decide quemar todo el dinero del botín al verse acorralados por la policía.",
+  "La novela Las malas (2019) de Camila Sosa Villada, que retrata la vida de un grupo de travestis dedicadas a la prostitución como forma de supervivencia, se convirtió en un éxito nacional de ventas con ocho ediciones publicadas en su primer año en Argentina."
+ ],
+ "conclusion": "La trayectoria de la literatura LGBT en Argentina refleja una profunda transformación histórica y social. Desde sus primeras apariciones marcadas por la marginalización, la tragedia y la censura institucional, hasta el reconocimiento comercial y la visibilidad contemporánea del siglo XXI, las letras nacionales han integrado de forma diversa las complejidades de la identidad, el deseo y el contexto político del país.",
+ "sources": [
+  {
+   "name": "Wikipedia: Literatura LGBT de Argentina (artículo revisado por la comunidad, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Literatura_LGBT_de_Argentina"
+  }
+ ]
+}

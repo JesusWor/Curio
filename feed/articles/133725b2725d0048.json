@@ -1,0 +1,36 @@
+{
+ "id": "133725b2725d0048",
+ "categoryId": "world-history",
+ "title": "Lucio Septimio Severo",
+ "subtitle": "El primer emperador romano de origen africano y fundador de la dinastía de los Severos",
+ "eventDate": "193 a 211",
+ "date": "2026-12-08T04:37:23.229Z",
+ "minutes": 2,
+ "generated": true,
+ "intro": "La figura de Lucio Septimio Severo destaca en la historia romana por haber sido el primer emperador de origen africano en alcanzar el trono, logrando fundar una dinastía que continuaron sus descendientes en una época marcada por constantes conflictos militares y políticos.",
+ "sections": [
+  {
+   "title": "Orígenes y ascenso al poder",
+   "body": "Nacido en Leptis Magna, Severo poseía una ascendencia mixta, siendo púnico y bereber por parte de su padre e itálica por parte de su madre. A pesar de que su familia no pertenecía al orden senatorial, logró abrirse paso en la sociedad romana gracias a la influencia de sus parientes y desarrollar una próspera carrera política que lo llevó a gobernar Panonia.\n\nTras el asesinato de Cómodo y la posterior muerte de Pertinax, Didio Juliano compró el trono a los pretorianos. Ante la debilidad del nuevo gobernante y la oposición generalizada, las legiones de Panonia proclamaron emperador a Severo, quien marchó sobre Roma para deponer a Juliano, el cual terminó siendo ejecutado."
+  },
+  {
+   "title": "Guerras civiles y consolidación",
+   "body": "Para asegurar su poder absoluto, Severo tuvo que enfrentarse en guerras civiles a sus rivales Pescenio Níger en Oriente y a Clodio Albino en Britania. Tras derrotar a Níger y vencer a Albino en la cruenta batalla de Lugdunum, logró consolidar su posición y eliminar a los senadores que los habían apoyado."
+  },
+  {
+   "title": "Reformas militares y administración",
+   "body": "El reinado de Severo se caracterizó por su marcado perfil militar. Disolvió la Guardia Pretoriana y la sustituyó por soldados leales procedentes de Panonia. Además, mejoró las condiciones de vida de las tropas al aumentar sustancialmente su salario, oficializar la annona militaris y permitirles formalizar su vida conyugal.\n\nEn el ámbito territorial, destacó por su exitosa campaña contra el Imperio Parto, que permitió a Roma recuperar Mesopotamia y saquear Ctesifonte. En sus últimos años debió hacer frente a los levantamientos en Britania, motivo por el cual ordenó reforzar el muro de Adriano antes de su fallecimiento."
+  }
+ ],
+ "facts": [
+  "El historiador Dión Casio describió a Septimio Severo como un hombre de baja estatura, corpulento y taciturno, que además poseía un marcado acento púnico que le valía las burlas de sus contemporáneos.",
+  "Tras su fallecimiento en Eboracum a causa de la gota y con 65 años de edad, el Senado procedió a deificarlo y sus restos fueron depositados en el Mausoleo de Adriano en Roma."
+ ],
+ "conclusion": "Septimio Severo falleció en Britania en el año 211, dejando tras de sí un imperio fuertemente militarizado bajo el control de su dinastía y una administración profundamente transformada por sus reformas políticas y civiles.",
+ "sources": [
+  {
+   "name": "Wikipedia: Septimio Severo (artículo revisado por la comunidad, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Septimio_Severo"
+  }
+ ]
+}

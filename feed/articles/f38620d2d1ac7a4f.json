@@ -1,0 +1,39 @@
+{
+ "id": "f38620d2d1ac7a4f",
+ "categoryId": "science",
+ "title": "El cárabo común",
+ "subtitle": "Características y biología de una rapaz nocturna",
+ "date": "2026-12-08T04:39:03.648Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "El cárabo común es un ave rapaz de tamaño medio que habita en los bosques de gran parte de Eurasia y algunas zonas del centro y este de Asia. Esta especie destaca por sus hábitos nocturnos, su plumaje con diferentes variantes de coloración y una fuerte territorialidad que marca su ciclo de vida.",
+ "sections": [
+  {
+   "title": "Morfología y vuelo",
+   "body": "Esta ave presenta una apariencia robusta y rechoncha, con una altura que va de los 37 a los 40 centímetros y una envergadura de 80 a 95 centímetros. Su cabeza es ancha y redondeada, y a diferencia de los búhos, carece de penachos en las orejas. Sus ojos son oscuros y están rodeados por un disco facial simple de color gris pardusco. Además, muestra dimorfismo sexual, ya que la hembra suele ser más grande y pesada que el macho."
+  },
+  {
+   "title": "Visión y audición",
+   "body": "Los ojos del cárabo común se ubican al frente de su cabeza, lo que le otorga una buena visión binocular. Aunque popularmente se cree que posee una visión nocturna extraordinariamente superior a la humana, los estudios indican que su agudeza visual es apenas un poco mejor que la del hombre, y que cualquier incremento en la sensibilidad se debe a factores ópticos.\n\nEn cuanto a la audición, esta rapaz cuenta con orificios auditivos asimétricos en la cabeza que le permiten una excelente audición direccional. Esta adaptación, combinada con una estructura interna con numerosas neuronas auditivas, le facilita la localización de presas en plena oscuridad."
+  },
+  {
+   "title": "Reproducción y comportamiento",
+   "body": "Los cárabos comunes se emparejan a partir del primer año de vida y mantienen una relación monógama por el resto de sus días. Establecen un territorio que defienden a lo largo de todo el año y suelen anidar en los huecos de los árboles, aunque también emplean cajas nido o viejos refugios de otras especies.\n\nDurante la etapa de cría, los padres defienden ferozmente tanto el nido como a los polluelos de cualquier posible intruso. Tras abandonar el nido, los jóvenes permanecen bajo el cuidado de los adultos durante algunos meses antes de dispersarse en busca de un territorio propio."
+  },
+  {
+   "title": "Alimentación e influencia cultural",
+   "body": "La dieta de esta ave se compone principalmente de roedores de bosque, aunque también incluye mamíferos pequeños, insectos y aves, estas últimas con mayor presencia en entornos urbanos. Para alimentarse, suele vigilar desde una percha antes de lanzarse sobre su presa, la cual traga entera para después expulsar los restos no digeribles en forma de egagrópilas.\n\nDebido a sus hábitos nocturnos y a su característico llamado, el cárabo común ha sido asociado mitológicamente con la mala suerte y la muerte en diversas culturas, apareciendo en obras literarias y leyendas populares."
+  }
+ ],
+ "facts": [
+  "Existen registros de ejemplares de cárabo común que han alcanzado una longevidad de hasta 18 años en libertad y 27 años en cautiverio.",
+  "En la mitología galesa, esta especie fue asociada con el personaje de Blodeuwedd dentro de los relatos del Mabinogion."
+ ],
+ "conclusion": "El cárabo común destaca como una rapaz nocturna altamente adaptada a su entorno forestal y urbano, con características físicas y sensoriales particulares que le han valido un lugar tanto en los ecosistemas de Eurasia como en el imaginario cultural humano.",
+ "sources": [
+  {
+   "name": "Wikipedia: Strix aluco (artículo revisado por la comunidad, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Strix_aluco"
+  }
+ ]
+}

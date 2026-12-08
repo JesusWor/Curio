@@ -1,0 +1,37 @@
+{
+ "id": "45c1a09683fcd863",
+ "categoryId": "economics",
+ "title": "Rincón de la Victoria",
+ "subtitle": "Un municipio malagueño entre el mar y la historia",
+ "eventDate": "Siglo XXI",
+ "date": "2026-12-08T04:40:47.314Z",
+ "minutes": 2,
+ "generated": true,
+ "intro": "Rincón de la Victoria es un municipio español situado en la provincia de Málaga, en la comunidad autónoma de Andalucía, y forma parte de la comarca de La Axarquía y del área metropolitana malagueña. Con una superficie de 28,5 kilómetros cuadrados, este territorio combina un entorno litoral mediterráneo con las estribaciones de los Montes de Málaga.",
+ "sections": [
+  {
+   "title": "Orígenes y evolución histórica",
+   "body": "Los restos arqueológicos hallados en la cueva del Tesoro indican que la zona estuvo poblada desde el Paleolítico, existiendo además vestigios de una muralla de aproximadamente el año 1000 antes de Cristo. Posteriormente, los fenicios se establecieron en una loma cercana al litoral y los romanos fundaron una población fortificada llamada Bezmiliana. Durante la época andalusí, el lugar adquirió notable relevancia debido a sus mezquitas y almadrabas.\n\nTras la llegada de los Reyes Católicos se produjo un declive en la zona costera, mientras que el núcleo de Benagalbón se convirtió en el centro del municipio. Durante el reinado de Carlos III se levantó la Casa-Fuerte de Bezmiliana como parte de una línea defensiva contra los corsarios británicos. El nombre actual de Rincón de la Victoria proviene de la instalación de la Orden de los Mínimos y su convento dedicado a la Virgen de la Victoria."
+  },
+  {
+   "title": "Geografía, clima e hidrografía",
+   "body": "El relieve del término municipal es abrupto y se extiende por las estribaciones meridionales de los Montes de Málaga, alternando acantilados de poca altura con calas y llanuras litorales. Por su situación geográfica, el municipio disfruta de un clima caracterizado por una media de 18 grados centígrados y numerosas horas de sol al año.\n\nEn cuanto a la hidrografía, ningún río propiamente dicho atraviesa el territorio, aunque sí discurren catorce arroyos de carácter torrencial. Las aguas subterráneas son escasas debido a la litología local, por lo que el municipio se abastece por completo con agua procedente del embalse de La Viñuela."
+  },
+  {
+   "title": "Patrimonio cultural y natural",
+   "body": "Entre los bienes patrimoniales destacan el Castillo de Bezmiliana, una fortaleza dieciochesca mandada construir por Carlos III, y el yacimiento romano de Torre de Benagalbón, que conserva termas, mosaicos y una factoría de salazón. Asimismo, el municipio alberga cuevas prehistóricas de gran valor, como la cueva del Tesoro, considerada una de las tres únicas grutas de origen submarino conocidas en el mundo."
+  }
+ ],
+ "facts": [
+  "La cueva del Tesoro es señalada como una de las tres únicas cuevas de origen submarino conocidas en el mundo y la única en Europa.",
+  "A finales del siglo XIX, los primeros brotes de la plaga de la filoxera aparecieron en Benagalbón, arruinando por completo los campos de viñas.",
+  "El municipio cuenta con una embarcación tradicional propia llamada jábega, cuya versión local en Rincón de la Victoria destaca por estar fabricada con una madera común que hace que la barca pese más."
+ ],
+ "conclusion": "Rincón de la Victoria se ha transformado desde sus raíces agrícolas, pesqueras y prehistóricas en un importante centro residencial y turístico de la Costa del Sol, manteniendo al mismo tiempo un rico legado histórico, cultural y natural.",
+ "sources": [
+  {
+   "name": "Wikipedia: Rincón de la Victoria (artículo revisado por la comunidad, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Rinc%C3%B3n_de_la_Victoria"
+  }
+ ]
+}

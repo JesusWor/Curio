@@ -1,0 +1,40 @@
+{
+ "id": "d77b4a17a6b98b42",
+ "categoryId": "environment",
+ "title": "Terra Preta",
+ "subtitle": "Los misteriosos suelos fértiles de la Amazonia",
+ "eventDate": "siglos precolombinos hasta la actualidad",
+ "date": "2026-12-08T04:35:45.652Z",
+ "minutes": 2,
+ "generated": true,
+ "intro": "En la vasta cuenca del río Amazonas existen unos suelos oscuros y extraordinariamente fértiles conocidos como terra preta, cuya excepcional capacidad para retener nutrientes y agua desafía la pobreza general de la selva tropical y ha cautivado a los investigadores desde su descubrimiento.",
+ "sections": [
+  {
+   "title": "Propiedades y composición de la tierra negra",
+   "body": "A diferencia de los oxisoles y ultisoles que predominan en la región amazónica y que resultan estériles, la terra preta destaca por su inusual productividad agrícola. Mientras que los suelos comunes necesitan largos periodos de descanso, esta tierra puede recuperarse en periodos muy breves e incluso sostener cultivos continuos durante años sin el uso de fertilizantes externos.\n\nEste material consiste en una compleja mezcla que incluye suelo natural, carbón vegetal, fragmentos de cerámica, desechos orgánicos como heces y huesos, y miles de microorganismos. Su composición presenta altas concentraciones de nutrientes como nitrógeno, fósforo, potasio y calcio, retenidos eficazmente gracias a la presencia de carbón vegetal."
+  },
+  {
+   "title": "Distribución geográfica y características",
+   "body": "Se han localizado parcelas de este tipo a lo largo de toda la cuenca del Amazonas, especialmente en Brasil, Ecuador, Perú y Guayana Francesa. Por lo general, se encuentran cerca de los cursos principales de los ríos, con extensiones que varían desde unas pocas hectáreas hasta superficies considerables."
+  },
+  {
+   "title": "El origen antropogénico y el papel del carbón vegetal",
+   "body": "La teoría con mayor aceptación señala que estos suelos son el producto de la actividad humana de las sociedades que poblaron la Amazonia antes de la llegada de los europeos. La presencia abundante de cerámica y la coincidencia de las parcelas con antiguos asentamientos respaldan esta hipótesis, aunque los investigadores debaten si su formación fue intencional o un resultado involuntario.\n\nUn elemento clave en la composición de la terra preta es el carbón vegetal, el cual es considerado decisivo para la sostenibilidad del cultivo. Este componente se obtiene mediante procesos de pirólisis a baja temperatura y ayuda a evitar el lavado de nutrientes provocado por las lluvias tropicales."
+  },
+  {
+   "title": "Civilizaciones en la Amazonia y descubrimientos modernos",
+   "body": "El origen humano de la terra preta sugiere que la Amazonia albergó densas poblaciones sedentarias en el pasado. Cronistas antiguos como Gaspar de Carvajal describieron poblaciones numerosas, aunque con el tiempo estas afirmaciones fueron puestas en duda por diversos historiadores y científicos debido a la supuesta esterilidad de la selva.\n\nNo obstante, en las últimas décadas han surgido múltiples indicios arqueológicos y lingüísticos que confirman la existencia de complejas culturas precolombinas. Investigadores como Wim Sombroek y Nigel J.H. Smith impulsaron su estudio científico a finales del siglo XX, reavivando el interés internacional por estos suelos."
+  }
+ ],
+ "facts": [
+  "La productividad de un suelo de terra preta sin abono puede superar en un cuarenta por ciento a la de un oxisol fertilizado.",
+  "Se ha observado que la lombriz Pontoscolex corethrurus es capaz de incorporar y moler finamente partículas de carbón vegetal en el suelo."
+ ],
+ "conclusion": "El estudio de la terra preta continúa abriendo perspectivas prometedoras para la agricultura sostenible y la mitigación del cambio climático, al tiempo que replantea la historia de las antiguas civilizaciones que habitaron la Amazonia.",
+ "sources": [
+  {
+   "name": "Wikipedia: Terra preta (artículo revisado por la comunidad, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Terra_preta"
+  }
+ ]
+}
