@@ -50,9 +50,9 @@ test('limpia HTML y referencias de Wikipedia', () => {
 // Flujo completo con internet y la IA simulados.
 const frase = (i) =>
   `En la jornada ${i + 100} los habitantes reunieron piedras para levantar la muralla del puerto.`;
-const texto = Array.from({ length: 60 }, (_, i) => frase(i)).join('\n');
+const texto = Array.from({ length: 90 }, (_, i) => frase(i)).join('\n');
 const parrafo = (i) => ({
-  text: `${frase(i)} ${'La gente participó en la obra común. '.repeat(8)}`,
+  text: `${frase(i)} ${'La población participó en la construcción común. '.repeat(14)}`,
   evidence: [frase(i)],
 });
 const lectura = (extra = {}) => ({
@@ -75,12 +75,16 @@ function simular(respuestaIA) {
   globalThis.fetch = async (url, opciones) => {
     const u = new URL(url);
     if (u.host === 'es.wikipedia.org') {
-      return u.searchParams.get('list') === 'search'
-        ? json({ query: { search: [{ title: `Muralla ${Math.random()} ${pagina++}` }] } })
-        : json({ query: { pages: [{ extract: texto }] } });
+      return json({
+        query: { pages: [{ title: `Muralla ${pagina++} ${Math.random()}`, extract: texto }] },
+      });
     }
-    if (u.host === 'generativelanguage.googleapis.com')
-      return respuestaIA(JSON.parse(opciones.body), u);
+    if (u.host === 'generativelanguage.googleapis.com') {
+      const body = JSON.parse(opciones.body);
+      const respuesta = respuestaIA(body, u);
+      const pideTitulos = body.contents[0].parts[0].text.includes('Propón 12 títulos');
+      return pideTitulos && respuesta.ok ? gemini({ titles: ['A', 'B', 'C'] }) : respuesta;
+    }
     return new Response('caído', { status: 503 });
   };
 }
@@ -105,6 +109,32 @@ test('descarta lecturas con párrafos inventados y avisa del fallo', async () =>
   await main();
   assert.equal((await leerIndice()).length, 0);
   assert.equal(process.exitCode, 1);
+  process.exitCode = 0;
+});
+test('descarta textos sin tildes y los que no son del tema', async () => {
+  const sinTildes = [1, 2].map((i) => ({
+    text: frase(i)
+      .normalize('NFD')
+      .replace(/[^ -~]/g, ''),
+    evidence: [frase(i)],
+  }));
+  let turno = 0;
+  simular((body) =>
+    gemini(
+      esRevision(body)
+        ? { unsupported: [] }
+        : lectura(
+            turno++ % 2
+              ? { suitable: false }
+              : { sections: [{ title: 'S', paragraphs: sinTildes }] },
+          ),
+    ),
+  );
+  await main();
+  assert.equal((await leerIndice()).length, 0);
+  const registro = await readFile(path.join(process.env.FEED_DIR, 'registro.txt'), 'utf8');
+  assert.match(registro, /sin tildes/);
+  assert.match(registro, /no es adecuada/);
   process.exitCode = 0;
 });
 test('una clave inválida detiene todo de inmediato', async () => {

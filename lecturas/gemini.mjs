@@ -38,7 +38,9 @@ export async function pedirJson(prompt, schema, { ligero = false } = {}) {
           .map((parte) => parte.text ?? '')
           .join('');
         try {
-          return JSON.parse(texto);
+          const resultado = JSON.parse(texto);
+          console.log(`  (${modelo})`);
+          return resultado;
         } catch {
           ultimo = `${modelo}: respuesta que no es JSON`;
           continue;

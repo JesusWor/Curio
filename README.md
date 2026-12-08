@@ -6,8 +6,8 @@ TypeScript estricto, Expo Router y SQLite.
 ## Cómo funciona
 
 1. Cada mañana, a las 4:17 hora de México, GitHub ejecuta `lecturas/generar.mjs`.
-2. El programa busca material para cada tema en Agencia SINC, NASA y artículos de Wikipedia que
-   pasaron la revisión de su comunidad.
+2. El programa busca material en Agencia SINC y NASA. Para los demás temas, o si ahí no hay nada, la
+   IA propone asuntos y el contenido se toma del artículo real de Wikipedia.
 3. Gemini redacta la lectura usando solo ese material. Después se comprueba: las citas y cifras deben
    existir en la fuente, y una segunda consulta descarta los párrafos sin respaldo.
 4. El resultado se publica en `feed/`. La app descarga lo de los próximos tres días al abrirse y lo
@@ -58,3 +58,5 @@ Edita `lecturas/fuentes.mjs`. Si Google retira un modelo, cambia la lista de `le
   pueden volver a descargar desde Explorar mientras sigan en el índice (las últimas 1,000).
 - La clave de Gemini vive solo en GitHub; la app nunca la ve.
 - Los textos derivados de Wikipedia conservan la licencia CC BY-SA 4.0.
+
+`feed/registro.txt` explica qué pasó en la última ejecución.

@@ -41,9 +41,11 @@ const wanted = (settings: db.Settings, article: ArticleMeta) =>
 /** Lecturas listas para entregar: primero las descargadas más recientes, al final las incluidas. */
 function pendingFor(settings: db.Settings): Article[] {
   const delivered = new Set(db.deliveredIds());
+  // Una lectura retirada del índice ya no se entrega, aunque esté descargada.
+  const published = new Set(db.getRemoteIndex().map((item) => item.id));
   const downloaded = db
     .getDownloaded()
-    .filter((article) => article.date)
+    .filter((article) => article.date && published.has(article.id))
     .sort((a, b) => (a.date! < b.date! ? 1 : -1));
   return [...downloaded, ...catalog].filter(
     (article) => !delivered.has(article.id) && wanted(settings, article),
@@ -74,6 +76,7 @@ function synchronize() {
 async function downloadAhead() {
   const index = await fetchIndex();
   db.saveRemoteIndex(index);
+  db.removeWithdrawn();
   const settings = db.loadSettings();
   const delivered = new Set(db.deliveredIds());
   const cached = new Set(db.getDownloaded().map((article) => article.id));

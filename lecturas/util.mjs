@@ -69,3 +69,6 @@ export function tieneRespaldo({ text, evidence }, fuente) {
   const conocidas = new Set(cifras(fuente));
   return cifras(text).every((cifra) => conocidas.has(cifra));
 }
+
+export const proporcionTildes = (texto) =>
+  (texto.match(/[áéíóúñü]/gi)?.length ?? 0) / Math.max(1, texto.match(/\p{L}/gu)?.length ?? 0);

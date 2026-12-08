@@ -203,3 +203,15 @@ export function saveRemoteIndex(items: ArticleMeta[]) {
     );
   });
 }
+
+/** Quita lo descargado por adelantado que se retiró del índice antes de entregarse o abrirse. */
+export function removeWithdrawn() {
+  db.runSync(
+    `DELETE FROM cached_articles
+     WHERE json_extract(content, '$.date') IS NOT NULL
+       AND id NOT IN (SELECT id FROM remote_articles)
+       AND id NOT IN (SELECT article_id FROM deliveries)
+       AND id NOT IN (SELECT article_id FROM bookmarks)
+       AND id NOT IN (SELECT article_id FROM reading_events)`,
+  );
+}
