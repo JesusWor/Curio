@@ -1,0 +1,45 @@
+{
+ "id": "d9c7ad390e7b7cd0",
+ "categoryId": "technology",
+ "title": "Cultivo de patatas en suelo lunar simulado mediante materia orgánica",
+ "subtitle": "Una alternativa para la producción de alimentos en futuras estancias espaciales prolongadas",
+ "eventDate": "2026",
+ "date": "2026-12-08T15:59:07.164Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "La exploración espacial exige encontrar alternativas viables para producir alimentos fuera de la Tierra sin depender de costosos reabastecimientos. Investigadores han logrado avances significativos al cultivar patatas utilizando suelo lunar simulado y abono orgánico.",
+ "sections": [
+  {
+   "title": "Investigación financiada por la NASA",
+   "body": "Un equipo científico de la Universidad Estatal de Oregón demostró que es posible obtener patatas en suelo lunar simulado. Los resultados muestran un rendimiento y una calidad nutricional equiparables a los cultivos terrestres, siempre que el sustrato reciba un enriquecimiento adecuado con materia orgánica.\n\nEl trabajo cuenta con financiación de la NASA y fue publicado en la revista npj Microgravity. Esta investigación respalda directamente los objetivos del programa Artemis, cuyo propósito es establecer una presencia humana sostenida en la superficie de la Luna.\n\nLa superficie del satélite natural se encuentra cubierta por regolito, una capa compuesta por polvo y roca suelta. Este material carece prácticamente de materia orgánica y contiene además compuestos que resultan hostiles para la biología vegetal."
+  },
+  {
+   "title": "Pruebas en distintos tipos de simulantes",
+   "body": "Aymeric Goyer, investigador del departamento de Botánica y Patología Vegetal y autor principal del estudio, explicó que las patatas lograron completar todo su ciclo vital en el suelo lunar simulado gracias a la suplementación con materia orgánica.\n\nPara verificar la viabilidad, los científicos evaluaron el crecimiento de los tubérculos en cinco clases diferentes de simulantes de regolito lunar. Estos sustratos fueron diseñados específicamente para replicar tanto los mares lunares como las tierras altas del satélite.\n\nComo grupo de control para la comparación, el equipo utilizó tierra procedente de Hermiston, una región del estado de Oregón reconocida por registrar algunos de los mayores rendimientos en la producción de patata a nivel mundial."
+  },
+  {
+   "title": "El papel fundamental del vermicompost",
+   "body": "La clave del éxito experimental residió en añadir vermicompost, un abono orgánico rico en nutrientes que se genera mediante la descomposición de materia orgánica realizada por las lombrices de tierra.\n\nLas plantas cultivadas sin este suplemento sufrieron daños graves, mostrando retraso en el crecimiento y raíces subdesarrolladas. Aquellas que recibieron una proporción de entre el 5 y el 15 por ciento de abono presentaron únicamente una recuperación parcial.\n\nAl alcanzar una proporción del 30 por ciento de vermicompost en el sustrato lunar, el desarrollo y la cosecha de las patatas igualaron a los de las plantas cultivadas en el fértil suelo terrestre."
+  },
+  {
+   "title": "Toxicidad del regolito y protección química",
+   "body": "El regolito lunar presenta concentraciones elevadas de metales pesados que son tóxicos para las plantas, además de carecer de los nutrientes necesarios para el desarrollo agrícola.\n\nSegún los autores de la investigación, la materia orgánica cumple una doble función. Por un lado aporta alimento al cultivo y, por otro, actúa como un escudo químico que atrapa los elementos nocivos.\n\nDavid Handy, investigador posdoctoral y coautor del trabajo, señaló que el compost ayuda a equilibrar parte de la toxicidad observada al reducir la exposición de la planta a los compuestos dañinos."
+  },
+  {
+   "title": "Valor nutricional y perspectivas futuras",
+   "body": "Los análisis de laboratorio confirmaron que las patatas cosechadas mantenían intacto su valor nutricional. Además, se comprobó que no presentaban un aumento estadísticamente significativo en la cantidad de glicoalcaloides.\n\nLa elección de la patata como cultivo no fue casual, ya que este alimento produce una mayor cantidad de calorías por unidad de superficie que otros básicos y ofrece un perfil nutricional muy completo.\n\nActualmente, el equipo de investigación de Oregón trabaja en una segunda fase del proyecto orientada a evaluar diez variedades distintas de patata en estos mismos simulantes lunares."
+  }
+ ],
+ "facts": [
+  "Los astronautas podrían generar abono en la Luna reciclando restos de comida y desechos vegetales de la propia base espacial.",
+  "Los glicoalcaloides son toxinas naturales asociadas al color verde bajo la piel que pueden causar problemas gastrointestinales y neurológicos.",
+  "El estudio científico sobre el cultivo de patatas en suelo lunar simulado fue publicado en la revista npj Microgravity."
+ ],
+ "conclusion": "El uso de vermicompost en suelo lunar simulado abre una vía factible para la producción autónoma de alimentos en misiones espaciales prolongadas, garantizando tanto el desarrollo de los cultivos como la seguridad nutricional de los astronautas.",
+ "sources": [
+  {
+   "name": "Agencia SINC (CC BY 4.0): Las patatas cultivadas en suelo lunar simulado alcanzan el mismo rendimiento que en la Tierra",
+   "url": "https://www.agenciasinc.es/Noticias/las-patatas-cultivadas-en-suelo-lunar-simulado-alcanzan-el-mismo-rendimiento-que-en-la-tierra"
+  }
+ ]
+}

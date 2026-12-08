@@ -1,0 +1,44 @@
+{
+ "id": "d674eae6c38ceaf9",
+ "categoryId": "feminism",
+ "title": "Historia y evolución del sufragio femenino en el mundo",
+ "subtitle": "Un recorrido por el derecho a votar y ser elegidas para cargos públicos",
+ "eventDate": "siglo XIX y siglo XX",
+ "date": "2026-12-08T16:11:49.707Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "El sufragio femenino abarca el derecho a votar y ser elegidas en cargos públicos, consolidándose como un pilar fundamental de la democracia y del sufragio universal en diversas regiones del planeta a lo largo de la historia moderna.",
+ "sections": [
+  {
+   "title": "Orígenes y el movimiento sufragista",
+   "body": "La historiografía occidental sitúa el inicio de este movimiento en mil ochocientos cuarenta y ocho en Estados Unidos, con la conocida Declaración de Sentimientos de Seneca Falls. Aunque en múltiples culturas existieron antecedentes de luchas previas, este acontecimiento marcó un hito fundacional para la reivindicación de los derechos políticos de las mujeres en el contexto contemporáneo.\n\nEl movimiento internacional fue impulsado por mujeres denominadas sufragistas, quienes integraron diversas asociaciones con objetivos compartidos pero tácticas variadas. En lugares como Gran Bretaña destacaron por una defensa más combativa, mientras que en otros países la obtención de este derecho provino de leyes impulsadas por figuras políticas destacadas desde las instituciones del estado.\n\nCon el paso del tiempo, los objetivos del movimiento feminista evolucionaron más allá del marco legal inicial. Se ampliaron para incluir la incorporación de las mujeres al trabajo durante la Primera Guerra Mundial, mejoras en la educación, la capacitación profesional y la equiparación de sexos dentro de la familia para evitar la subordinación."
+  },
+  {
+   "title": "Reconocimiento internacional y derechos humanos",
+   "body": "La legislación internacional formalizó el reconocimiento de estos derechos a través de organismos como la Organización de las Naciones Unidas. En mil novecientos cuarenta y ocho, dicha institución aprobó la Declaración Universal de los Derechos Humanos, cuyo artículo veintiuno establece directrices claras respecto a la participación en los asuntos públicos de cada nación.\n\nLa adopción de estas normativas internacionales se basó en los principios previamente establecidos en la Declaración Universal, consolidando un marco jurídico global destinado a proteger y garantizar la participación política de las mujeres sin discriminación alguna por motivos de género en los diferentes estados firmantes."
+  },
+  {
+   "title": "Cronología inicial en América y Oceanía",
+   "body": "El proceso de aprobación del sufragio femenino presentó múltiples particularidades geográficas y temporales en el continente americano. En mil setecientos setenta y seis, Nueva Jersey autorizó de manera accidental el voto al emplear la palabra personas en lugar de hombres, aunque esta disposición fue posteriormente abolida en el año de mil ochocientos siete.\n\nPor otro lado, en Oceanía se registraron avances significativos durante la segunda mitad del siglo diecinueve. En mil ochocientos noventa y tres se aprobó el sufragio femenino sin restricciones en Nueva Zelanda, gracias al movimiento liderado por Kate Sheppard, permitiendo inicialmente votar a las mujeres aunque sin el derecho inmediato a postularse a elecciones.\n\nAsimismo, territorios australianos como Australia del Sur avanzaron hacia la instauración de sistemas que permitieron tanto la emisión del sufragio como la presentación de mujeres a cargos parlamentarios a finales del siglo diecinueve y principios del siglo veinte, marcando precedentes importantes para el resto del mundo."
+  },
+  {
+   "title": "Avances en Europa y Rusia",
+   "body": "En el continente europeo, las mujeres pudieron ejercer su derecho al voto por primera vez en Finlandia durante el año de mil novecientos siete, cuando esta región formaba parte del Imperio ruso. Las ciudadanas finlandesas lograron incluso ocupar escaños parlamentarios, constituyendo un hecho sin precedentes a nivel internacional.\n\nOtros países de la región europea también incorporaron paulatinamente este derecho en sus legislaciones nacionales. Polonia lo aprobó a finales de noviembre de mil novecientos dieciocho mediante un decreto del general Józef Piłsudski, mientras que los últimos territorios europeos en otorgarlo fueron Liechtenstein y Appenzell Rodas Interiores."
+  },
+  {
+   "title": "Casos destacados en Hispanoamérica y España",
+   "body": "En Ecuador, la doctora Matilde Hidalgo solicitó participar en las elecciones legislativas de mil novecientos veinticuatro. Su petición fue aceptada por el Consejo de Estado, lo cual la convirtió en la primera mujer de toda América Latina en ejercer el sufragio en una elección de carácter nacional.\n\nEn España, el derecho al voto femenino quedó consagrado en la Constitución de mil novecientos treinta y uno, permitiendo a las mujeres sufragar por primera vez en las elecciones de noviembre de mil novecientos treinta y tres. Posteriormente, tras las interrupciones del régimen franquista, los votos libres se recuperaron durante la Transición Española."
+  }
+ ],
+ "facts": [
+  "En mil setecientos setenta y seis se autorizó de manera accidental el primer sufragio femenino en Nueva Jersey debido al uso de la palabra personas en lugar de hombres.",
+  "Finlandia constituyó el primer caso mundial donde las mujeres pudieron votar y además ocupar escaños dentro del parlamento en el año de mil novecientos siete."
+ ],
+ "conclusion": "El desarrollo histórico del sufragio femenino refleja un proceso complejo de conquistas sociales y políticas en el ámbito internacional, impulsado por numerosas asociaciones y figuras clave que transformaron las estructuras legales y democráticas de diversas naciones.",
+ "sources": [
+  {
+   "name": "Wikipedia: Sufragio femenino (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Sufragio_femenino"
+  }
+ ]
+}

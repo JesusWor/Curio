@@ -1,0 +1,45 @@
+{
+ "id": "7c22deaad8e433cf",
+ "categoryId": "psychology",
+ "title": "La mente selectiva: cómo funciona el sesgo de confirmación",
+ "subtitle": "Un recorrido por los sesgos cognitivos, la memoria selectiva y la interpretación de la evidencia",
+ "eventDate": "Siglo XX",
+ "date": "2026-12-08T16:01:30.616Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "El sesgo de confirmación es la tendencia psicológica a buscar, interpretar y recordar información que respalda las creencias propias, restando importancia a las alternativas. Este error sistemático del razonamiento afecta de manera notable la vida cotidiana, las decisiones políticas, las finanzas y la investigación científica, impulsado tanto por limitaciones cognitivas como por motivaciones personales.",
+ "sections": [
+  {
+   "title": "Orígenes y búsqueda sesgada de información",
+   "body": "Los primeros experimentos realizados en los años sesenta sugirieron que las personas tienden a confirmar sus propias creencias. Investigaciones posteriores reinterpretaron estos resultados como una inclinación a probar las ideas de manera unilateral, enfocándose en una sola posibilidad mientras ignoran las alternativas disponibles en el entorno.\n\nEn lugar de examinar todas las pruebas relevantes de forma neutral, las personas suelen formular preguntas orientadas a obtener respuestas afirmativas. Esta estrategia de prueba positiva busca confirmar lo que se espera encontrar si una hipótesis fuera verdadera, dejando de lado los datos que podrían refutarla.\n\nEsta preferencia por la información confirmatoria no constituye necesariamente un sesgo por sí misma, ya que las pruebas positivas pueden resultar informativas. Sin embargo, en situaciones complejas de la vida real, esta estrategia facilita que las personas mantengan sus suposiciones originales sin importar si son verdaderas o falsas."
+  },
+  {
+   "title": "Interpretación sesgada y desconfirmación",
+   "body": "El sesgo cognitivo no se limita exclusivamente a la recopilación de datos, sino que también interviene en la interpretación de la información. Incluso cuando dos individuos disponen exactamente de los mismos datos, el modo en que los procesan puede estar profundamente sesgado por sus expectativas previas.\n\nUn experimento clásico de la Universidad de Stanford demostró que personas con opiniones firmes sobre la pena capital evaluaban las investigaciones según su postura. Los sujetos consideraban superiores los estudios que respaldaban sus creencias previas y criticaban con mayor dureza aquellos que las contradecían.\n\nAsimismo, investigaciones sobre neuroimagen han mostrado que al evaluar declaraciones contradictorias de políticos afines, se activan los centros emocionales del cerebro. Esto indica que las personas reducen activamente la disonancia cognitiva generada por conductas que contradicen sus posturas preferidas."
+  },
+  {
+   "title": "Memoria selectiva y efectos relacionados",
+   "body": "La memoria selectiva constituye otra de las facetas del sesgo de confirmación, permitiendo recordar de manera preferente la información que concuerda con las expectativas previas. Diversos estudios han demostrado que los recuerdos pueden moldearse en función de las metas o roles asignados a los participantes.\n\nComo consecuencia de este procesamiento sesgado, las personas con puntos de vista opuestos pueden llegar a separar aún más sus posturas al exponerse a nueva información. Este fenómeno se conoce como polarización de las actitudes y suele manifestarse cuando los individuos defienden públicamente sus opiniones.\n\nAdemás, el sesgo explica la persistencia de creencias desacreditadas. En varios experimentos se comprobó que, incluso después de demostrarse la falsedad de las pruebas iniciales, una parte importante de la creencia original de los sujetos permanecía intacta en sus juicios posteriores."
+  },
+  {
+   "title": "Explicaciones cognitivas y motivacionales",
+   "body": "Las explicaciones sobre el sesgo de confirmación combinan factores cognitivos y motivacionales que operan de manera no intencionada. Desde la perspectiva cognitiva, las limitaciones de la mente humana para procesar tareas complejas obligan a utilizar atajos mentales conocidos como heurísticas.\n\nEntre las heurísticas más comunes se encuentra la estrategia del test positivo descrita por Klayman y Ha, la cual evita la difícil tarea de evaluar el verdadero valor diagnóstico de cada pregunta. Esto permite a las personas manejar problemas cotidianos de forma rápida, aunque con ciertos márgenes de error.\n\nPor otro lado, las explicaciones motivacionales incluyen el pensamiento ilusorio, donde las personas prefieren pensamientos placenteros y exigen estándares más altos de prueba para aquellas ideas que resultan difíciles de aceptar. La motivación genera el sesgo, mientras que los factores cognitivos determinan su magnitud."
+  },
+  {
+   "title": "Consecuencias en la ciencia, la política y la sociedad",
+   "body": "En el ámbito científico, el sesgo de confirmación puede comprometer la evaluación objetiva de los estudios cuando los investigadores descartan datos contrarios a sus teorías. A pesar de los controles metodológicos y la revisión por pares, este fenómeno representa un riesgo para la validación del conocimiento.\n\nEn los contextos político y judicial, el sesgo influye en la toma de decisiones de jueces, jurados y expertos. La interpretación parcial de las evidencias puede derivar en polarización, exceso de confianza y juicios deficientes que perpetúan conflictos o errores en la tramitación legal.\n\nAsimismo, este sesgo cognitive se manifiesta en las finanzas, el marketing, la medicina alternativa y las creencias paranormales. Las personas tienden a recordar los aciertos y a ignorar las fallas, reforzando sus expectativas mediante la memoria selectiva y la percepción de correlaciones ilusorias."
+  }
+ ],
+ "facts": [
+  "El término sesgo de confirmación fue acuñado por el psicólogo inglés Peter Cathcart Wason tras sus experimentos sobre pruebas de hipótesis con secuencias numéricas.",
+  "Un estudio sobre pacientes de artritis demostró que la gran mayoría afirmaba sentir más dolor en función de las condiciones meteorológicas, a pesar de que la correlación real era cero.",
+  "Escritores antiguos y filósofos como Tucídides, Dante Alighieri y Francis Bacon ya habían observado de forma anecdótica este tipo de razonamiento sesgado antes de que la psicología lo investigara formalmente."
+ ],
+ "conclusion": "El sesgo de confirmación representa un mecanismo omnipresente en el procesamiento humano de la información que condiciona cómo buscamos, interpretamos y recordamos los hechos. Comprender su funcionamiento y sus manifestaciones en diversos campos ayuda a reconocer las limitaciones cognitivas y fomenta una evaluación más crítica de la realidad.",
+ "sources": [
+  {
+   "name": "Wikipedia: Sesgo de confirmación (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Sesgo_de_confirmaci%C3%B3n"
+  }
+ ]
+}
