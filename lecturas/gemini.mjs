@@ -13,8 +13,9 @@ export async function pedirJson(prompt, schema, { ligero = false } = {}) {
   if (!modelos.length) throw new ErrorFatal('Se agotó la cuota gratuita de hoy');
   let ultimo = '';
   for (const modelo of modelos) {
-    for (let intento = 0; intento < 2; intento++) {
-      await esperar(PAUSA * (intento + 1));
+    for (let intento = 0; intento < 3; intento++) {
+      // Cada reintento espera más: las saturaciones de Gemini suelen durar uno o dos minutos.
+      await esperar(PAUSA * (1 + 3 * intento));
       const respuesta = await fetch(
         `https://generativelanguage.googleapis.com/v1beta/models/${modelo}:generateContent`,
         {

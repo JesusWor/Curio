@@ -1,0 +1,51 @@
+name: App para iPhone
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  compilar:
+    runs-on: xcode-27
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci
+      - name: Crear el proyecto de iOS
+        run: |
+          npx expo prebuild --platform ios --no-install
+          command -v pod || brew install cocoapods
+          cd ios && pod install
+        env:
+          CI: 1
+      - name: Compilar sin firmar
+        run: |
+          xcodebuild -version
+          xcodebuild build \
+            -workspace ios/Curio.xcworkspace -scheme Curio -configuration Release \
+            -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= \
+            > xcodebuild.log 2>&1 || { grep -E 'error:|FAILED' xcodebuild.log | head -40; tail -60 xcodebuild.log; exit 1; }
+      - name: Empaquetar
+        run: |
+          APP=build/Build/Products/Release-iphoneos/Curio.app
+          test -f "$APP/main.jsbundle"
+          mkdir Payload
+          cp -R "$APP" Payload/
+          zip -qry Curio.ipa Payload
+          ls -lh Curio.ipa
+      - uses: actions/upload-artifact@v7
+        with:
+          name: Curio
+          path: Curio.ipa
+          if-no-files-found: error
+          retention-days: 30
+      - if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: registro-de-errores
+          path: xcodebuild.log

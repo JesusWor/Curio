@@ -26,6 +26,9 @@ test('rechaza cifras, citas inventadas o sin cita', () => {
     !tieneRespaldo({ text: 'Abrió.', evidence: ['La torre cerró para siempre ese año'] }, fuente),
   );
   assert.ok(!tieneRespaldo({ text: 'Abrió.', evidence: [] }, fuente));
+  assert.ok(
+    !tieneRespaldo({ text: 'Abrió en mil ochocientos noventa.', evidence: [cita] }, fuente),
+  );
 });
 test('lee RSS con CDATA y con HTML escapado', () => {
   const [a, b] = leerRss(
@@ -102,7 +105,7 @@ test('descarta lecturas con párrafos inventados y avisa del fallo', async () =>
   simular((body) =>
     gemini(
       esRevision(body)
-        ? { unsupported: [] }
+        ? { onTopic: true, unsupported: [] }
         : lectura({ sections: [{ title: 'S', paragraphs: [mala, mala] }] }),
     ),
   );
@@ -122,7 +125,7 @@ test('descarta textos sin tildes y los que no son del tema', async () => {
   simular((body) =>
     gemini(
       esRevision(body)
-        ? { unsupported: [] }
+        ? { onTopic: true, unsupported: [] }
         : lectura(
             turno++ % 2
               ? { suitable: false }
@@ -137,6 +140,12 @@ test('descarta textos sin tildes y los que no son del tema', async () => {
   assert.match(registro, /no es adecuada/);
   process.exitCode = 0;
 });
+test('descarta lo que el verificador considera ajeno al tema', async () => {
+  simular((body) => gemini(esRevision(body) ? { onTopic: false, unsupported: [] } : lectura()));
+  await main();
+  assert.equal((await leerIndice()).length, 0);
+  process.exitCode = 0;
+});
 test('una clave inválida detiene todo de inmediato', async () => {
   let llamadas = 0;
   simular(() => (llamadas++, json({ error: { message: 'API key not valid' } }, 400)));
@@ -147,7 +156,7 @@ test('una clave inválida detiene todo de inmediato', async () => {
 test('publica una lectura por tema, usa el otro modelo si se agota la cuota y quita lo no respaldado', async () => {
   simular((body, url) => {
     if (url.pathname.includes('3.8')) return json({ error: 'cuota' }, 429);
-    return gemini(esRevision(body) ? { unsupported: [2] } : lectura());
+    return gemini(esRevision(body) ? { onTopic: true, unsupported: [2] } : lectura());
   });
   await main();
   const indice = await leerIndice();

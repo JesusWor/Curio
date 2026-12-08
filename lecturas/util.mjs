@@ -66,6 +66,8 @@ export function tieneRespaldo({ text, evidence }, fuente) {
   const base = ` ${normalizar(fuente)} `;
   const citas = evidence.map(normalizar).filter((cita) => contarPalabras(cita) >= 5);
   if (!citas.some((cita) => base.includes(` ${cita} `))) return false;
+  // Un año escrito con letra esquivaría la comprobación de cifras.
+  if (/\bmil (?:\w+cientos|quinientos)\b/i.test(text)) return false;
   const conocidas = new Set(cifras(fuente));
   return cifras(text).every((cifra) => conocidas.has(cifra));
 }

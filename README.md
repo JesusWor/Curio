@@ -5,7 +5,7 @@ TypeScript estricto, Expo Router y SQLite.
 
 ## Cómo funciona
 
-1. Cada mañana, a las 4:17 hora de México, GitHub ejecuta `lecturas/generar.mjs`.
+1. Cada madrugada (3:17, con respaldos a las 5:43 y 7:11 hora de México), GitHub ejecuta `lecturas/generar.mjs`.
 2. El programa busca material en Agencia SINC y NASA. Para los demás temas, o si ahí no hay nada, la
    IA propone asuntos y el contenido se toma del artículo real de Wikipedia.
 3. Gemini redacta la lectura usando solo ese material. Después se comprueba: las citas y cifras deben
@@ -60,3 +60,8 @@ Edita `lecturas/fuentes.mjs`. Si Google retira un modelo, cambia la lista de `le
 - Los textos derivados de Wikipedia conservan la licencia CC BY-SA 4.0.
 
 `feed/registro.txt` explica qué pasó en la última ejecución.
+
+## Instalar en el iPhone sin Expo Go
+
+Actions > App para iPhone > Run workflow genera `Curio.ipa` sin firmar. Sideloadly lo firma con tu
+Apple ID y lo instala. Con una cuenta gratuita hay que renovarlo cada 7 días.

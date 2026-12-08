@@ -2,11 +2,10 @@ name: Lecturas del día
 
 on:
   schedule:
-    # 4:17 de la mañana: GitHub puede retrasarse y a esa hora hay margen antes de las 8.
+    # 3:17, 5:43 y 7:11 en México, escritas en UTC. Si una falla, queda la siguiente.
     - cron: '17 9 * * *'
     - cron: '43 11 * * *'
     - cron: '11 13 * * *'
-      timezone: 'America/Mexico_City'
   workflow_dispatch:
 
 permissions:

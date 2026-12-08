@@ -1,13 +1,13 @@
 // De dónde sale cada tema. Primero se prueban las agencias (rss); si no hay nada, Wikipedia.
 const sinc = (section) => ({
   url: `https://www.agenciasinc.es/feed/${section}`,
-  host: 'www.agenciasinc.es',
+  hosts: ['www.agenciasinc.es'],
   name: 'Agencia SINC (CC BY 4.0)',
 });
-const jpl = {
-  url: 'https://www.jpl.nasa.gov/feeds/news/',
-  host: 'www.jpl.nasa.gov',
-  name: 'NASA, Laboratorio de Propulsión a Chorro',
+const nasa = {
+  url: 'https://www.nasa.gov/news-release/feed/',
+  hosts: ['www.nasa.gov', 'science.nasa.gov'],
+  name: 'NASA',
 };
 
 // `enfoque` define qué pertenece al tema: guía la búsqueda y descarta lo que no corresponde.
@@ -79,7 +79,7 @@ export const temas = {
   astronomy: {
     nombre: 'Astronomía',
     enfoque: 'planetas, estrellas, galaxias, cosmología, telescopios y exploración espacial',
-    rss: jpl,
+    rss: nasa,
   },
   inventions: {
     nombre: 'Inventos',
