@@ -1,133 +1,40 @@
-2026-12-08T16:26:54.936Z
-inventions
-  publicada: La evolución histórica y técnica del papel
-environment
-  descartada (quedó muy corta: 572 palabras): https://www.agenciasinc.es/Noticias/detectan-contaminantes-eternos-en-todas-las-aves-analizadas-de-cuatro-grandes-humedales-espanoles
-  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/los-calamares-nacen-con-una-fuente-de-neuronas-externa-que-ayuda-a-desarrollar-su-cerebro
-  descartada (el título o el cierre no tienen respaldo): https://www.agenciasinc.es/Noticias/revelan-como-los-genes-determinan-el-patron-colorido-del-pavo-real
-  descartada (texto sin tildes): https://www.agenciasinc.es/Noticias/los-parasitos-de-la-malaria-circulan-entre-humanos-y-grandes-simios-que-viven-en-estrecho-contacto
-  nada útil en https://www.agenciasinc.es/feed/Tierra (0 demasiado cortas)
-  publicada: El blanqueamiento de los corales y su vulnerabilidad
-astronomy
-  falló https://www.jpl.nasa.gov/feeds/news/: 403 en https://www.jpl.nasa.gov/feeds/news/
-  publicada: El sistema calendárico y la concepción temporal en la civilización maya
-technology
-  descartada (quedó muy corta: 510 palabras): https://www.agenciasinc.es/Noticias/la-onu-alerta-del-rapido-aumento-de-los-residuos-de-baterias-en-el-mundo
-  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/desaparece-la-mancha-oleosa-del-buque-con-7-000-toneladas-de-gasoleo-mientras-se-estudia-su-remolque
-  publicada: Cultivo de patatas en suelo lunar simulado mediante materia orgánica
-psychology
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://es.wikipedia.org/wiki/Efecto_halo
-  publicada: La mente selectiva: cómo funciona el sesgo de confirmación
-events
-  falló Wikipedia: gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-philosophy
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://es.wikipedia.org/wiki/Tom%C3%A1s_de_Aquino
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://es.wikipedia.org/wiki/Zen
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://es.wikipedia.org/wiki/El_pr%C3%ADncipe
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://es.wikipedia.org/wiki/Plat%C3%B3n
-  nada útil en Wikipedia (0 demasiado cortas)
-world-history
-  publicada: El Tratado de Verdún y la división del Imperio carolingio
+2026-12-10T01:10:12.264Z
 geography
-  publicada: El Nilo y su importancia geográfica
-feminism
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://es.wikipedia.org/wiki/Juana_Azurduy
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://es.wikipedia.org/wiki/Convenci%C3%B3n_de_Seneca_Falls
-  publicada: Historia y evolución del sufragio femenino en el mundo
+  publicada: La colosal detonación del Krakatoa en el estrecho de Sonda
 science
-  descartada (quedó muy corta: 403 palabras): https://www.agenciasinc.es/Noticias/gaia-publica-el-mapa-mas-detallado-de-la-via-lactea-con-datos-de-casi-2-000-millones-de-estrellas
-  descartada (quedó muy corta: 559 palabras): https://www.agenciasinc.es/Noticias/crean-bebidas-0-0-con-cuerpo-sabor-y-que-rascan-como-las-alcoholicas
-  descartada (la introducción no tiene respaldo): https://www.agenciasinc.es/Noticias/descubren-que-ciertas-estructuras-alternativas-del-adn-son-mas-abundantes-de-lo-esperado-en-el-genoma-humano
-  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/encuestas-recuentos-y-reparto-de-escanos-las-elecciones-en-la-clase-de-matematicas
-  nada útil en https://www.agenciasinc.es/feed/Ciencia (0 demasiado cortas)
-  publicada: El mecanismo y la historia del efecto invernadero
-economics
-  publicada: El valor del esfuerzo: un recorrido por la teoría laboral
-society
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://es.wikipedia.org/wiki/Guerras_de_los_b%C3%B3eres
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://es.wikipedia.org/wiki/Lenguas_quechuas
-  publicada: El Congreso de Berlín y la reconfiguración de los Balcanes en el siglo XIX
+  publicada: La nueva mirada infrarroja del telescopio espacial Roman
+environment
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/las-raices-geneticas-de-las-razas-de-perros-actuales-se-remontan-a-la-edad-media
+  descartada (texto sin tildes): https://www.agenciasinc.es/Noticias/un-reloj-epigenetico-revela-la-edad-de-las-mariposas-y-ayuda-a-estudiar-sus-migraciones
+  nada útil en https://www.agenciasinc.es/feed/Tierra (0 demasiado cortas)
+  publicada: Cuando los ríos se congelaron y los glaciares avanzaron
 art
-  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Las_meninas
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://es.wikipedia.org/wiki/Capilla_Sixtina
-  publicada: La historia y los enigmas de La Gioconda
+  publicada: El misterio de los espejos y la corte en la obra cumbre de Velázquez
 latam-history
-  publicada: El ocaso del imperio imperial: la historia y transformación de la dinastía Qing
-Lecturas nuevas: 13
+  publicada: De la crisis virreinal al grito insurgente: las fracturas que transformaron a Nueva España
+world-history
+  publicada: El reparto de África trazado en Berlín
+events
+  publicada: La noche en que el gigante del Atlántico sucumbió al hielo
+philosophy
+  publicada: Gobernar con normas y no con hombres
+astronomy
+  descartada (la fuente no es adecuada): https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/
+  descartada (la fuente no es adecuada): https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/
+  nada útil en https://www.nasa.gov/news-release/feed/ (2 demasiado cortas)
+  publicada: La llegada del Apolo 11 a la superficie de la Luna
+technology
+  publicada: La sombra del reciclaje tras el auge de las baterías
+economics
+  publicada: La caída del parqué neoyorquino y la gran fractura de la economía moderna
+feminism
+  publicada: El pacto internacional por los derechos de las mujeres
+inventions
+  publicada: El calor que salvó al vino y transformó la conservación de los alimentos
+society
+  descartada (la fuente no es adecuada): https://es.wikipedia.org/wiki/Tratado_de_Versalles_(1919)
+  descartada (no pertenece al tema): https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_los_Claveles
+  publicada: La Revolución de Terciopelo y el fin del régimen en Checoslovaquia
+psychology
+  publicada: La simulación penitenciaria de Stanford y el impacto del entorno en la conducta
+Lecturas nuevas: 15

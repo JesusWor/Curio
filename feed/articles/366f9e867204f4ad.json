@@ -1,0 +1,45 @@
+{
+ "id": "366f9e867204f4ad",
+ "categoryId": "psychology",
+ "title": "La simulación penitenciaria de Stanford y el impacto del entorno en la conducta",
+ "subtitle": "Un análisis sobre el estudio psicológico de 1971 dirigido por Philip Zimbardo acerca de los roles sociales",
+ "eventDate": "1971",
+ "date": "2026-12-10T01:10:12.263Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "En 1971, un equipo liderado por Philip Zimbardo en la Universidad de Stanford instaló una prisión ficticia en un sótano. El objetivo inicial era estudiar cómo influía un ambiente extremo en la conducta humana según los roles de guardia y cautivo, pero la simulación pronto se descontroló y obligó a suspenderla de forma prematura durante su primera semana de desarrollo.",
+ "sections": [
+  {
+   "title": "Orígenes y selección de los participantes",
+   "body": "La Armada de los Estados Unidos subvencionó la investigación con el fin de hallar una explicación a los conflictos presentes en su sistema penitenciario y en el del Cuerpo de Marines. Los investigadores buscaban comprobar si existía una disposición previa que llevara a los guardias y convictos a cometer abusos de manera frecuente.\n\nPara llevar a cabo la simulación, se publicaron anuncios en diarios ofreciendo una paga diaria de 15 dólares a voluntarios universitarios. De los setenta candidatos que respondieron a la convocatoria, los organizadores seleccionaron a veinticuatro jóvenes que consideraron estables y saludables tras una evaluación psicológica previa.\n\nEl grupo seleccionado fue dividido en dos mitades mediante el lanzamiento de una moneda, asignando de forma totalmente aleatoria los papeles de prisioneros y guardias. A pesar de que los cautivos mencionaron después que los guardias tenían una complexión más robusta, no existían diferencias físicas reales u objetivas entre ambos grupos."
+  },
+  {
+   "title": "Condiciones y dinámicas de despersonalización",
+   "body": "Los investigadores implementaron diversas medidas destinadas a fomentar la desorientación y la desindividualización de los participantes. Los guardias recibieron uniformes de inspiración militar, porras y gafas de espejo con el propósito de evitar el contacto visual directo, operando en turnos mientras regresaban a sus hogares durante las horas libres.\n\nPor su parte, los prisioneros fueron obligados a vestir únicamente batas de muselina sin ropa interior y sandalias con tacones de goma para generar incomodidad y posturas corporales no familiares. Asimismo, se les asignaron números cosidos a sus uniformes en lugar de sus nombres reales, y llevaban medias en la cabeza y cadenas en los tobillos.\n\nAntes de iniciar, la policía real de Palo Alto colaboró deteniendo de forma sorpresiva en sus domicilios a los participantes seleccionados como prisioneros bajo cargos simulados de robo. Tras pasar por el proceso completo de fichaje y lectura de derechos, fueron ingresados en la prisión instalada en el sótano."
+  },
+  {
+   "title": "Escalada de tensión y abusos durante la simulación",
+   "body": "El segundo día del estudio se desató un motín cuando los prisioneros intentaron rebelarse contra las condiciones impuestas. Los guardias respondieron presentándose como voluntarios para realizar horas extra y disolvieron la protesta utilizando extintores sin la supervisión directa del equipo de investigadores.\n\nPara evitar futuras rebeliones, los guardias adoptaron tácticas orientadas a dividir a los cautivos mediante la creación de bloques de celdas diferenciados entre buenos y malos, introduciendo la falsa idea de que existían informantes. Con el paso del tiempo, el trato se tornó sádico y humillante, incluyendo restricciones severas en el uso de los sanitarios y castigos físicos.\n\nLa situación afectó notablemente la salud mental de los participantes, generando llantos, pensamiento desorganizado y trastornos emocionales agudos. Dos de los prisioneros sufrieron traumas tan severos que debieron ser retirados de la simulación y reemplazados por otros voluntarios."
+  },
+  {
+   "title": "Intervención externa y cancelación del estudio",
+   "body": "Durante el desarrollo del experimento, uno de los prisioneros de reemplazo inició una huelga de hambre al verse horrorizado por el comportamiento de los guardias, lo que derivó en su reclusión temporal en un compartimento solitario. El resto de los internos optó por conservar sus mantas antes que liberarlo de dicho confinamiento.\n\nEl propio Philip Zimbardo reconoció su implicación creciente en la dirección activa de la prisión ficticia, llegando a enfadarse cuando las autoridades policiales locales rechazaron su solicitud de trasladar a los reclusos a un calabozo real por motivos de seguridad.\n\nEl estudio concluyó de manera abrupta al sexto día, ocho jornadas antes de lo planeado. La decisión se tomó después de que Christina Maslach, una estudiante de posgrado ajena al proyecto, cuestionara la moralidad y las pésimas condiciones de la supuesta prisión durante una visita de entrevistas."
+  },
+  {
+   "title": "Conclusiones y señalamientos sobre la validez",
+   "body": "En el ámbito de la psicología, los resultados suelen interpretarse como un apoyo a las teorías de la atribución situacional por encima de la disposicional. Se argumenta que fue el contexto y la situación los causantes de la conducta de los participantes y no sus personalidades individuales.\n\nNo obstante, el estudio recibió múltiples críticas relacionadas con su falta de ética y sus limitaciones metodológicas dentro del campo científico. Diversos críticos señalaron la ausencia de controles tradicionales, el papel directivo del investigador principal y la alta subjetividad en las observaciones registradas.\n\nEntre los cuestionamientos adicionales se destacó la posible actuación de un rol preconcebido por parte de los voluntarios, el tamaño reducido de la muestra analizada y las dudas sobre su validez ecológica al compararlo con las condiciones reales que se viven en una prisión convencional."
+  }
+ ],
+ "facts": [
+  "Los guardias seleccionaron sus propios uniformes caqui de inspiración militar en un almacén y adoptaron el uso de gafas de espejo inspirados por una película.",
+  "Uno de los prisioneros desarrolló un sarpullido psicosomático en todo el cuerpo tras enterarse de que su solicitud de libertad condicional había sido rechazada.",
+  "El investigador Philip Zimbardo admitió haberse enfadado cuando la policía local se negó a recibir temporalmente a los participantes en sus celdas reales."
+ ],
+ "conclusion": "El experimento de la cárcel de Stanford sigue siendo un referente debatido en la historia de la psicología para comprender los límites de la influencia institucional, el comportamiento humano en entornos simulados y la controversia sobre la ética en la investigación de campo.",
+ "sources": [
+  {
+   "name": "Wikipedia: Experimento de la cárcel de Stanford (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Experimento_de_la_c%C3%A1rcel_de_Stanford"
+  }
+ ]
+}
