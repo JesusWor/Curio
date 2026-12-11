@@ -1,0 +1,44 @@
+{
+ "id": "ea7e9b8f61fc4739",
+ "categoryId": "environment",
+ "title": "El escudo invisible de la Tierra y su frágil equilibrio",
+ "subtitle": "Historia y consecuencias de la disminución del ozono estratosférico",
+ "eventDate": "1985",
+ "date": "2026-12-11T03:40:50.725Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "La atmósfera terrestre resguarda la vida gracias a una capa de gas que frena la radiación solar peligrosa. A mediados de la década de 1980, la sorpresa sacudió a la comunidad científica al descubrirse un alarmante adelgazamiento en la región polar sur, un fenómeno que movilizó a las naciones hacia acuerdos globales sin precedentes.",
+ "sections": [
+  {
+   "title": "El funcionamiento y la importancia del ozono estratosférico",
+   "body": "Casi la totalidad de la radiación ultravioleta del Sol que llega a la estratosfera se convierte en calor mediante una reacción química que recicla de forma continua las moléculas de ozono. Este ciclo comienza cuando la radiación solar rompe el oxígeno molecular, generando átomos altamente reactivos que se combinan para formar nuevamente ozono.\n\nA pesar de que todo el ozono atmosférico formaría una capa muy delgada en condiciones normales, su concentración resulta suficiente para absorber la luz ultravioleta. De este modo, la capa actúa como un escudo protector indispensable para la vida en el planeta.\n\nConcentrada principalmente en la estratosfera, esta capa cumple la función vital de depurar el aire y filtrar los rayos procedentes del espacio. Sin este filtro natural, la existencia de cualquier forma de vida en la superficie terrestre sería imposible."
+  },
+  {
+   "title": "Los clorofluorocarbonos y la acción catalítica del cloro",
+   "body": "Desde los años 1970 surgió la preocupación por el impacto de los clorofluorocarbonos, conocidos comercialmente como freones y sintetizados desde la década de 1930. Debido a que son inertes, no tóxicos y volátiles, se emplearon masivamente como refrigerantes, propelentes y disolventes.\n\nAl ser poco reactivos, estos compuestos ascienden lentamente hacia la estratosfera sin sufrir alteraciones. Una vez allí, la radiación ultravioleta los descompone, liberando átomos de cloro que destruyen las moléculas de ozono mediante reacciones en cadena.\n\nSe ha documentado que un solo átomo de cloro puede destruir más de cien mil moléculas de ozono antes de ser eliminado por otra reacción. La presencia de monóxido de cloro en la estratosfera ha servido para comprobar este mecanismo de destrucción."
+  },
+  {
+   "title": "Causas naturales y otros factores de alteración atmosférica",
+   "body": "Existen investigaciones que señalan la existencia de fuentes naturales de cloro y flúor, como las sales que escapan de los océanos en forma de aerosoles o los gases emitidos por erupciones volcánicas. No obstante, gran parte de este cloro natural es arrastrado por las lluvias antes de llegar a la estratosfera.\n\nLa actividad solar también influye en la dinámica del ozono, ya que una mayor irradiación genera tanto una mayor producción de este gas como un incremento de los óxidos de nitrógeno que reducen su concentración. Asimismo, los gases expulsados por aviones supersónicos contribuyen a este proceso.\n\nPor otro lado, diversas investigaciones advierten que el crecimiento de la actividad espacial podría retrasar la recuperación del ozono. Los lanzamientos de cohetes y la reentrada de satélites liberan contaminantes que modifican la química de la estratosfera."
+  },
+  {
+   "title": "El vórtice polar y la formación del agujero antártico",
+   "body": "Durante el invierno en la estratosfera antártica se forma una corriente de aire conocida como torbellino polar. El aire atrapado en su interior adquiere temperaturas extremadamente bajas, lo que propicia la aparición de nubes polares estratosféricas compuestas por partículas de hielo.\n\nEstas nubes funcionan como superficies para reacciones químicas que transforman compuestos estables en moléculas de cloro reactivas. Al comenzar la primavera, la luz solar separa este cloro en átomos altamente reactivos que destruyen de forma masiva el ozono.\n\nEl aislamiento generado por el vórtice impide que aire más cálido y rico en ozono proveniente de los trópicos fluya hacia el polo para reemplazar el gas destruido. Esta situación resulta menos grave en el Ártico debido a que las temperaturas son más altas y el torbellino no perdura tanto tiempo."
+  },
+  {
+   "title": "La respuesta internacional y el Protocolo de Montreal",
+   "body": "Ante la creciente evidencia científica sobre el deterioro atmosférico, diversos países comenzaron a prohibir los CFC en aerosoles durante la década de 1970. En 1985 se firmó el Convenio de Viena para fomentar la investigación y la cooperación internacional en la materia.\n\nEl descubrimiento del agujero de ozono en la Antártida impulsó la adopción del Protocolo de Montreal en 1987, donde los firmantes se comprometieron a reducir la producción de clorofluorocarbonos. Reuniones posteriores en Londres y Copenhague aceleraron los plazos para su eliminación total.\n\nGracias a estas medidas, las concentraciones de CFC en la atmósfera han disminuido desde el año 2000 a un ritmo constante. Aunque persisten incertidumbres asociadas al calentamiento global, las mediciones por satélite indican que el agujero se está reduciendo."
+  }
+ ],
+ "facts": [
+  "En el año 1989, el físico italiano Antonino Zichichi propuso la inusual idea de lanzar misiles repletos de ozono para intentar tapar el agujero detectado en la Antártida.",
+  "Las primeras mediciones del agujero de ozono realizadas por satélite fueron inicialmente rechazadas por los sistemas de control de calidad porque los valores eran tan bajos que se filtraron como errores de medición."
+ ],
+ "conclusion": "El Protocolo de Montreal es considerado el acuerdo medioambiental más exitoso de la historia moderna. Aunque la recuperación total de la estratosfera tomará varias décadas y enfrenta desafíos derivados del cambio climático, la disminución paulatina de los compuestos dañinos demuestra que la cooperación internacional puede mitigar los impactos ambientales provocados por la actividad humana.",
+ "sources": [
+  {
+   "name": "Wikipedia: Agujero de la capa de ozono (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Agujero_de_la_capa_de_ozono"
+  }
+ ]
+}

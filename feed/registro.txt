@@ -1,2 +1,38 @@
-2026-12-10T04:02:42.486Z
-Lecturas nuevas: 0
+2026-12-11T03:44:21.520Z
+economics
+  publicada: Cuando el crédito fácil derribó la economía mundial
+astronomy
+  descartada (la fuente no es adecuada): https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/
+  publicada: Construir hogares en el espacio: las pruebas de manufactura en órbita
+society
+  publicada: El círculo del cosmos: geometría, rito y mente en el mandala
+feminism
+  publicada: La lucha por el sufragio femenino en Gran Bretaña
+science
+  publicada: El misterio de la galaxia primitiva que dejó de crear estrellas
+latam-history
+  publicada: La pluma del mestizaje andino en el Renacimiento
+psychology
+  publicada: Cuando una primera impresión nubla el juicio
+technology
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/desaparece-la-mancha-oleosa-del-buque-con-7-000-toneladas-de-gasoleo-mientras-se-estudia-su-remolque
+  publicada: El colapso en cadena de la nube corporativa
+geography
+  publicada: El coloso sumergido del mar del Coral
+art
+  publicada: El caballete ante el dolor y la memoria
+world-history
+  publicada: La caída de los Estuardo y el giro parlamentario inglés
+philosophy
+  publicada: La condición humana frente al absurdo según Albert Camus
+environment
+  descartada (no pertenece al tema): https://www.agenciasinc.es/Noticias/el-secreto-de-la-medusa-inmortal-celulas-que-se-reinventan
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/un-fosil-de-hace-270-millones-de-anos-revela-los-origenes-de-la-audicion-terrestre
+  nada útil en https://www.agenciasinc.es/feed/Tierra (0 demasiado cortas)
+  descartada (quedó muy corta: 352 palabras): https://es.wikipedia.org/wiki/Protocolo_de_Kioto
+  publicada: El escudo invisible de la Tierra y su frágil equilibrio
+events
+  publicada: Las llamas de Roma
+inventions
+  publicada: La evolución técnica de la fotografía
+Lecturas nuevas: 15
