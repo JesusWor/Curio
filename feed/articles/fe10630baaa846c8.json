@@ -1,0 +1,45 @@
+{
+ "id": "fe10630baaa846c8",
+ "categoryId": "inventions",
+ "title": "La chispa que enlazó continentes: el surgimiento del telégrafo eléctrico",
+ "subtitle": "De las cadenas humanas a los cables transatlánticos que transformaron el flujo de mensajes",
+ "eventDate": "1844",
+ "date": "2026-12-13T01:51:49.483Z",
+ "minutes": 6,
+ "generated": true,
+ "intro": "En 1746, el científico francés Jean Antoine Nollet formó un círculo con cerca de doscientos monjes enlazados por alambres de hierro a lo largo de 1.6 kilómetros. Al mandar una descarga eléctrica mediante botellas de Leyden, vio que todos brincaron casi al mismo instante. Aquella curiosa prueba demostró la pasmosa rapidez con la que viaja la electricidad. Pasarían varias décadas antes de transformar ese chispazo en la primera red de telecomunicación capaz de desplazar a los semáforos ópticos.",
+ "sections": [
+  {
+   "title": "Los primeros ensayos electrostáticos y electroquímicos",
+   "body": "Antes de contar con líneas eficientes, surgieron propuestas que empleaban la atracción electrostática. En 1753, un autor anónimo propuso tender un alambre por cada letra del abecedario para mover bolitas de médula. Más adelante, en 1774, Georges-Louis Le Sage fabricó el primer modelo eléctrico con 26 alambres separados, aunque sólo cubría distancias cortas. Estos ensayos se dejaron de lado en Europa por resultar poco prácticos y carecer de una utilidad duradera.\n\nEl panorama mejoró en 1800 cuando Alessandro Volta ideó la pila voltaica, suministrando corriente continua de baja tensión. Con esta fuente de energía constante, Samuel Thomas von Sömmerring diseñó en 1809 un aparato electroquímico inspirado en las ideas de Francisco Salvá Campillo de 1804. El dispositivo empleaba tubos con ácido que producían burbujas de hidrógeno para revelar las letras de manera secuencial, logrando un alcance de pocos kilómetros."
+  },
+  {
+   "title": "El salto al electromagnetismo y las agujas indicadoras",
+   "body": "El rumbo de la telegrafía cambió en 1820 cuando Hans Christian Ørsted descubrió que la corriente eléctrica desviaba la aguja de una brújula. Aprovechando este principio, Johann Schweigger fabricó el galvanómetro rodeando la brújula con una bobina de alambre. Tiempo después, William Sturgeon creó el electroimán en 1825. Para 1831, Joseph Henry perfeccionó estos dispositivos y más tarde, en 1835, diseñó el relé electromecánico para detectar corrientes débiles en cables muy largos.\n\nPavel Schilling concibió en Rusia un equipo electromagnético en 1832. Su emisor contaba con 16 teclas similares a las de un piano y su receptor empleaba seis galvanómetros con agujas suspendidas en seda. Aunque al principio requirió ocho conductores para operar, Schilling redujo el enlace a dos cables e implementó una transmisión binaria. El inventor logró enlazar habitaciones de su departamento y probó exitosamente tendidos subterráneos y submarinos en San Petersburgo.\n\nEn Alemania, Carl Friedrich Gauss y Wilhelm Weber montaron en 1833 una línea de 1200 metros sobre los tejados de Gotinga. Unieron la universidad con el observatorio astronómico mediante impulsos de voltaje positivos y negativos. La línea transmitía caracteres usando una codificación binaria de 5 bits generada con una bobina móvil. Con el apoyo financiero de Alexander von Humboldt, este telégrafo abrió paso a la primera línea instalada en un ferrocarril alemán en 1835."
+  },
+  {
+   "title": "La consolidación comercial de Cooke, Wheatstone y Morse",
+   "body": "En Inglaterra, William Fothergill Cooke y Charles Wheatstone patentaron en 1837 el primer telégrafo eléctrico comercial, poniéndolo en servicio sobre el Great Western Railway en 1839. Su aparato operaba con un cuadrante de diez botones y carecía de minúsculas, signos de puntuación y cuatro letras: C, J, Q y Z. Estas omisiones tipográficas derivaban directamente de la geometría del panel y solían forzar a los operadores a reemplazar términos durante la recepción.\n\nMientras tanto, Samuel Morse concibió su propio diseño tras escuchar charlas de barco sobre electromagnetismo en 1836. Construyó un mecanismo rudimentario con un caballete, piezas de reloj y un péndulo. Junto con Alfred Vail, desarrolló un código binario estructurado con puntos, rayas y pausas. Su diseño original sólo cubría 12 metros de distancia, pero los potentes electroimanes ideados por Vail hicieron posible que las señales se transmitieran a través de cables deficientes.\n\nCon 30 000 dólares aprobados por el Congreso estadounidense en 1843, Morse tendió 60 kilómetros entre Baltimore y Washington. El 24 de mayo de 1844, Morse envió desde el Capitolio el célebre mensaje bíblico que inauguró formalmente el trayecto. A partir de esa demostración, el modelo de Morse y Vail se propagó velozmente durante las siguientes dos décadas, relegando la carrera pictórica del inventor para centrarse en expandir su sistema alámbrico."
+  },
+  {
+   "title": "La automatización del texto: de Hughes a Baudot y Creed",
+   "body": "En 1856, David Edward Hughes inventó un telégrafo impresor con teclado similar al de un piano, capaz de estampar texto ordinario a 60 palabras por minuto. Como Morse dominaba las patentes en Estados Unidos, Hughes se trasladó a Europa, donde Napoleón III adquirió su creación. No obstante, el sistema exigía pedalear para impulsar la maquinaria y requería gran sincronía rítmica para no trabar la rueda tipográfica al enviar letras consecutivas del alfabeto.\n\nAños después, Émile Baudot simplificó esta operación mediante un teclado de cinco teclas, dos para la mano izquierda y tres para la derecha. Basado en esquemas de Bernhard Meyer y la codificación de 5 bits, creó un distribuidor electromecánico que permitía enviar múltiples mensajes en un mismo canal. Adoptado por Francia en 1877 entre París y Burdeos, el aparato requería que el operador mantuviera una cadencia constante de dos pulsaciones por segundo.\n\nLa mecanización definitiva llegó con Frederick George Creed, quien ideó a inicios del siglo XX un teclado que perforaba cintas con aire comprimido. Su impresora automática leía la cinta y escribía a una velocidad de 200 palabras por minuto, tecnología adoptada por el periódico Daily Mail. De esta base surgieron las redes Télex en la década de 1930, que usaban marcado rotativo telefónico para interconectar terminales y enviar datos confiables a bajo costo."
+  },
+  {
+   "title": "La conquista oceánica y el alcance del dominio británico",
+   "body": "Al extenderse las redes terrestres hacia 1850, el agua presentó dificultades severas debido al retardo eléctrico que distorsionaba las señales submarinas. William Thomson dedujo la Ley de los Cuadrados, concluyendo que al multiplicar por diez la longitud sumergida, la velocidad disminuía cien veces. Pese a que el cable transatlántico de 1858 se arruinó a las pocas semanas de transmitir telegramas oficiales, comprobó que la comunicación intercontinental era enteramente posible.\n\nEn 1866, el vapor Great Eastern desplegó un cable blindado mucho más grueso que resistió las profundidades del Atlántico sin romperse. Los tripulantes también lograron rescatar un tramo extraviado a 1100 kilómetros, soldándolo para formar un circuito de más de 6400 kilómetros. Bastaba una pequeña batería de dedal con ácido para alimentar la línea, asegurando un enlace continuo que conectó a Irlanda con Terranova sin interrupciones prolongadas desde esa fecha.\n\nRespaldado por su capacidad industrial, el Reino Unido tendió cables hacia la India en 1870 y completó la conexión del Pacífico en 1902. A inicios del siglo XX, la mayoría de las líneas atlánticas pasaban bajo su control directo. Esta hegemonía obligó a rivales como Alemania y Francia a canalizar sus despachos por enlaces británicos y a inventar códigos cifrados para evitar el espionaje gubernamental al estallar la guerra en 1914."
+  }
+ ],
+ "facts": [
+  "David Edward Hughes no pretendía revolucionar las comunicaciones cuando ideó su telégrafo, sino crear un aparato que transcribiera en un papel las notas musicales mientras él tocaba el piano.",
+  "El primer mensaje de 99 palabras que la reina Victoria mandó por cable submarino al mandatario estadounidense James Buchanan en 1858 demoró 16 horas y media en llegar completo a su destino.",
+  "El sociólogo Armand Mattelart puntualizó que la supuesta capacidad democratizadora del invento fue contradicha por el embargo de claves y las prohibiciones estatales impuestas con el argumento de la seguridad interna."
+ ],
+ "conclusion": "La primacía del telégrafo menguó tras el diseño de los mensajes cortos por Matti Makkonen en 1985 y el auge del correo electrónico en Internet, medios que permitieron redactar sin intermediarios. Western Union cesó sus operaciones telegráficas en 2006 e India clausuró su red estatal en 2014. No obstante, el sistema Morse aún se aprovecha en la navegación aérea para sintonizar radiobalizas y entre entusiastas de las frecuencias de radioafición.",
+ "sources": [
+  {
+   "name": "Wikipedia: Telégrafo (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Tel%C3%A9grafo"
+  }
+ ]
+}

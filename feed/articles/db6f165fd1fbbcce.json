@@ -1,0 +1,44 @@
+{
+ "id": "db6f165fd1fbbcce",
+ "categoryId": "technology",
+ "title": "La celda galvánica y la obtención de energía eléctrica",
+ "subtitle": "Principios y funcionamiento de las celdas electroquímicas",
+ "eventDate": "1800",
+ "date": "2026-12-13T01:59:53.320Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "La celda galvánica o voltaica es un dispositivo electroquímico que genera energía eléctrica a partir de reacciones redox espontáneas en su interior. Este sistema utiliza dos metales diferentes conectados por un puente salino o separados por una membrana porosa para producir corriente.",
+ "sections": [
+  {
+   "title": "Antecedentes históricos",
+   "body": "En 1780, Luigi Galvani descubrió que al poner en contacto dos metales diferentes y tocar con ellos un nervio de un anca de rana, los músculos de la extremidad se contraían. Este fenómeno fue denominado electricidad animal por su descubridor.\n\nEl descubrimiento de Galvani sirvió como modelo para el diseño de la primera pila. A partir de estos trabajos, Alessandro Volta inventó la pila voltaica en 1800, la cual comparte similitudes con la celda galvánica.\n\nEstos descubrimientos iniciales sentaron las bases técnicas y teóricas que allanaron el camino para el desarrollo posterior de las baterías eléctricas modernas."
+  },
+  {
+   "title": "Estructura y componentes",
+   "body": "Una celda galvánica se compone de dos semipilas o electrodos que deben mantenerse separados físicamente para evitar que las soluciones se mezclen. Cada semipila consta típicamente de un metal sumergido en una solución de su propia sal.\n\nPara lograr la separación y permitir el funcionamiento, se emplea un puente salino o una placa porosa. Estos elementos impiden la mezcla directa al tiempo que permiten el flujo necesario de aniones entre las semiceldas.\n\nEn el caso específico de una pila con zinc y cobre, el zinc actúa como el metal más reductor. Cuando se conecta un dispositivo, el electrodo de zinc se disuelve y el cobre se deposita sobre el electrodo correspondiente."
+  },
+  {
+   "title": "Voltaje y reacciones",
+   "body": "El voltaje total de una pila galvánica se obtiene sumando los potenciales de sus dos semipilas. Este valor puede medirse conectando un voltímetro de alta resistencia a los dos electrodos sin que fluya una corriente significativa.\n\nEl potencial estándar de la pila se calcula utilizando una tabla de potenciales estándar. Se resta el valor menos positivo del valor más positivo correspondiente a cada una de las semirreacciones implicadas.\n\nAsimismo, los potenciales reales de semicelda deben calcularse mediante la ecuación de Nernst, ya que los solutos rara vez se encuentran en condiciones estándar. La tensión también puede verse afectada por la temperatura y los cambios en las concentraciones."
+  },
+  {
+   "title": "Notación y estándares",
+   "body": "Las celdas galvánicas se describen mediante una notación convencional que indica los componentes del ánodo y del cátodo. En esta representación, las barras verticales denotan interfaces físicas.\n\nLa doble barra vertical en la notación representa una unión líquida con potencial de unión cero, como es el caso del puente salino utilizado para conectar las soluciones acuosas.\n\nComo parte de los desarrollos históricos, la celda Weston se adoptó en 1911 como un estándar internacional para el voltaje gracias a que su solución saturada proporciona un valor muy reproducible."
+  },
+  {
+   "title": "Corrosión galvánica",
+   "body": "La corrosión galvánica es un proceso de degradación electroquímica que afecta a los metales cuando estos entran en contacto entre sí en presencia de un electrólito como el agua salada.\n\nEste tipo de corrosión también puede llegar a formarse si un mismo metal se expone de manera simultánea a dos concentraciones diferentes de un electrólito.\n\nComo resultado de la exposición, el potencial electroquímico generado produce una corriente eléctrica que termina por disolver de forma electrolítica el material menos noble."
+  }
+ ],
+ "facts": [
+  "En el uso común, la palabra pila se refiere a una celda galvánica única, mientras que una batería consta de varias celdas conectadas en serie o paralelo.",
+  "La celda Weston fue adoptada como un estándar internacional para el voltaje en 1911 utilizando una amalgama de mercurio y cadmio."
+ ],
+ "conclusion": "La celda galvánica representa un principio fundamental de la electroquímica que permite transformar reacciones químicas espontáneas en energía eléctrica útil. Su comprensión abarca desde los primeros experimentos con tejidos biológicos hasta el cálculo riguroso de potenciales mediante la termodinámica y las ecuaciones de Nernst.",
+ "sources": [
+  {
+   "name": "Wikipedia: Celda galvánica (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Celda_galv%C3%A1nica"
+  }
+ ]
+}
