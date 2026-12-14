@@ -1,0 +1,45 @@
+{
+ "id": "e0007514e2f101ba",
+ "categoryId": "environment",
+ "title": "La noche en que una prueba de seguridad desató el fuego atómico",
+ "subtitle": "Crónica, causas y efectos de la peor catástrofe ambiental en la historia de la energía nuclear civil",
+ "eventDate": "26 de abril de 1986",
+ "date": "2026-12-14T01:15:03.297Z",
+ "minutes": 6,
+ "generated": true,
+ "intro": "Durante la madrugada del 26 de abril de 1986, los técnicos de la central de Chernóbil intentaban realizar un ensayo para verificar si las turbinas de vapor podían alimentar las bombas de enfriamiento ante un apagón imprevisto. Sin embargo, esa misma maniobra, diseñada para prevenir contingencias, terminó por romper los equilibrios térmicos del cuarto reactor. Minutos después sobrevino una violenta explosión que arrojó toneladas de materiales radiactivos a la atmósfera y detonó una de las mayores crisis ecológicas del planeta.",
+ "sections": [
+  {
+   "title": "Un ensayo demorado y reactores sin contención",
+   "body": "La planta nuclear de Chernóbil se localizaba a 18 kilómetros de la urbe del mismo nombre y a 110 kilómetros al norte de Kiev. Sus cuatro reactores RBMK-1000 generaban 1000 MW cada uno entre 1977 y 1983. Estas instalaciones no satisfacían los estándares de seguridad civil de Occidente, pues los bloques 1 y 2 carecían por completo de edificios de contención, mientras que los bloques 3 y 4 contaban solo con un blindaje biológico superior.\n\nPara verificar que la inercia de la turbina sostuviera la electricidad básica durante una falla antes de encender los generadores diésel, se programó una prueba el 25 de abril. Dicho procedimiento venía postergándose en 3 ocasiones desde 1982. La jornada exigía disminuir la potencia del sistema, pero el controlador de la red eléctrica de Kiev ordenó frenar el descenso por la alta demanda de la tarde, lo que provocó una demora de 10 horas.\n\nEse gran retraso provocó que el turno diurno, previamente instruido para realizar la maniobra, se retirara de las instalaciones. La tarea recayó en el personal del turno nocturno, encabezado por Aleksandr Akímov y con Leonid Toptunov a cargo de la operación del reactor. Los nuevos operadores disponían de muy poco tiempo, manuales ambiguos e incompletos y desconocían particularidades técnicas del sistema, en un reactor que ya acumulaba horas funcionando en un régimen bajo poco conveniente."
+  },
+  {
+   "title": "La trampa de xenón y el botón de emergencia",
+   "body": "La permanencia en baja potencia desató el envenenamiento por xenón-135, un gas que absorbe neutrones y frena la reacción en cadena. La potencia cayó abruptamente a 30 MW, muy por debajo de los valores seguros. Para contrarrestar esta caída imprevista, los técnicos desactivaron controles automáticos y extrajeron manualmente la mayoría de las barras de control. De las 211 barras existentes, dejaron apenas 8 insertadas, desobedeciendo la norma que fijaba conservar al menos 30 barras colocadas.\n\nA la 01:23:05 dio inicio el experimento y se interrumpió el paso de vapor hacia las turbinas. La caída en el suministro de agua hacia el núcleo aumentó las bolsas de vapor. En el modelo RBMK, este fenómeno genera un coeficiente de vacío positivo que dispara la reactividad nuclear en lugar de frenarla. El calor creciente evaporó más líquido y formó un ciclo destructivo que la reducida regulación automática de barras ya no pudo contener.\n\nA la 01:23:40 se registró la pulsación del botón AZ-5 para apagar el sistema de urgencia e introducir todas las barras. No obstante, las barras poseían puntas de grafito que desplazaron el agua antes del material de boro, detonando una súbita subida de potencia en la parte inferior del núcleo. La energía trepó a unos 30 000 MW, el combustible se resquebrajó y una fuerte presión interna provocó el colapso inmediato."
+  },
+  {
+   "title": "El estallido y el combate ciego contra el fuego",
+   "body": "La explosión expulsó la tapa protectora de 2000 toneladas del reactor 4 y arrojó fragmentos de combustible y grafito ardiente sobre las instalaciones aledañas. En la sala de máquinas el bitumen del techo facilitó el fuego y se generaron 5 incendios cerca del reactor 3. Varios operarios sufrieron lesiones de inmediato y el cuerpo del ingeniero Valeri Jodemchuk quedó sepultado para siempre bajo los escombros de la sala de bombas destruida.\n\nLos bomberos acudieron de inmediato para evitar que el fuego invadiera otros sectores. Las mediciones ambientales resultaban complejas porque varios dosímetros de alta graduación estaban enterrados o dañados, mientras que los aparatos portátiles marcaban un tope de 3,6 R/h y se trababan. En realidad, diversas zonas registraban hasta 30 000 R/h, donde una dosis letal se recibía en menos de un minuto. El desconocimiento llevó a creer que la estructura permanecía intacta.\n\nSin equipos idóneos de protección, ingenieros y socorristas se mantuvieron en el área bombeando agua y apagando escombros. La absorción de dosis extremas causó síndrome de irradiación aguda en 134 personas hospitalizadas, de las cuales 28 fallecieron durante las semanas posteriores. Entre los fallecidos figuraron Aleksandr Akímov y Leonid Toptunov, quienes sufrieron quemaduras generalizadas en el cuerpo tras haber intentado restablecer el flujo de agua al reactor siniestrado."
+  },
+  {
+   "title": "La fuga atmosférica y las obras de aislamiento",
+   "body": "El incendio continuó activo durante 10 días, expulsando a la atmósfera unos 5,2 exabecquerelios de material radiactivo, cifra comparable al impacto de 400 bombas atómicas de Hiroshima. Para sofocarlo, helicópteros militares vertieron cerca de 5000 toneladas de plomo, arena, arcilla, dolomita y boro. No obstante, revisiones posteriores comprobaron que las cargas no dieron en el blanco, dañando más el blindaje biológico y dispersando otros radionucleidos en el aire.\n\nEl escape no fue reportado de inmediato por Moscú; las sospechas surgieron cuando operarios de la planta sueca de Forsmark detectaron radioactividad en sus ropas el 27 de abril. Los vientos dispersaron partículas sobre gran parte de Europa y llegaron a Norteamérica. Bielorrusia recibió aproximadamente el 60 % de los sedimentos que cayeron sobre territorio soviético, formándose bolsas irregulares de contaminación según el clima de aquellos días.\n\nPara evitar que el núcleo caliente se hundiera y alcanzara aguas subterráneas, reservistas jóvenes excavaron un túnel que posteriormente se rellenó con hormigón. Luego, miles de trabajadores llamados liquidadores edificaron una estructura de acero y concreto conocida como el Sarcófago en 206 días. Diseñado para resistir cerca de 30 años, fue complementado en 2016 por el Nuevo Sarcófago, con una proyección para labores de desmantelamiento durante 100 años."
+  },
+  {
+   "title": "Secuelas ecológicas y discordia en los balances",
+   "body": "La descarga afectó de inmediato a los ecosistemas vecinos. Cuatro kilómetros cuadrados de pinares contiguos se secaron y adquirieron un tono marrón, zona nombrada el Bosque Rojo. Paralelamente, en 30 kilómetros a la redonda decayó la fertilidad biológica de animales y plantas. Sin embargo, al paso de las décadas y tras la retirada humana, la fauna silvestre prosperó y varias especies antes ausentes reaparecieron en abundancia en la reserva.\n\nLos residuos de cesio-137 y estroncio-90 pasaron a los suelos, plantas y hongos. En Europa persistieron restricciones para el ganado ovino, la recolección silvestre y el consumo de renos o jabalíes que ingirieron líquenes contaminados. Los análisis de salud causaron desacuerdos científicos: el Fórum de Chernóbil calculó unas 4000 muertes finales, mientras que reportes como el de Greenpeace proyectaron hasta 93 000 víctimas fatales atribuibles al desastre radiactivo."
+  }
+ ],
+ "facts": [
+  "En el cementerio de Rassokha, a 25 kilómetros de la planta, se encuentran arrumbados unos 1350 vehículos radiactivos, como camiones de bomberos y helicópteros usados en la emergencia.",
+  "En Gran Bretaña se llegaron a aplicar restricciones de emergencia sobre casi 9000 granjas y más de cuatro millones de ovejas para evitar carne con altos índices de radiación.",
+  "Cuba recibió y brindó atención médica a casi 24 000 pacientes afectados por radiaciones en el Hospital Pediátrico de Tarará, principalmente menores con estrés postraumático o cáncer."
+ ],
+ "conclusion": "La catástrofe de Chernóbil demostró cómo los defectos estructurales y los fallos de procedimiento en una prueba técnica pueden quebrar los balances de un reactor y esparcir contaminantes por continentes enteros. Entre suelos todavía bajo vigilancia y pronósticos médicos dispares, el área de exclusión permanece como testimonio material de la huella que la energía atómica fuera de control dejó sobre el medio ambiente.",
+ "sources": [
+  {
+   "name": "Wikipedia: Accidente de Chernóbil (artículo destacado o bueno, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Accidente_de_Chern%C3%B3bil"
+  }
+ ]
+}

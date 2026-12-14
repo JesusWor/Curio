@@ -1,0 +1,45 @@
+{
+ "id": "e494e3565af151e5",
+ "categoryId": "science",
+ "title": "El algoritmo que devuelve el sabor a la cerveza sin alcohol",
+ "subtitle": "Científicos en Bélgica descubren cómo recrear el cuerpo y la calidez del etanol con inteligencia artificial",
+ "eventDate": "2026",
+ "date": "2026-12-14T01:27:34.993Z",
+ "minutes": 6,
+ "generated": true,
+ "intro": "Quien prueba una cerveza sin alcohol suele notar que algo falta: se siente más dulce, ligera y menos satisfactoria al paladar. La causa no radica solo en la falta de alcohol como tal, sino en cómo el etanol transforma la solubilidad de otros aromas y produce calidez al tragar. Para descifrar esta compleja red sensorial, un equipo científico en Bélgica decidió recurrir al aprendizaje automático y crear mezclas naturales que devuelvan el cuerpo a estas bebidas.",
+ "sections": [
+  {
+   "title": "El reto del etanol en el vaso",
+   "body": "El etanol desempeña un papel determinante dentro de las bebidas fermentadas que va mucho más allá de su propio sabor. Esta molécula altera la solubilidad y la percepción de decenas de compuestos volátiles, lo que define el carácter de la bebida. Además, produce esa calidez distintiva al tragar que los consumidores asocian de inmediato con una cerveza auténtica, un rasgo ausente en las alternativas desalcoholizadas.\n\nDurante los últimos diez años, los métodos de elaboración de bebidas sin alcohol han registrado avances técnicos notables. Sin embargo, tanto las cervezas como los vinos y los destilados continúan presentando un desempeño inferior respecto a sus contrapartes tradicionales. Al retirar el alcohol, los preparados suelen tornarse más dulces y ligeros, lo que reduce la satisfacción al momento de degustarlos y limita su aceptación entre el público adulto.\n\nFrente a estas carencias sensoriales, los científicos belgas no buscan generar efectos embriagantes ni imitar la intoxicación propia del consumo alcohólico. El propósito central de las investigaciones consiste en brindar herramientas eficaces que faciliten la disminución del consumo de bebidas embriagantes. Al perfeccionar la experiencia del trago sin alcohol, se busca incentivar alternativas que resulten igual de atractivas para quienes desean moderar sus hábitos cotidianos."
+  },
+  {
+   "title": "La inteligencia artificial en la cervecería",
+   "body": "Para resolver el enigma del sabor, un grupo de científicos del Instituto de Biotecnología de Flandes y de la Universidad Católica de Lovaina recurrió a la informática avanzada. Liderados por el investigador Kevin Verstrepen, publicaron sus hallazgos en la revista Nature Communications. Su propuesta consistió en diseñar combinaciones precisas de aromatizantes naturales a través de modelos de aprendizaje automático capaces de reconstruir las sensaciones del alcohol.\n\nEl punto de partida del estudio consistió en un examen detallado de 174 cervezas comerciales pertenecientes a 12 estilos distintos. La muestra incluyó 38 marcas sin alcohol, definidas formalmente por registrar menos de un 0,5 % de volumen alcohólico. Para cada uno de los productos seleccionados, el equipo cuantificó minuciosamente 224 variables químicas con la meta de mapear la totalidad de sus componentes.\n\nA la información analítica de laboratorio se sumó una base sensorial robusta integrada por 81 descriptores específicos. Estos datos surgieron tanto de paneles integrados por catadores entrenados como de reseñas digitales compartidas por consumidores en diversas plataformas. Con este volumen masivo de variables, el aprendizaje automático procesó las intrincadas interacciones moleculares para señalar con exactitud cuáles sustancias intervenían de manera directa en la textura y el carácter."
+  },
+  {
+   "title": "Las moléculas de la textura y el ardor",
+   "body": "El análisis de datos determinó que la sensación de cuerpo y la densidad en boca dependen principalmente de dos componentes ya presentes en la cerveza: el glicerol y la dextrina. Según los algoritmos, estos dos elementos actúan en conjunto para evitar que la versión sin alcohol se perciba excesivamente acuosa. Al devolver densidad al líquido, se recupera parte de la presencia física que suele perderse tras desalcoholizar.\n\nEl perfil aromático asociado al alcohol requirió de una combinación de alcoholes superiores y ésteres derivados del proceso fermentativo. Entre ellos figuraron el propanol, el butanol y el acetato de etilo, a los que se sumaron pequeñas concentraciones de sulfuro de dimetilo. Aunque esta última sustancia resulta molesta en cantidades elevadas, su presencia mínima demostró ser indispensable para reforzar la identidad aromática que distingue a la cerveza.\n\nFaltaba resolver la calidez física que genera el alcohol en la garganta. Para recrear esa sensación térmica característica sin emplear etanol, los científicos decidieron añadir piperina, la molécula que causa el picor de la pimienta negra, junto con ácido nicotínico, que corresponde a una variante de vitamina B3. Esta formulación proporcionó el estímulo en garganta necesario para evocar el paso del trago alcohólico."
+  },
+  {
+   "title": "La armonía de un acorde químico",
+   "body": "El investigador doctoral Michiel Schreurs, primer autor del artículo, explicó que el modelo no reveló un único sustituto milagroso para el alcohol. Schreurs comparó este fenómeno con la música, donde se requiere la unión de varias notas para producir un acorde armónico. Al igual que en las melodías, el sabor equilibrado exige la participación simultánea de distintas moléculas en proporciones sumamente cuidadas para ser convincente.\n\nLas pruebas iniciales confirmaron la validez de dicha metáfora musical. Cuando los especialistas agregaron los compuestos por separado a las cervezas desalcoholizadas, los catadores rechazaron las muestras. Al elevar la concentración de cada ingrediente aislado para volverlo perceptible, la bebida adquiría notas artificiales y un paladar desbalanceado. El éxito residía exclusivamente en combinarlos en cantidades minuciosamente calibradas por los algoritmos predictivos.\n\nLas fórmulas balanceadas se sometieron a catas a ciegas en cervezas tipo lager y ale, incluidas marcas como Stella 0.0, Corona 0.0 y Karmeliet 0.4. La adición de las mezclas aumentó notablemente el cuerpo y la sensación alcohólica sin degradar la calidad global. Kevin Verstrepen remarcó que el balance fue tal que varios evaluadores llegaron a confundir estas formulaciones sin alcohol con productos etílicos auténticos."
+  },
+  {
+   "title": "Más allá de la malta y pasos futuros",
+   "body": "El equipo científico comprobó que estos principios químicos podían aplicarse fuera del ámbito cervecero. Al integrar la fórmula en un gin tonic sin alcohol, observaron un incremento en la calidez y en la percepción alcohólica general. En las sesiones evaluatorias, los catadores no detectaron diferencias considerables frente a un combinado convencional, registrando a la par una mayor aceptación general del trago preparado.\n\nDado que la levadura produce de forma natural muchos de estos compuestos aromáticos, la industria podría evitar el uso de aditivos químicos externos. Los autores sugieren que las cervecerías podrían seleccionar cepas específicas de levaduras para sintetizar directamente estas sustancias aromáticas durante la fermentación. De este modo, se obtendría una cerveza con mayor plenitud organoléptica sin necesidad de alterar los procesos tradicionales de manufactura.\n\nPese a los resultados prometedores, los autores aclararon que no existe una receta única válida para cualquier bebida. Cada producto cuenta con una matriz molecular particular que demanda ajustes personalizados en las dosis. Asimismo, el equipo enfatizó que antes de colocar estas fórmulas en el mercado comercial, será indispensable realizar estudios exhaustivos sobre seguridad alimentaria y verificar la respuesta de los consumidores en escenarios reales."
+  }
+ ],
+ "facts": [
+  "El picor de la pimienta negra, a través de la piperina, y la vitamina B3 se emplean para reproducir el ardor característico que el etanol deja en la garganta al deglutir.",
+  "En concentraciones elevadas el sulfuro de dimetilo es desagradable, pero en dosis mínimas resulta útil para fortalecer el perfil cervecero tradicional.",
+  "Las bebidas sin alcohol examinadas en la investigación se definieron como aquellas que contienen menos de un 0,5 % de volumen alcohólico."
+ ],
+ "conclusion": "Replicar el sabor del alcohol sin sus secuelas intoxicantes parecía un reto infranqueable para la industria cervecera. Gracias a la combinación de química fina y modelos computacionales, la ciencia ha demostrado que la experiencia de un buen trago no depende de una sola molécula, sino de la sincronía armónica entre textura, aroma y calidez.",
+ "sources": [
+  {
+   "name": "Agencia SINC (CC BY 4.0): Crean bebidas 0,0 con cuerpo, sabor y que ‘rascan’ como las alcohólicas",
+   "url": "https://www.agenciasinc.es/Noticias/crean-bebidas-0-0-con-cuerpo-sabor-y-que-rascan-como-las-alcoholicas"
+  }
+ ]
+}
