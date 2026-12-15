@@ -1,0 +1,44 @@
+{
+ "id": "0a0f7e5b4493bf70",
+ "categoryId": "inventions",
+ "title": "La invención de la pólvora",
+ "subtitle": "Historia, componentes y métodos de identificación de esta mezcla deflagrante",
+ "eventDate": "Siglo IX d. C.",
+ "date": "2026-12-15T07:44:15.451Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "La historia de la pólvora comienza en China cuando monjes taoístas buscaban un elixir para la inmortalidad. Esta mezcla deflagrante transformó las artes militares del ser humano al ser utilizada para propulsar proyectiles y en espectáculos pirotécnicos.",
+ "sections": [
+  {
+   "title": "Componentes y tipos",
+   "body": "La pólvora negra tradicional está compuesta por nitrato de potasio, carbono y azufre en proporciones específicas. Con el tiempo se desarrollaron otras variantes como la pólvora marrón, la pólvora blanca o sin humo y la pólvora flash para fotografía.\n\nLas ventajas de las pólvoras modernas incluyen un menor nivel de humo y menos residuos de combustión en el arma, lo que garantiza una mayor precisión en los disparos realizados por las tropas.\n\nEl descubrimiento de esta sustancia cambió el equilibrio de poder global, ya que las armas de fuego superaban en eficacia y capacidad de daño a las armas de combate cuerpo a cuerpo y a las armas arrojadizas."
+  },
+  {
+   "title": "Origen en China",
+   "body": "El salitre era conocido por los chinos desde antes del siglo I a. C. en combinaciones médicas. Los registros de su purificación datan de antes del 1200 d. C. y su nombre en chino significa medicina de fuego.\n\nLas fuerzas militares chinas emplearon armas y explosivos basados en pólvora contra los mongoles en la frontera norte. Tras conquistar China, los mongoles utilizaron esta tecnología militar en sus intentos de invasión.\n\nTextos como la obra china Wu Ching Tsung Yao del siglo XI proveen referencias de mezclas incendiarias. Además, se han encontrado evidencias arqueológicas de cañones de mano en Manchuria datados a finales del siglo XIII."
+  },
+  {
+   "title": "Expansión en Oriente Próximo",
+   "body": "Los musulmanes adquirieron el conocimiento de la pólvora entre 1240 y 1280. El sirio Hasan al-Rammah escribió recetas para la pólvora y descripciones de armas incendiarias en su obra de caballería militar.\n\nLa denominación que al-Rammah daba al salitre como nieve china y a los cohetes como flechas chinas sugiere que el conocimiento llegó a Oriente Próximo desde India y China, distribuido por los mongoles.\n\nManuscritos árabes indican que los mamelucos usaron el primer cañón de la historia y cañones de mano en la batalla de Ain Jalut contra los mongoles en 1260."
+  },
+  {
+   "title": "Llegada a Europa",
+   "body": "La pólvora fue introducida en Europa por los bizantinos y los árabes alrededor del 1200. La primera referencia a su fabricación en territorio europeo se encuentra en un documento de Roger Bacon de 1250.\n\nEn el siglo XIV la fabricación de pólvora ya se realizaba en Italia, Inglaterra y Alemania. El rey Alfonso XI de Castilla dejó la primera referencia escrita del empleo de la pólvora con fines militares en el sitio de Algeciras de 1343.\n\nDurante la segunda mitad del siglo XVI su producción se convirtió en un monopolio del Estado en la mayoría de los países europeos. Fue el único explosivo conocido hasta el descubrimiento del oro fulminante en 1585."
+  },
+  {
+   "title": "Uso en América y métodos de análisis",
+   "body": "La pólvora fue introducida en América por los conquistadores españoles y portugueses, quienes la utilizaron contra las civilizaciones locales y repusieron sus suministros usando yacimientos locales de salitre y azufre.\n\nHistóricamente, las armas de pólvora europea no ofrecieron una ventaja táctica inmediata ni causaron pánico, ya que los habitantes locales aprendieron a evitarlas. Las armas de fuego adquirieron una ventaja militar considerable con las armas de repetición a finales del siglo XIX.\n\nExisten diversos métodos científicos para determinar restos de pólvora en las manos del tirador, que incluyen pruebas químicas como la reacción de la brucina, métodos con microscopio de barrido electrónico y espectrofotometría."
+  }
+ ],
+ "facts": [
+  "La palabra china para pólvora significa literalmente medicina de fuego.",
+  "Hasan al-Rammah llamaba al salitre nieve china en sus manuscritos del siglo XIII."
+ ],
+ "conclusion": "La pólvora evolucionó desde un hallazgo accidental de alquimistas taoístas en China hasta convertirse en un componente fundamental de las armas de fuego y la pirotecnia en todo el mundo. Su desarrollo tecnológico modificó las estrategias bélicas a lo largo de los siglos y dio lugar a métodos científicos avanzados para su detección forense.",
+ "sources": [
+  {
+   "name": "Wikipedia: Pólvora (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/P%C3%B3lvora"
+  }
+ ]
+}

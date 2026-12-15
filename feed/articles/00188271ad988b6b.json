@@ -1,0 +1,45 @@
+{
+ "id": "00188271ad988b6b",
+ "categoryId": "economics",
+ "title": "La utilidad y el deseo en la economía moderna",
+ "subtitle": "Un recorrido por la teoría del valor subjetivo y sus debates",
+ "eventDate": "siglo XIX",
+ "date": "2026-12-15T07:56:52.717Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "Imagina que un objeto adquiere su precio no por el esfuerzo de fabricarlo, sino por el deseo que despierta en quien lo compra. Esta idea desafió la historia económica cuando los pensadores comenzaron a estudiar la mente de los consumidores y la escasez de los recursos.",
+ "sections": [
+  {
+   "title": "Orígenes y fundamentos conceptuales",
+   "body": "La teoría sostiene que el valor surge de la importancia que cada persona otorga a un bien para cumplir sus objetivos. Su creación se atribuye a William Stanley Jevons, Léon Walras y Carl Menger durante la segunda mitad del siglo XIX, consolidándose como un pilar clave de la Escuela Austriaca.\n\nAlgunas investigaciones históricas sugieren que esta perspectiva ya se manifestaba en la Edad Media y el Renacimiento, aunque no logró una aceptación generalizada en aquellos periodos.\n\nEl comercio voluntario implica que ambas partes consideran que lo que reciben tiene mayor valor que aquello a lo que renuncian, lo cual permite incrementar la riqueza social mediante la transferencia de propiedades."
+  },
+  {
+   "title": "Utilidad marginal y equilibrio",
+   "body": "Los consumidores experimentan niveles decrecientes de satisfacción al adquirir unidades adicionales de un mismo bien, un principio conocido como utilidad marginal.\n\nLas necesidades básicas como la alimentación se priorizan primero, pero al quedar cubiertas, el interés se desplaza hacia otros satisfactores según la importancia relativa que les otorgue el individuo.\n\nEn un entorno de mercado libre, la competencia entre quienes buscan comerciar genera precios de equilibrio basados en las percepciones mutuas del valor de los bienes y servicios ofrecidos."
+  },
+  {
+   "title": "La superación de la paradoja clásica",
+   "body": "Los economistas clásicos como David Ricardo distinguían entre el valor de uso y el valor de cambio, encontrando dificultades para conectar ambos conceptos de manera efectiva con los precios de mercado.\n\nLa necesidad de resolver la llamada paradoja de los diamantes y el agua impulsó de forma parcial el desarrollo de esta corriente subjetiva del valor.\n\nDesde la perspectiva de Menger, la producción misma se explicaba a través de la utilidad marginal, determinándose el salario por el valor del trabajo para otros y no por los costos estrictos de subsistencia."
+  },
+  {
+   "title": "Críticas desde la teoría marxista",
+   "body": "Paul Mattick argumentó que la teoría cae en un razonamiento circular, ya que pretende explicar los precios mediante la utilidad marginal, pero a la vez requiere de los precios previos para que el consumidor calcule su satisfacción.\n\nNikolái Bujarin e Isaak Rubin señalaron que el individualismo metodológico de esta postura oscurece el contexto histórico y naturaliza las conductas del capitalismo.\n\nMaurice Dobb criticó el sesgo individualista de la teoría por asumir que la utilidad es independiente de los precios y de la distribución del ingreso, elementos condicionados por la estructura social."
+  },
+  {
+   "title": "Objeciones científicas y metodológicas",
+   "body": "Por su parte, Federico Dertaube expuso diversas contradicciones y ambigüedades en la formulación original de Menger en relación con la escasez, el movimiento de los precios y el dinero."
+  }
+ ],
+ "facts": [
+  "La teoría del valor subjetivo busca explicar la paradoja del agua y los diamantes que desconcertó a los economistas clásicos.",
+  "El intercambio voluntario puede incrementar la riqueza de la sociedad mediante la transferencia de propiedad hacia quienes valoran más los bienes.",
+  "El filósofo Mario Bunge argumentó que conceptos como utilidad o preferencias no pueden medirse de forma objetiva, lo que impide realizar estudios empíricos rigurosos."
+ ],
+ "conclusion": "La teoría del valor subjetivo transformó la forma de entender el comercio al desplazar el foco del costo de producción hacia la percepción individual. Sin embargo, su dependencia de supuestos abstractos y la falta de mediciones objetivas continúan generando intensos debates teóricos y metodológicos en la economía.",
+ "sources": [
+  {
+   "name": "Wikipedia: Teoría del valor subjetivo (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Teor%C3%ADa_del_valor_subjetivo"
+  }
+ ]
+}

@@ -1,2 +1,39 @@
-2026-12-14T04:21:02.589Z
-Lecturas nuevas: 0
+2026-12-15T07:57:44.131Z
+society
+  publicada: Dioses y leyendas del norte europeo
+philosophy
+  publicada: El examen a los límites del entendimiento humano
+feminism
+  publicada: Las Conferencias Mundiales sobre la Mujer y la búsqueda de la igualdad global
+world-history
+  publicada: El esplendor administrativo y tecnológico de la dinastía Song en China
+psychology
+  publicada: Cómo las expectativas ajenas moldean nuestro propio destino
+science
+  publicada: Nuevas formas del material genético en el cuerpo humano
+art
+  publicada: La génesis pictórica de una obra maestra nocturna
+inventions
+  publicada: La invención de la pólvora
+astronomy
+  descartada (la fuente no es adecuada): https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/
+  descartada (la fuente no es adecuada): https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/
+  nada útil en https://www.nasa.gov/news-release/feed/ (7 demasiado cortas)
+  publicada: El viaje cinematográfico a la luna de Georges Méliès
+technology
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/desaparece-la-mancha-oleosa-del-buque-con-7-000-toneladas-de-gasoleo-mientras-se-estudia-su-remolque
+  descartada (la introducción no tiene respaldo): https://www.agenciasinc.es/Noticias/un-nuevo-sistema-elimina-por-completo-los-microplasticos-que-libera-la-ropa-de-poliester-en-el-agua-de-la-lavadora
+  nada útil en https://www.agenciasinc.es/feed/Tecnologia (3 demasiado cortas)
+  publicada: La revolución del transistor
+environment
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/el-pez-cebra-apunta-a-nuevas-regiones-del-adn-implicadas-en-malformaciones-oculares
+  publicada: Inteligencia artificial para descifrar el clima del pasado mediante fósiles
+geography
+  publicada: El fascinante origen y la realidad actual del mar Muerto
+events
+  publicada: El ocaso del shogunato y la apertura de Japón
+economics
+  publicada: La utilidad y el deseo en la economía moderna
+latam-history
+  publicada: Las causas y el desarrollo del conflicto armado de 1910
+Lecturas nuevas: 15
