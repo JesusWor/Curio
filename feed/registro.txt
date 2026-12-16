@@ -1,43 +1,8 @@
-2026-12-16T05:36:58.015Z
-art
-  publicada: La figura solitaria frente al abismo de niebla
-events
-  publicada: La Peste Negra en Eurasia: La Pandemia que Transformó la Edad Media
-society
-  publicada: De las minas del Sinaí a las letras de uso diario
-geography
-  publicada: El coloso dormido de Campania: historia, ciencia y peligro en el monte Vesubio
-inventions
-  publicada: La evolución histórica y técnica del microscopio
+2026-12-16T06:35:05.682Z
 technology
   descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/desaparece-la-mancha-oleosa-del-buque-con-7-000-toneladas-de-gasoleo-mientras-se-estudia-su-remolque
-  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/un-nuevo-sistema-elimina-por-completo-los-microplasticos-que-libera-la-ropa-de-poliester-en-el-agua-de-la-lavadora
+  descartada (texto sin tildes): https://www.agenciasinc.es/Noticias/un-nuevo-sistema-elimina-por-completo-los-microplasticos-que-libera-la-ropa-de-poliester-en-el-agua-de-la-lavadora
   nada útil en https://www.agenciasinc.es/feed/Tecnologia (3 demasiado cortas)
-  descartada (la fuente no es adecuada): https://es.wikipedia.org/wiki/Noria
-  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Gale%C3%B3n
-  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Reloj_mec%C3%A1nico
-  descartada (la fuente no es adecuada): https://es.wikipedia.org/wiki/Tinta
-  nada útil en Wikipedia (0 demasiado cortas)
-environment
-  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/el-pez-cebra-apunta-a-nuevas-regiones-del-adn-implicadas-en-malformaciones-oculares
-  publicada: La estrategia del pez pulmonado para conquistar la tierra
-astronomy
-  descartada (texto sin tildes): https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/
-  publicada: Las nebulosas oscuras y el nacimiento estelar en el Cisne
-feminism
-  publicada: La influencia y controversia de Aspasia de Mileto en la Atenas clásica
-world-history
-  publicada: Las causas y la devastación de la guerra de los Treinta Años
-economics
-  publicada: El valor del dinero y las causas de su pérdida
-latam-history
-  publicada: La conflagración en el Cono Sur
-science
-  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/encuestas-recuentos-y-reparto-de-escanos-las-elecciones-en-la-clase-de-matematicas
-  publicada: La misión Hera constata los cambios en el asteroide Dimorphos
-psychology
-  publicada: El poder de la repetición: por qué nos gusta lo conocido
-philosophy
-  descartada (la introducción no tiene respaldo): https://es.wikipedia.org/wiki/Meditaciones
-  publicada: El surgimiento de la conferencia existencialista de Jean-Paul Sartre
-Lecturas nuevas: 14
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Barco_de_vapor
+  publicada: Historia y evolución de la clave y radiotelegrafía Morse
+Lecturas nuevas: 1

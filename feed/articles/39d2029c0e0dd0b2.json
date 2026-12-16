@@ -1,0 +1,45 @@
+{
+ "id": "39d2029c0e0dd0b2",
+ "categoryId": "technology",
+ "title": "Historia y evolución de la clave y radiotelegrafía Morse",
+ "subtitle": "Un sistema de telecomunicación basado en señales intermitentes que transformó la conectividad global.",
+ "eventDate": "Siglos XIX y XX",
+ "date": "2026-12-16T06:35:05.680Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "El sistema de comunicación conocido como código Morse transformó las telecomunicaciones mediante señales intermitentes de pulsos eléctricos. Su desarrollo involucró a diversos inventores europeos y americanos hasta consolidarse como un estándar global en el transporte, la navegación marítima y la aviación.",
+ "sections": [
+  {
+   "title": "Antecedentes y sistemas telegráficos previos",
+   "body": "A principios del siglo XIX, investigadores europeos avanzaron con los sistemas de señalización eléctrica mediante electricidad estática y de pila voltaica. Tras el descubrimiento del electromagnetismo por Hans Christian Ørsted en 1820 y la invención del electroimán por William Sturgeon en 1824, se desarrollaron instrumentos telegráficos que enviaban pulsos eléctricos a lo largo de cables.\n\nMuchos de los primeros sistemas utilizaban una aguja única que resultaba lenta porque el operador debía alternar entre mirar la aguja y escribir. En este método, una desviación a la izquierda correspondía a un punto y una deflexión a la derecha a un guion.\n\nWilliam Fothergill Cooke y Charles Wheatstone desarrollaron un telégrafo eléctrico con electroimanes en sus receptores, obteniendo una patente en junio de 1837 y demostrándolo en el ferrocarril de Londres y Birmingham. Asimismo, otros investigadores como Gauss, Weber y Steinheil utilizaron códigos con longitudes de palabra variables."
+  },
+  {
+   "title": "La contribución de Samuel Morse y Alfred Vail",
+   "body": "El artista Samuel F. B. Morse, el físico Joseph Henry y el ingeniero Alfred Vail desarrollaron un sistema de telégrafo eléctrico que requería transmitir lenguaje natural usando únicamente pulsos eléctricos y silencios. Alrededor de 1837, Morse desarrolló un precursor temprano del código Morse internacional moderno.\n\nEl receptor original utilizaba un reloj mecánico para mover una cinta de papel donde un electroimán empujaba un lápiz al recibir corriente eléctrica. El código fue desarrollado para que los operadores tradujeran las sangrías marcadas en la cinta de papel en mensajes de texto legibles.\n\nEn su primer diseño, Morse planeaba transmitir solo números y usar un libro de códigos. Sin embargo, Alfred Vail amplió el sistema en 1840 para incluir letras y caracteres especiales, asignando las secuencias más cortas a las letras de mayor frecuencia en el idioma inglés."
+  },
+  {
+   "title": "Transición hacia el código sonoro y refinamiento",
+   "body": "Los operadores de telégrafos se percataron de que podían traducir directamente los clics de la armadura del receptor en puntos y guiones sin necesidad de la cinta de papel. Con la radiotelegrafía, las señales se enviaban como pulsos cortos y largos, y los operadores comenzaron a vocalizar los puntos como dit y los guiones como dah.\n\nLa norma internacional actual deriva de una propuesta mejorada por Friedrich Clemens Gerke en 1848, conocida como el alfabeto de Hamburgo. Gerke eliminó los diferentes guiones de longitud y espacios interelementos del código americano, conservando únicamente el punto y el guion, además de introducir códigos para el alemán.\n\nFinalmente, esto condujo al código Morse internacional en 1865, el cual adoptó la mayoría de los puntos de código de Gerke y añadió modificaciones provenientes de otros inventores. De este modo, solo quedaron cuatro puntos de código idénticos al diseño original de Morse."
+  },
+  {
+   "title": "Aplicaciones en la radiotelegrafía y la aviación",
+   "body": "En la década de 1890, el código Morse comenzó a utilizarse ampliamente para la comunicación por radio antes de que fuera posible transmitir voz. A finales del siglo XIX y principios del XX, la mayoría de las comunicaciones internacionales de alta velocidad empleaban este código en líneas telegráficas y circuitos de radio.\n\nEn la aviación, el uso regular del código Morse comenzó a mediados de la década de 1920, facilitando la comunicación entre aeronaves y estaciones terrestres. A partir de 1930, los pilotos civiles y militares debían dominarlo para operar sistemas de comunicación y para identificar balizas de navegación.\n\nAsimismo, durante la Segunda Guerra Mundial, la radiotelegrafía con código Morse fue de vital importancia para el transporte de mensajes encriptados entre buques de guerra y bases navales. Los ejércitos de campo también dependieron de esta tecnología ante la imposibilidad de instalar rápidamente líneas telefónicas o telegráficas."
+  },
+  {
+   "title": "Abandono comercial y estado actual",
+   "body": "El código Morse se mantuvo como norma internacional para los problemas marítimos hasta 1999, cuando fue sustituido por el Sistema mundial de socorro y seguridad marítimos. En Estados Unidos, la última transmisión comercial ocurrió el 12 de julio de 1999 utilizando el mensaje original de Samuel Morse.\n\nEn la actualidad, organismos oficiales como la Guardia Costera de Estados Unidos han cesado su uso en la radio y ya no monitorean frecuencias de código Morse. A pesar de esto, la Comisión Federal de Comunicaciones continúa otorgando licencias de operador de radiotelegrafía comercial a quienes superen las pruebas escritas.\n\nActualmente, las aplicaciones del alfabeto Morse se limitan casi en exclusiva al ámbito de los radioaficionados, escultistas y la aviación instrumental. En la navegación aérea, se emplea para sintonizar y confirmar correctamente estaciones VOR, ILS y NDB mediante señales radioeléctricas."
+  }
+ ],
+ "facts": [
+  "Cuando la Armada Francesa dejó de usar el código Morse a inicios de 1997, su mensaje final transmitido fue una llamada general anunciando su silencio eterno.",
+  "Alfred Vail estimó la frecuencia de uso de las letras inglesas contando los tipos encontrados en una imprenta local en Nueva Jersey.",
+  "Aun entrado el siglo XXI, la Fuerza Aérea de los Estados Unidos ha mantenido el entrenamiento de aproximadamente diez personas al año en el uso del código Morse."
+ ],
+ "conclusion": "El sistema de telecomunicaciones creado por Samuel Morse, Alfred Vail y colaboradores evolucionó desde registros mecánicos sobre cinta de papel hasta convertirse en un pilar de la radiotelegrafía mundial. Aunque su uso comercial ha cesado casi por completo, el código Morse perdura en la memoria histórica y en nichos específicos de radiocomunicación.",
+ "sources": [
+  {
+   "name": "Wikipedia: Código morse (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/C%C3%B3digo_morse"
+  }
+ ]
+}
