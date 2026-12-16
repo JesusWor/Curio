@@ -1,0 +1,44 @@
+{
+ "id": "47f89bda422d98ff",
+ "categoryId": "environment",
+ "title": "La estrategia del pez pulmonado para conquistar la tierra",
+ "subtitle": "Un estudio revela cómo una molécula bacteriana ayudó a modificar la piel de los vertebrados acuáticos",
+ "eventDate": "400 millones de años",
+ "date": "2026-12-16T05:22:11.100Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "Hace unos 400 millones de años, los vertebrados iniciaron el paso del agua a la tierra firme. Este cambio radical exigió transformar la respiración, la locomoción y la piel. Investigaciones recientes muestran que el pez pulmonado africano utiliza una molécula de origen bacteriano para adaptar su piel a la sequía, lo que ofrece pistas sobre cómo la fauna pudo colonizar los continentes.",
+ "sections": [
+  {
+   "title": "La transición del agua a la tierra y el pez pulmonado",
+   "body": "Los animales anfibios logran dominar ambos medios con una sola piel, pero la necesidad de mantenerla húmeda limita su lejanía del agua. En contraste, el pez pulmonado moteado africano sobrevive a severas sequías estivales envolviéndose en un capullo seco gracias a la capacidad de remodelar su piel anualmente del medio acuático al terrestre.\n\nUn estudio reciente publicado en la revista Cell detalla que este pez de agua dulce recurre a una estrategia adoptada de las bacterias. Los investigadores proponen que este mecanismo pudo ser relevante para que los animales acuáticos conquistaran las masas continentales en fases primitivas de la evolución.\n\nLa bióloga Irene Salinas, investigadora de la Universidad de Nuevo México, resume que el hallazgo consiste en una nueva molécula en el pez pulmonado que facilita su adaptación a los hábitats terrestres, la cual no representa una invención evolutiva propia de la especie sino un préstamo bacteriano."
+  },
+  {
+   "title": "El origen bacteriano de la proteína y su uso en la naturaleza",
+   "body": "La molécula identificada, denominada CrTX-A, pertenece a un grupo de toxinas formadoras de poros que comúnmente utilizan las bacterias patógenas, como Escherichia coli o Staphylococcus aureus, para perforar las membranas de las células enemigas y destruirlas durante la llamada guerra química.\n\nCiertos animales invertebrados como las arañas, medusas o anémonas también poseen estas toxinas debido a un proceso conocido como transferencia genética horizontal, mediante el cual roban genes de las bacterias e integran la información en su propio material genético.\n\nA diferencia de las especies venenosas, el pez pulmonado no presenta toxicidad al tacto. Otro caso singular de vertebrado es el sapo vientre de fuego de Yunán, que recicla una toxina similar para extraer nutrientes de su hígado ante la escasez de comida o para reparar su propia piel."
+  },
+  {
+   "title": "La remodelación de la piel durante la sequía",
+   "body": "En el pez pulmonado, la toxina CrTX-A forma parte de su sistema inmunitario y cumple una función única hasta ahora observada: transformar por completo su cubierta externa para sobrevivir fuera del agua. Durante la natación normal, unas células caliciformes segregan esta toxina en una capa mucosa.\n\nCuando se aproxima la temporada de sequía y el animal entra en un estado de baja actividad llamado estivación, la producción de la proteína se traslada a los granulocitos, que son un tipo de glóbulos blancos encargados de infiltrarse en la piel para modificar su configuración acuática en un envoltorio seco.\n\nEste proceso difiere de la inflamación habitual que opera en la cicatrización de heridas o en la reparación de tejidos tras infecciones, ya que los autores no registraron evidencias de procesos inflamatorios durante la modificación cutánea del pez pulmonado."
+  },
+  {
+   "title": "Paralelismos biológicos y el papel de la inmunidad innata",
+   "body": "Existen otros fenómenos biológicos donde el sistema inmunitario organiza tejidos sin que medie una emergencia médica. Investigaciones de la Universidad de Princeton demostraron que el embarazo en ratonas modifica el epitelio intestinal mediante granulocitos para incrementar la protección inmunitaria de la madre y el feto.\n\nIrene Salinas destaca la novedad de estos resultados en el ámbito evolutivo y plantea que la inmunidad innata funcionó como un motor fundamental en las adaptaciones de los vertebrados al medio terrestre mediante su capacidad para remodelar los tejidos.\n\nAunque los peces pulmonados no actúan como ancestros directos de los vertebrados terrestres actuales, comparten con ellos un parentesco evolutivo cercano que se remonta a millones de años atrás, cuando un grupo ancestral separó sus descendencias."
+  },
+  {
+   "title": "El origen ancestral de la adaptación y su pérdida en tetrápodos",
+   "body": "Durante el periodo Devónico, hace unos 420 millones de años, un pez ancestral dividió su descendencia en dos ramas: una dio origen a los peces pulmonados y la otra evolucionó hacia los tetrápodos, abarcando anfibios, reptiles, aves y mamíferos.\n\nLos científicos estiman que los ancestros marinos de los actuales peces pulmonados asimilaron el gen de la toxina bacteriana mediante transferencia genética horizontal, reconvirtiendo la proteína para modificar su piel y tolerar la vida fuera del agua.\n\nLos investigadores sugieren que este préstamo genético bacteriano pudo perderse posteriormente en los tetrápodos una vez consolidada la conquista terrestre, mientras que los peces pulmonados actuales sobreviven como un registro vivo de aquel proceso evolutivo remoto."
+  }
+ ],
+ "facts": [
+  "El pez pulmonado moteado africano remodela su piel todos los años del medio acuático al terrestre para pasar el verano dentro de un capullo seco.",
+  "El sapo vientre de fuego de Yunán utiliza una toxina formadora de poros tanto para obtener nutrientes de su propio hígado durante la escasez de alimentos como para reparar su piel."
+ ],
+ "conclusion": "La investigación sobre el pez pulmonado africano ilustra cómo el sistema inmunitario y elementos de origen bacteriano han participado en la transformación de los tejidos. Este mecanismo de adaptación cutánea arroja luz sobre los procesos biológicos que posibilitaron la diversificación de los vertebrados terrestres en eras geológicas pasadas.",
+ "sources": [
+  {
+   "name": "Agencia SINC (CC BY 4.0): Una toxina prestada de las bacterias permite a los peces pulmonados cambiar su piel para salir del agua",
+   "url": "https://www.agenciasinc.es/Noticias/una-toxina-prestada-de-las-bacterias-permite-a-los-peces-pulmonados-cambiar-su-piel-para-salir-del-agua"
+  }
+ ]
+}

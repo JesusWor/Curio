@@ -1,0 +1,45 @@
+{
+ "id": "7f05f062767f730b",
+ "categoryId": "psychology",
+ "title": "El poder de la repetición: por qué nos gusta lo conocido",
+ "subtitle": "Un recorrido por el fenómeno psicológico que explica cómo la familiaridad genera preferencia y seguridad.",
+ "eventDate": "1968",
+ "date": "2026-12-16T05:33:00.806Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "Imagínate leer una palabra extraña en el periódico cada semana sin saber quién la publica ni por qué está ahí. A la vuelta de los días, sin que te des cuenta de ello, ese vocablo deja de resultarte ajeno para convertirse en algo que miras con simpatía. Este mecanismo mental cotidiano ilustra cómo la simple repetición de un estímulo cambia nuestra opinión.",
+ "sections": [
+  {
+   "title": "Definición y principios del fenómeno",
+   "body": "El fenómeno central de este estudio recibe el nombre de efecto de mera exposición. Ocurre cuando el agrado o el desagrado hacia un estímulo cambia debido a la frecuencia con la que se repite. En los ámbitos de la psicología social, este comportamiento también se conoce como el principio de familiaridad entre las personas.\n\nLos estudios realizados han demostrado que este mecanismo opera con una enorme variedad de elementos visuales y auditivos. Entre ellos destacan las palabras, las pinturas, las fotografías de rostros humanos, los caracteres chinos, las distintas figuras geométricas y los sonidos que percibimos en el entorno.\n\nDentro de las investigaciones enfocadas en la atracción interpersonal, se ha observado un patrón constante. Cuanto mayor es el número de veces que una persona es vista por otra, más grande es la sensación de que esa persona resulta agradable y simpática."
+  },
+  {
+   "title": "Antecedentes y evolución de la investigación",
+   "body": "Los registros históricos indican que el primer investigador en examinar este comportamiento fue Gustav Theodor Fechner. Su trabajo inicial sobre el tema se remonta al año 1876, abriendo la puerta a futuras exploraciones sobre la relación entre la frecuencia y la actitud de los individuos.\n\nAños más tarde, el psicólogo Robert Zajonc retomó el estudio de manera formal. Zajonc es reconocido por publicar en 1968 un artículo fundamental titulado Attitudinal Effects of Mere Exposure, donde expuso gran parte de sus hallazgos sobre la repetición y el afecto.\n\nEl investigador dedicó una parte considerable de su trayectoria profesional a examinar la conexión directa que existe entre repetir un estímulo arbitrario y el afecto ligero que las personas desarrollan hacia este con el paso del tiempo."
+  },
+  {
+   "title": "El papel de la conciencia y la publicidad",
+   "body": "El fenómeno se manifiesta con claridad cuando las palabras o las fotografías repetidas se muestran de forma muy veloz. En estas situaciones, los observadores jamás alcanzan a ser conscientes de haber visto dichos elementos previamente, tal como sucede en las técnicas de publicidad subliminal.\n\nLos datos obtenidos indican que este comportamiento psicológico adquiere mayor intensidad cuando los estímulos se presentan de manera que el individuo nunca llega a percibirlos de forma consciente en su vida diaria."
+  },
+  {
+   "title": "La perspectiva biológica y el mundo animal",
+   "body": "Desde la perspectiva de Robert Zajonc, este fenómeno representa un hecho de la biología tan importante como profundo. El especialista argumentó que este comportamiento no es exclusivo de los seres humanos, sino que se encuentra presente en todos los animales del planeta.\n\nA juicio de este psicólogo, el efecto se activa cuando la exposición repetida a un elemento carece de consecuencias nocivas para el organismo. Con el tiempo, dicho estímulo se transforma de manera gradual en una señal clara de seguridad para el ser vivo.\n\nLas ventajas de estas repeticiones ayudan al organismo a relacionarse mejor con su entorno inmediato. Permiten diferenciar entre objetos seguros y peligrosos, y sientan las bases más primitivas para la creación de vínculos sociales."
+  },
+  {
+   "title": "Demostraciones experimentales en humanos y animales",
+   "body": "Para comprobar estas teorías, se realizaron diversas pruebas prácticas. En una de ellas, realizada con periódicos universitarios de Míchigan, se publicaron palabras turcas desconocidas con distintas frecuencias. Al finalizar las semanas, los cuestionarios revelaron que los términos más repetidos fueron recibidos con mayor favorabilidad.\n\nEn otra prueba con caracteres chinos presentados durante breves lapsos, los participantes debían evaluar si los símbolos tenían connotaciones positivas o negativas. Los sujetos calificaron consistentemente como más positivos aquellos signos que habían visto con anterioridad.\n\nEl fenómeno también se ha investigado fuera de la especie humana mediante ensayos con animales. Por ejemplo, los polluelos expuestos a ciertos sonidos dentro de sus cascarones mostraron menores señales de temor al escuchar esos mismos ruidos tras la eclosión."
+  }
+ ],
+ "facts": [
+  "Durante un experimento con periódicos universitarios, se utilizaron palabras turcas en la portada como kadirga, saricik, biwonjni, nansoma e iktitaf, y a los lectores curiosos se les informó que la persona responsable de los recuadros deseaba permanecer en el anonimato.",
+  "En un experimento con aves, ayudantes de Robert Zajonc expusieron huevos de gallina fertilizados a distintos sonidos, logrando que los polluelos nacidos emitieran menos señales de temor al escuchar el ruido que ya habían oído dentro del cascarón.",
+  "En una prueba de sabor con zumos de frutas tropicales desconocidos, los participantes evaluaron cuatro opciones tras probarlas diferentes cantidades de veces, eligiendo como sus favoritos aquellos jugos que habían consumido con mayor frecuencia."
+ ],
+ "conclusion": "El efecto de mera exposición demuestra cómo la familiaridad influye de manera profunda en las preferencias humanas y animales. A través de la repetición constante y muchas veces inconsciente, los estímulos del entorno dejan de generar incertidumbre para convertirse en señales de seguridad, estableciendo las bases de la organización social y la adquisición de gustos cotidianos.",
+ "sources": [
+  {
+   "name": "Wikipedia: Efecto de mera exposición (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Efecto_de_mera_exposici%C3%B3n"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "8e798e910e96b9dd",
+ "categoryId": "science",
+ "title": "La misión Hera constata los cambios en el asteroide Dimorphos",
+ "subtitle": "La sonda europea llega al sistema Didymos para evaluar el impacto de la agencia espacial estadounidense.",
+ "eventDate": "2026",
+ "date": "2026-12-16T05:32:10.070Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "Un viaje espacial de dos años culmina cuando la nave Hera llega al sistema binario Didymos para examinar los resultados de un choque controlado que buscaba modificar la órbita de un asteroide.",
+ "sections": [
+  {
+   "title": "El impacto de la sonda en Dimorphos",
+   "body": "En septiembre de 2022, una sonda kamikaze de la agencia espacial estadounidense chocó contra el asteroide Dimorphos dentro del sistema binario Didymos. Esta acción formaba parte de una prueba de defensa planetaria mediante un impactador cinético para modificar la órbita.\n\nEl asteroide Dimorphos tiene un tamaño aproximado de 150 metros y es el cuerpo más pequeño del sistema Didymos. La sonda que lo interceptó pesaba 576 kilogramos y viajaba a una velocidad de 6,1 kilómetros por segundo.\n\nComo consecuencia directa de esta colisión controlada, el periodo orbital de Dimorphos alrededor de Didymos se redujo en 33 minutos exactos, pasando de 11,92 a 11,37 horas tras la violenta prueba espacial."
+  },
+  {
+   "title": "La llegada de la nave Hera",
+   "body": "Tras un prolongado viaje espacial de dos años, la nave Hera ha alcanzado el sistema binario para examinar de cerca el estado actual de los cuerpos celestes y obtener registros visuales sin precedentes.\n\nLas imágenes conseguidas en octubre de 2026 exponen una transformación radical en uno de los lados de Dimorphos. Su superficie anterior, de aspecto redondeado, aparece aplanada formando un gran cráter.\n\nInvestigadores del Instituto de Astrofísica de Canarias participan de forma directa en esta misión científica para analizar los datos geomorfológicos y térmicos que recopila la sonda durante su cercanía."
+  },
+  {
+   "title": "Transformaciones en el sistema binario",
+   "body": "El investigador Julia de León señala que el cráter formado es de grandes dimensiones y cuenta con estructuras extrañas en su interior, según los primeros análisis de las fotografías enviadas por la nave.\n\nPor otra parte, el cuerpo mayor del sistema, Didymos, cuenta con un tamaño aproximado de 730 metros y no muestra modificaciones aparentes visibles tras el impacto de la sonda lanzada en 2022.\n\nEl cuerpo mayor conserva intactas sus regiones cubiertas de rocas y la característica cresta central situada en su ecuador, manteniendo la misma apariencia que tenía antes de la intervención humana."
+  },
+  {
+   "title": "Instrumentos avanzados de observación",
+   "body": "Además de las fotografías de alta resolución sobre la geomorfología de las superficies, la nave transporta diversos instrumentos científicos destinados a estudiar la temperatura y la composición mineralógica.\n\nEntre ellos destaca el instrumento HyperScout-H, una cámara hiperespectral provista de un detector con 25 filtros de interferencia que abarca desde la luz visible roja hasta el infrarrojo cercano."
+  },
+  {
+   "title": "Nuevos hallazgos y continuidad",
+   "body": "El amplio campo de visión de la cámara HyperScout-H ha permitido registrar un fenómeno inesperado: cientos de rocas de diferentes dimensiones que se desplazan en movimiento alrededor del sistema Didymos-Dimorphos.\n\nLa investigadora destaca que este acontecimiento supera las expectativas iniciales de los científicos, quienes preveían la presencia de material orbitando pero no en esta magnitud tan llamativa.\n\nLa misión espacial continuará analizando el sistema hasta junio de 2027 mediante aproximaciones sucesivas para obtener imágenes detalladas de la superficie con una resolución de varios centímetros."
+  }
+ ],
+ "facts": [
+  "La sonda kamikaze utilizada por la NASA en 2022 tenía un peso total de 576 kilogramos.",
+  "El impacto redujo el tiempo en que Dimorphos completa una vuelta a Didymos en exactamente 33 minutos.",
+  "La cámara hiperespectral HyperScout-H utiliza un detector cubierto con 25 filtros de interferencia."
+ ],
+ "conclusion": "La misión Hera prosigue su recorrido de análisis en torno al sistema Didymos y Dimorphos, aportando datos novedosos sobre las consecuencias físicas de alterar la órbita de un cuerpo celeste mediante tecnología humana.",
+ "sources": [
+  {
+   "name": "Agencia SINC (CC BY 4.0): Primeras imágenes de Dimorphos tras el impacto de la sonda DART de la NASA",
+   "url": "https://www.agenciasinc.es/Noticias/primeras-imagenes-de-dimorphos-tras-el-impacto-de-la-sonda-dart-de-la-nasa"
+  }
+ ]
+}

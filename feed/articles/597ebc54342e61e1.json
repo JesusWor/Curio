@@ -1,0 +1,44 @@
+{
+ "id": "597ebc54342e61e1",
+ "categoryId": "philosophy",
+ "title": "El surgimiento de la conferencia existencialista de Jean-Paul Sartre",
+ "subtitle": "Un análisis del impacto y los conceptos centrales del texto El existencialismo es un humanismo",
+ "eventDate": "1945",
+ "date": "2026-12-16T05:36:58.014Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "En medio de una Europa devastada por la guerra, una conferencia en París desató una enorme conmoción social y el tumulto entre los asistentes. Lejos de ser un evento académico ordinario, la intervención del filósofo Jean-Paul Sartre propuso una perspectiva radical sobre la libertad individual y la responsabilidad humana que marcaría a toda una generación de intelectuales y ciudadanos en el siglo XX.",
+ "sections": [
+  {
+   "title": "Contexto de posguerra y crisis civilizatoria",
+   "body": "La corriente del existencialismo experimentó su mayor auge tras la conclusión de la Segunda Guerra Mundial. La sociedad observaba con perplejidad los estragos y la destrucción masiva provocados por el conflicto armado, incapaz de comprender los factores que condujeron a tal nivel de devastación civilizatoria.\n\nEste pensamiento se posicionó como una propuesta contraria a la pasividad civil. Su objetivo era recordar al individuo que él mismo era el artífice de sus propios éxitos y fracasos, asumiendo la total responsabilidad por sus acciones sin culpar al entorno.\n\nDe este modo, se apeló al uso del sentido común y la razón para que el ser humano lograra reconstruir la sociedad afectada por la vehemencia y la impetuosidad previa, tomando nuevamente el control sobre su propio devenir."
+  },
+  {
+   "title": "El revuelo en la presentación pública",
+   "body": "El evento principal ocurrió en la Salle des Centraux de París, organizado por el club Maintenant tras la liberación de Francia. La convocatoria fue anunciada ampliamente en los medios de comunicación de la época.\n\nAunque los organizadores anticipaban una buena respuesta, la asistencia superó todas las expectativas previstas. Testimonios de la época describen un ambiente caótico con empujones, sillas rotas y personas desmayadas.\n\nA pesar de la repercusión y el éxito obtenido por la conferencia, no existía un plan original para publicarla como libro. Fue un editor quien realizó la publicación al año siguiente sin la autorización directa del autor."
+  },
+  {
+   "title": "Críticas y la premisa fundamental",
+   "body": "En su exposición, el filósofo comenzó respondiendo a las objeciones planteadas por pensadores cristianos y marxistas, buscando especialmente un acercamiento con los sectores comunistas de su época.\n\nAsimismo, señaló la existencia de dos vertientes principales dentro del movimiento que comparten la premisa de que la existencia precede a la esencia: los autores cristianos y los pensadores ateos.\n\nLa introducción del concepto se mantuvo accesible para personas sin formación filosófica previa, explicando cómo el ser humano se encuentra rodeado de circunstancias culturales y naturales sin un manual preestablecido."
+  },
+  {
+   "title": "Libertad y responsabilidad sin excusas",
+   "body": "Al carecer de un Dios que dicte o justifique los valores morales, el ser humano se enfrenta a sus decisiones sin excusas ni coartadas, hallándose en una condición donde la libertad es un estado impuesto.\n\nLa moralidad propuesta se asemeja al arte debido a que implica un proceso constante de creación e invención, donde el sujeto se realiza viviendo y tomando decisiones frente a situaciones siempre cambiantes.\n\nDebido a que la existencia de la persona es reconocida por los demás, sus propias circunstancias integran al conjunto de la humanidad, permitiendo juzgar si las acciones se basan en la verdad o en el error."
+  },
+  {
+   "title": "Rechazo a doctrinas y tipología humana",
+   "body": "El texto aborda también el rechazo a la noción hegeliana sobre el sentido de la Historia. Para la postura explicada, la libertad humana está tan ligada al devenir que resulta imposible predecir los giros históricos, distanciándose del optimismo marxista.\n\nIgualmente, se descarta la aplicación directa de la moral kantiana mediante ejemplos prácticos donde cumplir con un deber implica necesariamente sacrificar otro fin considerado también como valioso.\n\nComo parte de sus argumentos, el autor introduce una distinción específica para calificar las actitudes de las personas ante su propia libertad, diferenciando entre aquellos que la ocultan y quienes pretenden justificarla como necesaria."
+  }
+ ],
+ "facts": [
+  "Durante la presentación pública se vivieron momentos de gran tensión descritos por Boris Vian, que incluyeron sillas rotas y personas desmayadas.",
+  "Aunque la conferencia fue un éxito rotundo, un editor decidió publicarla en 1946 sin contar con el permiso expreso de Sartre."
+ ],
+ "conclusion": "La obra recopila las precisiones filosóficas de Jean-Paul Sartre sobre el existencialismo, marcando un hito en el pensamiento del siglo XX al posicionar al individuo como responsable absoluto de sus actos y despojándolo de excusas metafóricas o deterministas frente a su propia libertad.",
+ "sources": [
+  {
+   "name": "Wikipedia: El existencialismo es un humanismo (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/El_existencialismo_es_un_humanismo"
+  }
+ ]
+}
