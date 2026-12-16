@@ -1,8 +1,2 @@
-2026-12-16T06:35:05.682Z
-technology
-  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/desaparece-la-mancha-oleosa-del-buque-con-7-000-toneladas-de-gasoleo-mientras-se-estudia-su-remolque
-  descartada (texto sin tildes): https://www.agenciasinc.es/Noticias/un-nuevo-sistema-elimina-por-completo-los-microplasticos-que-libera-la-ropa-de-poliester-en-el-agua-de-la-lavadora
-  nada útil en https://www.agenciasinc.es/feed/Tecnologia (3 demasiado cortas)
-  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Barco_de_vapor
-  publicada: Historia y evolución de la clave y radiotelegrafía Morse
-Lecturas nuevas: 1
+2026-12-16T19:30:21.607Z
+Lecturas nuevas: 0
