@@ -1,0 +1,45 @@
+{
+ "id": "e48c8952e6745569",
+ "categoryId": "inventions",
+ "title": "La evolución y el impacto de la máquina de escribir",
+ "subtitle": "Desde sus múltiples inventores hasta su reemplazo por las computadoras",
+ "eventDate": "1714-2012",
+ "date": "2026-12-17T18:27:20.020Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "La máquina de escribir se desarrolló a lo largo de los siglos XIX y XX gracias a las contribuciones de numerosos inventores y mecánicos que buscaron un diseño útil para acelerar la comunicación escrita antes de la llegada de las computadoras.",
+ "sections": [
+  {
+   "title": "Los primeros inventos y prototipos",
+   "body": "En 1714, Henry Mill obtuvo una patente real por una máquina que se asemejaba a una máquina de escribir, mientras que Pellegrino Turri desarrolló un dispositivo en 1808 para permitir escribir a los ciegos.\n\nWilliam Austin Burt patentó el tipógrafo en 1829, aunque resultaba más lento que la escritura manual y nunca se comercializó al no hallar compradores para la patente."
+  },
+  {
+   "title": "La comercialización y la bola de escribir",
+   "body": "Rasmus Malling-Hansen inventó la bola de escribir en 1865, siendo comercializada en 1870 y convirtiéndose en un éxito rotundo en diversas oficinas europeas.\n\nChristopher Sholes, Carlos Glidden y Samuel W. Soulé crearon en 1872 la primera máquina de escribir con éxito comercial real, cuya patente fue vendida a la firma Remington.\n\nEl primer modelo industrial fabricado por Remington en Nueva York estaba montado sobre una máquina de coser y presentaba varios defectos mecánicos pendientes de solución."
+  },
+  {
+   "title": "Evolución hacia los diseños eléctricos",
+   "body": "Hacia 1920, la máquina de escribir mecánica alcanzó un diseño estándar conformado por teclas unidas a tipos que golpeaban una cinta entintada frente a un cilindro con papel.\n\nAunque el diseño eléctrico básico surgió con Thomas Alva Edison en 1870, la primera máquina eléctrica fue fabricada por Blickensderfer en 1902 sin llegar a comercializarse.\n\nIBM revolucionó el mercado al presentar la Selectric, un modelo que reemplazaba las barras de tipos por una bola móvil que evitaba los molestos atascos al teclear."
+  },
+  {
+   "title": "Impacto social y laboral",
+   "body": "La introducción de estos dispositivos aceleró el ritmo de las comunicaciones, sustituyó a los copistas y otorgó un carácter más oficial a los escritos comerciales y políticos.\n\nLa comercialización inicial incluyó motivos decorativos de flores en las carcasas para atraer a las mujeres, facilitando su ingreso masivo al mercado laboral como mecanógrafas.\n\nEl oficio de la mecanografía se convirtió en una actividad muy rentable que generó empleo tanto para operadores como para técnicos reparadores y vendedores de accesorios."
+  },
+  {
+   "title": "Decadencia y cese de fabricación",
+   "body": "Durante la década de 1980, los procesadores de texto y las computadoras personales comenzaron a reemplazar masivamente a las máquinas de escribir en los países desarrollados.\n\nLas computadoras solucionaron múltiples limitaciones técnicas, permitiendo corregir textos con facilidad, utilizar diversas fuentes y tamaños, y evitar los atascos de teclas.\n\nLa producción mundial cesó definitivamente tras el cierre de la última fábrica de Godrej and Boyce en la India en 2011 y la última planta europea en Gales en 2012."
+  }
+ ],
+ "facts": [
+  "Mark Twain fue uno de los primeros escritores en entregar obras redactadas con una máquina de escribir a su editor.",
+  "Barbara Blackburn alcanzó una velocidad máxima de 212 palabras por minuto usando un teclado Dvorak.",
+  "La máquina de escribir fue utilizada como un instrumento musical en una pieza compuesta por Leroy Anderson en 1950."
+ ],
+ "conclusion": "Aunque las computadoras personales han desplazado por completo a las máquinas de escribir de las oficinas modernas, estos aparatos mecánicos dejaron una huella imborrable en la historia de la comunicación humana, transformando el mercado laboral y perdurando hoy en día como objetos de colección para entusiastas y coleccionistas.",
+ "sources": [
+  {
+   "name": "Wikipedia: Máquina de escribir (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/M%C3%A1quina_de_escribir"
+  }
+ ]
+}

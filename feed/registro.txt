@@ -1,2 +1,14 @@
-2026-12-16T21:39:23.626Z
-Lecturas nuevas: 0
+2026-12-17T18:32:04.991Z
+inventions
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Term%C3%B3metro
+  publicada: La evolución y el impacto de la máquina de escribir
+world-history
+  publicada: El largo proceso político y militar de la península ibérica
+latam-history
+  publicada: El auge y la organización del gobierno mexica
+geography
+  descartada (solo 9 de 15 párrafos tienen respaldo): https://es.wikipedia.org/wiki/Fosa_de_las_Marianas
+  publicada: El gigante sagrado de Japón
+events
+  publicada: El origen y la evolución de la ceremonia del Grito de Dolores
+Lecturas nuevas: 5

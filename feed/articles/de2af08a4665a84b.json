@@ -1,0 +1,44 @@
+{
+ "id": "de2af08a4665a84b",
+ "categoryId": "latam-history",
+ "title": "El auge y la organización del gobierno mexica",
+ "subtitle": "Un recorrido por la historia, la política y la sociedad de la Triple Alianza",
+ "eventDate": "Siglos XIV a XVI",
+ "date": "2026-12-17T18:29:18.366Z",
+ "minutes": 5,
+ "generated": true,
+ "intro": "La llegada de los conquistadores españoles en 1519 atestiguó el predominio de una compleja confederación de ciudades-estado en Mesoamérica. Con una capital deslumbrante construida sobre una isla y un sistema tributario implacable, esta civilización expandió su dominio desde el centro de México hasta el sur, marcando una de las etapas más influyentes del periodo Posclásico.",
+ "sections": [
+  {
+   "title": "Orígenes y consolidación de la Triple Alianza",
+   "body": "A partir de su victoria frente a Azcapotzalco, los tres estados autónomos reorganizaron el mapa político del valle de México. Aunque los tres compartían los despojos de guerra y los tributos de las provincias conquistadas, Tenochtitlan destacó rápidamente por encima de Texcoco y Tlacopan debido a su extraordinario poderío comercial y militar, convirtiéndose en el centro rector de facto de toda la región mesoamericana.\n\nLa expansión territorial del imperio no se hizo esperar bajo el liderazgo de sus gobernantes, abarcando con el tiempo el centro de México, Guerrero, Oaxaca y la costa del golfo de México. No obstante, este crecimiento encontró límites infranqueables frente a otros señoríos poderosos, destacando especialmente la persistente resistencia de los tarascos en el occidente y la enemistad acérrima de la confederación tlaxcalteca."
+  },
+  {
+   "title": "Estructura de gobierno y máxima autoridad",
+   "body": "El Estado mexica funcionaba bajo una teocracia cuya máxima figura política, religiosa y militar era el huey tlahtoani, cuyo título significaba el gran orador. Este gobernante era elegido por un consejo integrado por representantes de los veinte clanes en que se dividía la sociedad. El monarca ejercía el cargo como comandante en jefe de las fuerzas armadas y era considerado de manera directa como un representante de los dioses en la tierra.\n\nPara administrar los vastos dominios del imperio, el monarca se apoyaba en una red de altos funcionarios especializados. Entre ellos destacaba el cihuacóatl, una especie de primer ministro que colaboraba estrechamente en el gobierno, encargándose de la administración tributaria, los asuntos religiosos y las apelaciones judiciales, además de reemplazar al titular del poder durante sus ausencias en la capital.\n\nLa maquinaria gubernamental también operaba a nivel provincial mediante la designación de figuras específicas para mantener el control de los territorios sometidos. Destacaban los cuauhtlahtoani o gobernantes águilas impuestos en zonas estratégicas, y los calpixques, oficiales encargados de supervisar y recolectar el pago puntual de los tributos que las poblaciones vasallas debían entregar periódicamente a la Triple Alianza."
+  },
+  {
+   "title": "Organización social y división de clases",
+   "body": "La sociedad mexica estaba constituida por clanes denominados calpolli, formados por grupos de personas vinculadas por parentesco, tradiciones y la adoración a un dios protector. En el aspecto jerárquico, la población se dividía principalmente en tres clases bien diferenciadas: los nobles o pipiltin, la gente común o macehualtin, y los esclavos o tlatlacohtin, manteniéndose por lo general la herencia de los oficios familiares."
+  },
+  {
+   "title": "Economía, agricultura y comercio",
+   "body": "La economía del imperio destacaba por su gran prosperidad, sustentada firmemente en el control de la mano de obra y en la recaudación sistemática de tributos. Las naciones sometidas debían entregar una parte de su producción de acuerdo con su especialización geográfica y económica, enviando de forma regular alimentos, materias primas y productos artesanales hacia la ciudad de México-Tenochtitlan.\n\nPara abastecer el enorme crecimiento demográfico del valle, los agricultores desarrollaron técnicas intensivas muy avanzadas, siendo la más representativa la construcción de chinampas en el lago Texcoco. Estas estructuras flotantes de lodo y vegetación permitían obtener múltiples cosechas anuales aprovechando la humedad natural, complementándose con el uso de terrazas de cultivo en las zonas montañosas.\n\nEl comercio local e internacional se basaba fundamentalmente en el trueque y se concentraba en grandes mercados como el de Tlatelolco, considerado en su época como uno de los más grandes del mundo. Ante la ausencia de una moneda oficial acuñada, los mexicas utilizaban ciertos bienes de alta aceptación general para sus transacciones cotidianas y de mayor valor, destacando especialmente los granos de cacao y las mantas de algodón."
+  },
+  {
+   "title": "Industrias especializadas y religión",
+   "body": "Los artesanos mexicas desarrollaron industrias de gran valor estético y técnico, destacando la metalurgia del oro y del cobre mediante la técnica de la cera perdida, así como la plumaria, donde los amantecas creaban obras exquisitas con plumas de aves exóticas. Asimismo, la industria textil fabricaba prendas de algodón y henequén utilizando el telar de cintura, destacando el uso de armaduras de algodón acolchado para la protección militar.\n\nEn el ámbito ideológico, las reformas impulsadas en el pasado vincularon a los mexicas con la antigua nobleza tolteca y elevaron a Huitzilopochtli al plano superior como dios del Sol y de la guerra. La cosmovisión imperante dictaba que esta divinidad requería de la energía vital contenida en la sangre humana para asegurar el movimiento del astro y la subsistencia del universo, justificando así las campañas militares.\n\nLos rituales religiosos involucraban sacrificios humanos destinados tanto a la fertilidad agrícola y las peticiones de lluvia como al culto solar. Para obtener los prisioneros necesarios cuando escaseaban los cautivos de guerra tradicionales, la Triple Alianza recurrió al sistema de combates planeados contra los señoríos vecinos conocido como guerras floridas, un mecanismo que priorizaba la captura de víctimas sobre la conquista territorial."
+  }
+ ],
+ "facts": [
+  "Para la inauguración de la gran pirámide dedicada a Huitzilopochtli en el año 1486, se llevó a cabo una cifra masiva de sacrificios humanos que alcanzó las veinte mil víctimas.",
+  "El uso del grano de cacao como moneda fue tan extendido que el sistema enfrentó problemas de falsificación, donde personas deshonestas rellenaban cáscaras vacías con masa o cera para engañar a los vendedores en los mercados."
+ ],
+ "conclusion": "El dominio de la Triple Alianza en Mesoamérica llegó a su fin el 13 de agosto de 1521, cuando los conquistadores españoles, en alianza estratégica con numerosos pueblos indígenas agraviados por el sistema tributario, derrotaron la resistencia final de los mexicas en Tenochtitlan y Tlatelolco.",
+ "sources": [
+  {
+   "name": "Wikipedia: Imperio azteca (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Imperio_azteca"
+  }
+ ]
+}
