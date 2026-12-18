@@ -1,0 +1,45 @@
+{
+ "id": "be3f6d2313c7cdb7",
+ "categoryId": "technology",
+ "title": "Un sistema para eliminar microplásticos del agua",
+ "subtitle": "Investigadores desarrollan una tecnología que combina filtración y luz para destruir residuos textiles",
+ "eventDate": "actualidad",
+ "date": "2026-12-18T19:19:53.161Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "Una investigación científica ha logrado diseñar un nuevo sistema capaz de retener y destruir por completo los microplásticos que suelta la ropa durante el lavado. Este desarrollo busca frenar la contaminación del agua mediante un proceso que une la filtración con la luz.",
+ "sections": [
+  {
+   "title": "El origen de la contaminación invisible",
+   "body": "Los microplásticos representan una amenaza ambiental constante en la actualidad. Entre ellos destacan los materiales de tereftalato de polietileno, conocidos como PET, que se emplean de manera habitual en la fabricación de botellas, productos de limpieza y diversas fibras textiles. Estos elementos se desprenden de las prendas de vestir cada vez que se lavan en casa, lo que provoca que lleguen al agua y afecten a los ecosistemas.\n\nLa liberación de microfibras de plástico durante el lavado doméstico constituye una de las vías principales por las cuales estos contaminantes ingresan en las redes de agua. Las prendas de poliéster son las principales responsables de este fenómeno cotidiano. Ante esta situación, la comunidad científica ha buscado alternativas para capturar estas partículas antes de que alcancen los ríos y los mares.\n\nPara abordar este problema, el grupo Pama del Instituto de Tecnología Química comenzó a diseñar un método de tratamiento. El objetivo principal era encontrar una manera eficaz de frenar el flujo de microfibras hacia el medio ambiente, partiendo del análisis del agua resultante de los ciclos de lavado tradicionales en los hogares."
+  },
+  {
+   "title": "La combinación de arena y luz",
+   "body": "El funcionamiento del sistema se basa en un compuesto innovador fabricado con arena comercial y microesferas de sílice. Estos elementos están cubiertos por una capa de dióxido de titanio. La arena funciona como una barrera física que atrapa las partículas de plástico mientras el agua fluye a través de ella.\n\nPara lograr la eliminación de los plásticos retenidos, los investigadores aplican luz ultravioleta. Esta iluminación activa el dióxido de titanio, lo cual genera reacciones químicas capaces de destruir los polímeros atrapados. De este modo, el filtro no solo acumula la suciedad, sino que participa activamente en su descomposición.\n\nEl proceso se lleva a cabo dentro de un reactor tubular de flujo continuo que cuenta con iluminación mediante diodos emisores de luz. Los investigadores señalan que la presencia de luz es indispensable, ya que sin ella el lecho de arena solo retiene una parte del material y se saturaría rápidamente."
+  },
+  {
+   "title": "Destrucción total frente a fragmentación",
+   "body": "Uno de los mayores logros de esta tecnología es que logra la degradación completa de los microplásticos capturados. En investigaciones anteriores, los métodos probados solo conseguían una descomposición parcial de las partículas plásticas. Esto provocaba la aparición de fragmentos aún más pequeños conocidos como nanoplásticos.\n\nLa creación involuntaria de nanoplásticos en estudios previos representaba un problema ambiental adicional, ya que estas partículas diminutas son difíciles de detectar y eliminar. El nuevo sistema evita este inconveniente al transformar los contaminantes en sustancias mucho más simples y menos dañinas para el entorno natural.\n\nLos ensayos realizados confirmaron que el proceso mineraliza los residuos plásticos de manera eficiente. Las técnicas de análisis empleadas por el equipo comprobaron que los polímeros desaparecen por completo de la muestra de agua analizada tras el tratamiento con el compuesto de titanio y arena."
+  },
+  {
+   "title": "Pruebas y reutilización del material",
+   "body": "Durante las pruebas de laboratorio, el sistema funcionó de manera continua utilizando agua procedente del lavado de prendas de poliéster. Los científicos no modificaron la acidez del agua ni agregaron productos químicos adicionales para acelerar la reacción. El proceso se alimentó directamente con agua corriente para comprobar su eficacia en condiciones reales.\n\nOtra ventaja destacada del sistema es la posibilidad de utilizar el mismo material en repetidas ocasiones. El equipo de investigación logró tratar más de cincuenta litros de agua empleando el mismo compuesto, el cual se sometió a un proceso de regeneración entre cada ciclo de filtrado para mantener su capacidad.\n\nAsimismo, los análisis comprobaron la seguridad del método al no registrar rastros del metal catalizador en el líquido depurado. Esto demuestra que el dióxido de titanio permanece adherido al soporte de arena y sílice durante las fases de filtración y exposición a la luz ultravioleta."
+  },
+  {
+   "title": "Futuro y aplicación a gran escala",
+   "body": "Hasta el momento, todas las evaluaciones del sistema se han llevado a cabo en un entorno de laboratorio. En estas pruebas se empleó agua de lavado sin detergente y se aplicaron tiempos de tratamiento que superaron las dos horas y media. Los autores reconocen que todavía es necesario optimizar el funcionamiento para incrementar su rendimiento general.\n\nA medio plazo, los investigadores consideran que esta tecnología podría instalarse como un componente adicional en lavanderías industriales. También se evalúa su utilidad en los procesos de la industria textil y en las plantas de tratamiento de aguas residuales donde se liberan grandes cantidades de fibras sintéticas.\n\nParalelamente, el grupo de trabajo analiza la posibilidad de adaptar el método para capturar otros tipos de plásticos en cuerpos de agua naturales. Entre los escenarios de estudio se encuentra su posible aplicación en la Albufera de València para combatir la contaminación acumulada."
+  }
+ ],
+ "facts": [
+  "El sistema combina un filtro de arena con dióxido de titanio activado mediante luz ultravioleta.",
+  "El material filtrante pudo ser reutilizado tras tratar más de cincuenta litros de agua en el laboratorio.",
+  "Las pruebas se realizaron con agua de grifo sin añadir ningún producto químico auxiliar."
+ ],
+ "conclusion": "El desarrollo tecnológico logrado por el Instituto de Tecnología Química ofrece una vía prometedora para combatir la contaminación por microplásticos en el agua. Aunque se encuentra en fase de laboratorio y requiere mejoras en su rendimiento, la integración de la filtración con la fotocatálisis abre nuevas oportunidades para la conservación ambiental.",
+ "sources": [
+  {
+   "name": "Agencia SINC (CC BY 4.0): Un nuevo sistema elimina por completo los microplásticos que libera la ropa de poliéster en el agua de la lavadora",
+   "url": "https://www.agenciasinc.es/Noticias/un-nuevo-sistema-elimina-por-completo-los-microplasticos-que-libera-la-ropa-de-poliester-en-el-agua-de-la-lavadora"
+  }
+ ]
+}

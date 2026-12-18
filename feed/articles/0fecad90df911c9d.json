@@ -1,0 +1,45 @@
+{
+ "id": "0fecad90df911c9d",
+ "categoryId": "society",
+ "title": "Los mitos y deidades de la tradición guaraní",
+ "subtitle": "Un recorrido por el origen del cosmos, los dioses creadores y las leyendas ancestrales de Sudamérica",
+ "eventDate": "Siglo XVII",
+ "date": "2026-12-18T18:55:23.694Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "La mitología guaraní comprende las creencias ancestrales de un pueblo que habita diversas regiones de Sudamérica, transmitidas originalmente de forma oral antes de la llegada de los colonizadores europeos y la posterior influencia de la evangelización.",
+ "sections": [
+  {
+   "title": "La creación del mundo y los dioses supremos",
+   "body": "Al principio de los tiempos existía únicamente el caos, compuesto por la neblina primigenia y los vientos originarios. En ese entorno se autocreó el dios Ñamandú mediante un proceso vegetal, comenzando por las raíces y culminando con su coronación floral antes de disipar las tinieblas.\n\nUna vez formado, el dios principal concibió la Palabra Creadora y dio origen a otras divinidades esenciales para ayudarlo en su labor, tales como Karaí, Jakaira y Tupã. Estos compañeros fueron creados sin ombligos al no haber sido engendrados por ninguna mujer.\n\nPara asegurar la estabilidad de la primera Tierra, Ñamandú la sostuvo con el cruce de dos varas indestructibles y cinco palmeras sagradas. Este mundo inicial permitía la convivencia armónica entre los hombres, los animales y los propios dioses."
+  },
+  {
+   "title": "El diluvio y las diferentes eras terrestres",
+   "body": "La convivencia pacífica en la primera Tierra llegó a su fin cuando uno de los habitantes transgredió el tabú máximo al cometer incesto. Como castigo por este acto, las divinidades provocaron un gran diluvio que destruyó aquel mundo originario.\n\nTras la catástrofe, Ñamandú decidió crear una segunda Tierra de carácter imperfecto, donde aparecieron los sufrimientos y las enfermedades. Los sobrevivientes se establecieron en este nuevo entorno mientras añoraban el retorno a la perfección perdida.\n\nLas tradiciones orales también contemplan la futura llegada de una tercera reconstrucción del mundo que carecerá por completo de imperfecciones. Mientras tanto, los hombres pueden alcanzar la Tierra Sin Mal si cumplen estrictamente con pautas comunitarias."
+  },
+  {
+   "title": "La descendencia de los primeros humanos",
+   "body": "La pareja primordial creada por Tupã, llamada Rupavẽ y Sypavẽ, dio origen a los primeros linajes humanos. Entre sus descendientes destacan figuras con roles muy marcados dentro de la tradición oral del pueblo guaraní.\n\nEl primer hijo, Tume Arandu, es considerado el más sabio y el gran profeta de la comunidad. Por su parte, Marangatu destacó por su generosidad y por ser el padre de Keraná, la mujer que dio origen a los seres más temidos.\n\nOtro de los hijos, Japeusa, se caracterizó por la mentira y el engaño desde su nacimiento. Tras quitarse la vida, fue resucitado en forma de cangrejo, lo que motivó que estos animales deban caminar siempre hacia atrás."
+  },
+  {
+   "title": "Los siete monstruos legendarios",
+   "body": "La unión entre Keraná y el espíritu del mal conocido como Tau dio como resultado el nacimiento de siete hermanos malditos por la diosa Arasy. Salvo una excepción, todos nacieron con apariencias monstruosas que perduran en el imaginario popular.\n\nEntre las criaturas destacan Teju Jagua como protector de las cavernas, Mbói Tu'i vinculado a los entornos acuáticos y Moñái asociado a los campos abiertos. Estas figuras representan elementos clave de la geografía y la naturaleza local.\n\nEl grupo incluye además a Jasy Jatere, el único sin aspecto monstruoso que rapta niños durante la siesta, y a otras figuras temidas como Kurupí, Ao Ao y el Luisón, equivalentes locales de mitos sobre licantropía y ferocidad."
+  },
+  {
+   "title": "La influencia de la evangelización jesuita",
+   "body": "La llegada de los misioneros jesuitas durante el siglo XVII generó profundos cambios en la transmisión de las creencias indígenas. Los religiosos desarrollaron una grafía para el idioma y adaptaron los relatos locales a la doctrina cristiana.\n\nComo parte de este sincretismo, la figura de Tupã fue equiparada con el Dios del cristianismo. Asimismo, los relatos sobre la creación del hombre fueron modificados para encajar con los textos del Génesis y la antropogenia bíblica.\n\nA pesar de la asimilación religiosa y el reemplazo parcial de las deidades principales por el cristianismo, numerosos mitos ancestrales continúan vigentes en las regiones donde se habla y se practica la cultura guaraní."
+  }
+ ],
+ "facts": [
+  "Los únicos registros escritos antiguos de la cultura provienen de hallazgos en cavernas rupestres con más de 5000 años de antigüedad ubicadas en el nordeste paraguayo.",
+  "Jasy Jatere es el único de los siete monstruos legendarios que no posee una apariencia monstruosa, presentándose como un niño rubio de ojos azules.",
+  "Según la leyenda, la serpiente de acero fue derrotada gracias a una mosca verde que reveló a los cazadores su punto débil debajo de las alas."
+ ],
+ "conclusion": "La mitología guaraní sobrevive como un complejo sistema de creencias que mezcla la cosmogonía original, la adaptación jesuita y la persistencia de leyendas populares en la región.",
+ "sources": [
+  {
+   "name": "Wikipedia: Mitología guaraní (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Mitolog%C3%ADa_guaran%C3%AD"
+  }
+ ]
+}

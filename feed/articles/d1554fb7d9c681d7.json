@@ -1,0 +1,44 @@
+{
+ "id": "d1554fb7d9c681d7",
+ "categoryId": "environment",
+ "title": "El accidente nuclear de Three Mile Island",
+ "subtitle": "Historia de la fusión parcial en el reactor estadounidense de 1979",
+ "eventDate": "28 de marzo de 1979",
+ "date": "2026-12-18T19:17:36.813Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "La madrugada de 1979, una serie de fallos mecánicos y errores humanos desencadenaron una fusión parcial en la central nuclear situada en el río Susquehanna, en el estado de Pensilvania, convirtiéndose en uno de los episodios más graves de la historia atómica civil.",
+ "sections": [
+  {
+   "title": "Ubicación y características de la central",
+   "body": "La central está ubicada en una isla del río Susquehanna, en Pensilvania, y contaba con dos reactores de agua a presión construidos por la empresa Babcock and Wilcox. En el momento del siniestro, la planta era operada por la Metropolitan Edison Company y en las inmediaciones residían miles de habitantes.\n\nEl reactor afectado, denominado TMI-2, llevaba operando muy poco tiempo desde su puesta en marcha, mientras que el otro reactor de la instalación se encontraba en una fase de parada por mantenimiento y recarga de combustible.\n\nTras el desastre, el reactor dañado requirió largos procesos de gestión y mantenimiento prolongados, mientras que la unidad operativa continuó funcionando tras renovar su licencia de explotación en varias ocasiones."
+  },
+  {
+   "title": "El inicio de la falla técnica",
+   "body": "Los problemas comenzaron cuando las bombas primarias del circuito secundario detuvieron su funcionamiento por una avería, lo que impidió retirar adecuadamente el calor del sistema y provocó el apagado automático del sistema y de la turbina.\n\nAunque debían activarse bombas auxiliares de respaldo, un mantenimiento previo había dejado las válvulas cerradas, lo que violaba las normativas de seguridad establecidas por el organismo regulador estadounidense."
+  },
+  {
+   "title": "La confusión en la sala de control",
+   "body": "Una válvula de descarga quedó abierta por un fallo mecánico sin que los indicadores de la sala de control lo reflejaran, lo que provocó una disminución continua de la presión en todo el sistema.\n\nA esto se sumó un error administrativo previo que mantuvo cerrado el sistema de agua de emergencia, impidiendo que funcionara correctamente hasta que fue descubierto varios minutos después."
+  },
+  {
+   "title": "La fusión y liberación de radiación",
+   "body": "Las bombas comenzaron a vibrar por la presencia de vapor y fueron apagadas, lo que bloqueó por completo la circulación del agua y dejó la parte superior del reactor completamente expuesta a temperaturas extremas.\n\nEl contacto del vapor con el revestimiento de zirconio generó hidrógeno y provocó daños severos que permitieron la liberación de material radiactivo hacia los circuitos y posteriormente al exterior de la planta.\n\nA pesar de las acciones posteriores para inyectar agua y enfriar el núcleo, gran parte de este ya se había fundido o vaporizado, liberando millones de curios de gases radiactivos a la atmósfera durante la siguiente semana."
+  },
+  {
+   "title": "Consecuencias y estudios posteriores",
+   "body": "Las labores de limpieza del reactor dañado requirieron un proyecto complejo y prolongado que duró más de una década, con un costo financiero muy elevado para retirar toneladas de combustible radiactivo.\n\nEn cuanto a los impactos en la salud, los estudios científicos han ofrecido resultados diversos, pues mientras algunas investigaciones no hallaron un incremento claro de la mortalidad, organizaciones ecologistas sostienen que aumentaron los casos de cáncer."
+  }
+ ],
+ "facts": [
+  "El accidente ocurrió pocos días después del estreno de la película El síndrome de China, la cual trataba sobre incidentes en centrales nucleares y presentaba coincidencias argumentales con lo sucedido en la planta.",
+  "Hasta la ocurrencia del desastre de Chernóbil siete años más tarde, el accidente de Three Mile Island fue catalogado como el más grave registrado en una central nuclear civil."
+ ],
+ "conclusion": "El accidente de Three Mile Island marcó un punto de inflexión en la historia de la energía nuclear civil al evidenciar los riesgos asociados a los fallos técnicos combinados con errores de operación humana. Aunque los datos sobre sus efectos sanitarios han generado debate entre distintas organizaciones, sus repercusiones económicas, operativas y en la confianza pública transformaron permanentemente los protocolos de seguridad y formación en la industria atómica internacional.",
+ "sources": [
+  {
+   "name": "Wikipedia: Accidente de Three Mile Island (artículo destacado o bueno, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Accidente_de_Three_Mile_Island"
+  }
+ ]
+}

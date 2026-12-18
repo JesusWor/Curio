@@ -1,0 +1,45 @@
+{
+ "id": "1455efb4d1dbfe76",
+ "categoryId": "geography",
+ "title": "La cima del mundo entre mapas, nombres y rocas",
+ "subtitle": "Historia, mediciones y geología del monte Everest en el Himalaya",
+ "eventDate": "Siglos XIX a XXI",
+ "date": "2026-12-18T18:49:46.333Z",
+ "minutes": 5,
+ "generated": true,
+ "intro": "El monte Everest se eleva como la montaña más alta de la superficie terrestre en la cordillera del Himalaya, marcando la frontera entre China y Nepal. Su imponente presencia ha desafiado a expediciones científicas y alpinistas durante generaciones, generando intensos debates sobre su verdadera altitud, su origen geológico y las diversas denominaciones que los pueblos locales y los cartógrafos occidentales le han otorgado a lo largo del tiempo.",
+ "sections": [
+  {
+   "title": "Toponimia y disputas por el nombre",
+   "body": "La montaña posee múltiples nombres según la región y la cultura. En el Tíbet se le conoce como Chomolungma, que significa madre del universo, mientras que en China aparece registrada en mapas antiguos desde 1719. A finales del siglo XIX, la Royal Geographical Society adoptó oficialmente el nombre de monte Everest por recomendación de sir Andrew Waugh, en honor a su antecesor George Everest. Esta decisión generó desacuerdos históricos.\n\nEl propio George Everest argumentó en 1857 en contra de utilizar su apellido, manifestando que la población local tendría problemas para pronunciarlo. A pesar de sus objeciones, la denominación prevaleció en Occidente durante décadas. Con el paso del tiempo, diversos sectores han reivindicado los nombres originarios frente a la designación colonial británica impuesta originalmente.\n\nPor su parte, al percatarse a principios de la década de 1960 de que la montaña no contaba con un nombre nepalí en el valle de Katmandú, el gobierno de Nepal impulsó la creación de uno nuevo. Como el término sherpa iba en contra de la política nacional, se acuñó la denominación Sagarmatha, creada por Baburam Acharya para identificarla formalmente."
+  },
+  {
+   "title": "El proyecto trigonométrico y el cálculo de la altura",
+   "body": "A principios del siglo XIX, el gobierno británico inició el Gran Proyecto de Topografía Trigonométrica de la India para medir con precisión las montañas del Himalaya. Debido a que Nepal prohibía la entrada de extranjeros por sospechas políticas, los equipos de reconocimiento debieron trabajar desde la región sureña de Terai, enfrentándose a lluvias torrenciales y a brotes mortales de malaria entre los oficiales.\n\nEn 1852, el matemático indio Radhanath Sikdar identificó al pico XV como el más alto del mundo utilizando cálculos trigonométricos basados en las observaciones de James Nicolson. Tras un riguroso proceso de verificación para corregir la refracción de la luz y la presión barométrica, Andrew Waugh anunció en 1856 que la altura estimada era de 8840 metros sobre el nivel del mar."
+  },
+  {
+   "title": "Geología y formación del macizo",
+   "body": "Los geólogos han subdividido las rocas del monte Everest en tres unidades principales denominadas formaciones, separadas entre sí por fallas de bajo ángulo conocidas como desprendimientos. Estas estructuras permitieron que los estratos fueran empujados hacia el sur como consecuencia de la colisión tectónica entre la placa Índica y el continente asiático durante el Cenozoico.\n\nLa unidad superior, denominada formación del Qomolangma, se extiende desde la cumbre hasta la Banda Amarilla e incluye piedra caliza del periodo Ordovícico. Diversos análisis petrográficos han revelado en estas rocas la presencia de restos fósiles microscópicos de organismos marinos, tales como trilobites y crinoideas, lo que demuestra que dichos sedimentos se acumularon originalmente en una plataforma continental.\n\nPor debajo de esta capa se sitúa la formación del collado Norte y, en la base de la montaña, la formación Rongbuk, compuesta por esquistos y gneis mezclados con leucogranitos. Estas rocas profundas sufrieron procesos de fusión parcial y metamorfismo a más de quince kilómetros de profundidad antes de ser forzadas hacia la superficie por el empuje tectónico continuo."
+  },
+  {
+   "title": "Primeras exploraciones y la conquista de la cima",
+   "body": "Los primeros intentos documentados para alcanzar la cumbre estuvieron a cargo de montañistas británicos a principios del siglo XX, utilizando la ruta de la arista Norte desde el Tíbet. En la expedición de 1922, el equipo alcanzó una altitud sin precedentes por encima de los 8000 metros, aunque la tragedia golpeó al grupo cuando varios porteadores perdieron la vida en una avalancha.\n\nEl mayor misterio histórico de la montaña ocurrió en 1924, cuando George Mallory y Andrew Irvine realizaron un intento final hacia la cumbre y desaparecieron entre las nubes. El hallazgo del cuerpo de Mallory en 1999 en la cara Norte reavivó el debate sobre si lograron o no convertirse en los primeros seres humanos en conquistar la cima, décadas antes del reconocimiento oficial.\n\nEl primer ascenso oficial documentado fue logrado en 1953 por el neozelandés Edmund Hillary y el sherpa Tenzing Norgay, quienes ascendieron por la ruta de la arista Sureste desde Nepal. Este éxito histórico impulsó un cambio radical en la percepción pública de la montaña y abrió el camino para el posterior desarrollo del andinismo internacional en la región."
+  },
+  {
+   "title": "Comercialización y riesgos actuales",
+   "body": "A partir de la década de 1980 y con un aceleramiento notable en los años noventa, el monte Everest experimentó una fuerte comercialización del turismo de alta montaña. Diversas agencias comenzaron a ofrecer expediciones guiadas de servicio completo que incluyen permisos, transporte, tiendas y asistencia de porteadores sherpas, permitiendo que personas con menor experiencia previa accedan a la cumbre.\n\nEste fenómeno ha sido objeto de críticas por parte de destacados montañistas. Figuras como Jamling Tenzing Norgay y Reinhold Messner han señalado que la masificación y la asistencia intensiva reducen el verdadero espíritu de aventura, exponiendo a los clientes a riesgos extremos bajo una falsa sensación de seguridad organizada por guías y equipos locales.\n\nA pesar de la controversia, el turismo representa una fuente de ingresos fundamental para la economía de Nepal, uno de los países más pobres fuera de África. Las expediciones comerciales y el pago de permisos generan recursos económicos que han permitido financiar la construcción de escuelas, clínicas médicas e infraestructura en beneficio de las comunidades locales de la región."
+  }
+ ],
+ "facts": [
+  "La araña saltarina Euophrys omnisuperstes ha sido encontrada a una altitud de 6700 metros, convirtiéndose en el animal no microscópico que habita permanentemente a mayor altura en la Tierra.",
+  "El piloto francés Didier Delsalle aterrizó un helicóptero en la cima del Everest en 2005 y permaneció allí durante dos minutos, estableciendo una marca de despegue que no puede ser superada en el planeta.",
+  "Si el monte Everest se colocara en el fondo del abismo Challenger en la fosa de las Marianas, el punto más bajo del océano, aún le faltarían más de dos kilómetros para llegar a la superficie."
+ ],
+ "conclusion": "El monte Everest se consolida no solo como el punto más alto de la superficie terrestre y un icono del montañismo mundial, sino también como un complejo territorio moldeado por la tectónica de placas, la historia de la cartografía y la interacción humana con las comunidades locales de Nepal y el Tíbet.",
+ "sources": [
+  {
+   "name": "Wikipedia: Monte Everest (artículo destacado o bueno, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Monte_Everest"
+  }
+ ]
+}
