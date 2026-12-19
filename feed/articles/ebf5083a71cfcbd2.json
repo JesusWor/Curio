@@ -1,0 +1,45 @@
+{
+ "id": "ebf5083a71cfcbd2",
+ "categoryId": "technology",
+ "title": "Avance en altermagnetos para tecnología",
+ "subtitle": "Investigadores logran extraer corriente de espín en nuevos materiales magnéticos",
+ "eventDate": "2026",
+ "date": "2026-12-19T15:20:50.081Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "Un equipo internacional de investigación ha demostrado que es posible obtener de un altermagneto una corriente de espín capaz de transportar información. Este avance tecnológico confirma una predicción reciente y abre nuevas vías para el almacenamiento y procesamiento de datos en el ámbito de la electrónica avanzada.",
+ "sections": [
+  {
+   "title": "El descubrimiento de los altermagnetos",
+   "body": "El grupo investigador del centro CIC nanoGUNE y del Centro de Física de Materiales, junto con otros colaboradores internacionales, ha logrado un hito experimental importante en la física de materiales. La investigación demuestra por primera vez que un altermagneto puede generar corrientes de espín para transportar información magnética de manera útil.\n\nEste resultado confirma de forma empírica una predicción teórica que había sido formulada pocos años antes por distintos grupos de investigación procedentes de Chequia y Alemania. El trabajo conjunto de los científicos aporta una base sólida para el estudio de esta nueva clase de materiales.\n\nLos altermagnetos representan una categoría diferente dentro de los materiales magnéticos. A pesar de no mostrar la magnetización neta que caracteriza a los imanes tradicionales, estos compuestos tienen la capacidad particular de generar corrientes de espín aprovechables."
+  },
+  {
+   "title": "Diferencias con imanes y antiferromagnetos",
+   "body": "En los ferromagnetos o imanes tradicionales, los momentos magnéticos de los átomos apuntan hacia la misma dirección. La suma de dichos momentos produce una magnetización neta y genera el campo magnético que se emplea cotidianamente en discos duros, servidores y tarjetas con bandas magnéticas.\n\nPor otra parte, en los antiferromagnetos tradicionales, los momentos magnéticos se orientan en direcciones opuestas y se anulan mutuamente. Como resultado, el material carece de una magnetización neta observable desde el exterior, aunque conserva un ordenamiento magnético interno.\n\nLos antiferromagnetos se conocen desde hace aproximadamente un siglo, pero los altermagnetos se han identificado de manera reciente. Aunque comparten con los antiferromagnetos la ausencia de magnetización neta, su estructura interna difiere de forma sustancial."
+  },
+  {
+   "title": "El funcionamiento del nanodispositivo",
+   "body": "Según indica Fèlix Casanova, el orden magnético interno de los altermagnetos posee dos estados posibles pero permanece oculto al exterior porque no genera campos magnéticos. No obstante, dicho orden influye directamente sobre el comportamiento de los electrones dentro del material.\n\nPara comprobar este fenómeno en la práctica, el equipo científico diseñó un nanodispositivo especializado. Este aparato permite extraer la información magnética contenida en el interior del altermagneto para transportarla con éxito hasta un detector externo.\n\nLa investigadora Jone Mencos detalla que el altermagneto y el detector se sitúan a una distancia de trescientos nanómetros. Al circular electricidad por el altermagneto, se produce una corriente de espín que viaja por un canal metálico hasta el detector."
+  },
+  {
+   "title": "Verificación y control del sistema",
+   "body": "Para confirmar que la señal eléctrica obtenida proviene exclusivamente de la información magnética interna del altermagneto, el personal investigador aplicó campos magnéticos intensos en el laboratorio para alterar el orden del material.\n\nTras manipular el material, los científicos observaron que la señal detectada también modificaba su sentido de forma directa. Esta correspondencia permitió comprobar que la señal eléctrica responde a los cambios magnéticos internos del compuesto.\n\nLa validación experimental de este proceso descarta la presencia de otros efectos físicos secundarios en el dispositivo, asegurando así la fiabilidad de las mediciones obtenidas durante la investigación publicada en la revista Nature."
+  },
+  {
+   "title": "Perspectivas tecnológicas futuras",
+   "body": "El personal investigador señala que las propiedades de los altermagnetos podrían facilitar la creación de memorias magnéticas con mayor velocidad, robustez y densidad de almacenamiento en comparación con los dispositivos actuales.\n\nDebido a la ausencia de magnetización neta, estos nuevos materiales logran invertir su orden magnético con mayor rapidez. Además, muestran menor sensibilidad ante campos magnéticos externos que suelen borrar las memorias tradicionales.\n\nEl siguiente objetivo que persigue el equipo de Fèlix Casanova consiste en lograr la inversión del orden magnético empleando impulsos eléctricos de bajo consumo y conseguir que estos dispositivos operen de manera eficiente a temperatura ambiente."
+  }
+ ],
+ "facts": [
+  "El altermagneto y el detector del dispositivo experimental están separados por una distancia de trescientos nanómetros, lo que equivale aproximadamente a la centésima parte del grosor de un cabello humano.",
+  "Los antiferromagnetos convencionales son conocidos dentro del ámbito científico desde hace aproximadamente un siglo.",
+  "Los resultados detallados de esta investigación experimental sobre altermagnetos fueron dados a conocer al público científico mediante su publicación en la revista Nature."
+ ],
+ "conclusion": "La demostración experimental de la corriente de espín en altermagnetos representa un hito relevante en la física de materiales. Aunque restan retos técnicos como el funcionamiento a temperatura ambiente, este avance sienta las bases para el desarrollo de la próxima generación de memorias magnéticas.",
+ "sources": [
+  {
+   "name": "Agencia SINC (CC BY 4.0): Logran leer eléctricamente la información magnética oculta de un nuevo material: los altermagnetos",
+   "url": "https://www.agenciasinc.es/Noticias/logran-leer-electricamente-la-informacion-magnetica-oculta-de-un-nuevo-material-los-altermagnetos"
+  }
+ ]
+}

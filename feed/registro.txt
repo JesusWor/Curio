@@ -1,86 +1,42 @@
-2026-12-18T19:23:45.669Z
-psychology
-  publicada: La escala de las motivaciones humanas según Abraham Maslow
+2026-12-19T16:05:51.048Z
 inventions
-  publicada: El compás de los granos de vidrio
+  descartada (no pertenece al tema): https://es.wikipedia.org/wiki/Seda
+  publicada: La fascinante historia y el proceso de elaboración de la cerveza
+technology
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/desaparece-la-mancha-oleosa-del-buque-con-7-000-toneladas-de-gasoleo-mientras-se-estudia-su-remolque
+  publicada: Avance en altermagnetos para tecnología
+psychology
+  publicada: La paradoja de ignorar la propia torpeza
+art
+  publicada: Las líneas calculadas para engañar al ojo en la Acrópolis
+astronomy
+  publicada: Gasolineras en órbita: el reto de domar fluidos congelados en el espacio
+events
+  publicada: La mañana en que San Francisco se quebró
+feminism
+  descartada (la introducción no tiene respaldo): https://es.wikipedia.org/wiki/Sufragio_femenino_en_Nueva_Zelanda
+  publicada: Sabiduría en tiempos de intolerancia: la trayectoria de Hipatia en Alejandría
+environment
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/los-neandertales-retiraban-la-carne-de-sus-muertos-pero-no-como-alimento
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/diplocaulus-el-anfibio-con-cabeza-de-bumeran-que-le-servia-para-huir-de-sus-depredadores
+  nada útil en https://www.agenciasinc.es/feed/Tierra (1 demasiado cortas)
+  publicada: Cuando el cielo gotea acidez sobre la tierra
+geography
+  publicada: La gran herida de piedra que abrió el río Colorado
+society
+  publicada: El universo sagrado de los mexicas
 science
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://www.agenciasinc.es/Noticias/la-metamorfosis-de-las-matematicas-por-la-ia-es-el-avance-cientifico-de-2026-segun-science
+  descartada (texto sin tildes): https://www.agenciasinc.es/Noticias/la-metamorfosis-de-las-matematicas-por-la-ia-es-el-avance-cientifico-de-2026-segun-science
   descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/encuestas-recuentos-y-reparto-de-escanos-las-elecciones-en-la-clase-de-matematicas
   nada útil en https://www.agenciasinc.es/feed/Ciencia (5 demasiado cortas)
-  publicada: Las leyes de la herencia genética
-geography
-  publicada: La cima del mundo entre mapas, nombres y rocas
-society
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://es.wikipedia.org/wiki/Alfabeto_cir%C3%ADlico
-  publicada: Los mitos y deidades de la tradición guaraní
+  publicada: La búsqueda del éter luminífero y el famoso ensayo de Michelson y Morley
+world-history
+  publicada: El conflicto que redefinió el poder global entre imperios
 economics
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://es.wikipedia.org/wiki/Teor%C3%ADa_general_del_empleo%2C_el_inter%C3%A9s_y_el_dinero
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://es.wikipedia.org/wiki/Plan_Marshall
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://es.wikipedia.org/wiki/El_capital_en_el_siglo_XXI
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://es.wikipedia.org/wiki/Burbuja_puntocom
-  nada útil en Wikipedia (0 demasiado cortas)
-environment
-  descartada (gemini-3.5-flash-lite: 503 {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-): https://www.agenciasinc.es/Noticias/los-neandertales-retiraban-la-carne-de-sus-muertos-pero-no-como-alimento
-  descartada (no pertenece al tema): https://www.agenciasinc.es/Noticias/diplocaulus-el-anfibio-con-cabeza-de-bumeran-que-le-servia-para-huir-de-sus-depredadores
-  nada útil en https://www.agenciasinc.es/feed/Tierra (1 demasiado cortas)
-  descartada (la fuente no es adecuada): https://es.wikipedia.org/wiki/Desastre_de_Bhopal
-  descartada (la fuente no es adecuada): https://es.wikipedia.org/wiki/Erupci%C3%B3n_del_Vesubio_en_79
-  descartada (no pertenece al tema): https://es.wikipedia.org/wiki/Incendio_de_la_Torre_Grenfell
-  publicada: El accidente nuclear de Three Mile Island
-technology
-  descartada (no pertenece al tema): https://www.agenciasinc.es/Noticias/desaparece-la-mancha-oleosa-del-buque-con-7-000-toneladas-de-gasoleo-mientras-se-estudia-su-remolque
-  publicada: Un sistema para eliminar microplásticos del agua
+  publicada: Cuando el dinero malo expulsa al dinero bueno en el mercado
 philosophy
-  publicada: El legado del pensamiento de Platón
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Vigilar_y_castigar
+  publicada: La obra maestra de Friedrich Nietzsche y su profeta
 latam-history
-  publicada: Las campañas y alianzas que definieron el rumbo de México
-Lecturas nuevas: 9
+  publicada: La trayectoria militar de José de San Martín en la independencia
+Lecturas nuevas: 15

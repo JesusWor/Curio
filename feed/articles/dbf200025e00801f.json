@@ -1,0 +1,44 @@
+{
+ "id": "dbf200025e00801f",
+ "categoryId": "economics",
+ "title": "Cuando el dinero malo expulsa al dinero bueno en el mercado",
+ "subtitle": "Una revisión histórica y conceptual sobre el principio económico atribuido a sir Thomas Gresham",
+ "eventDate": "Siglo XIX",
+ "date": "2026-12-19T16:02:47.844Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "Cuando en una economía circulan al mismo tiempo dos clases de dinero con idéntico valor nominal pero distinta calidad real, las personas prefieren guardar la pieza más valiosa y gastar la más débil. Este fenómeno, conocido como ley de Gresham, explica cómo los consumidores alteran sus pagos cotidianos.",
+ "sections": [
+  {
+   "title": "Orígenes históricos y formulación inicial del principio",
+   "body": "El financiero y mercader sir Thomas Gresham observó que las personas preferían pagar con la moneda más débil y ahorrar la más fuerte. Aunque este comportamiento ya era conocido por comerciantes y gobernantes antes del siglo XVI, Gresham no desarrolló una formulación teórica formal de su idea original.\n\nDurante el periodo del bimetalismo en el siglo XIX, el oro y la plata compitieron como medios de pago aceptados tanto a nivel nacional como internacional. Las monedas de ambos metales mantenían una paridad fija establecida oficialmente para regular las transacciones comerciales cotidianas de la época.\n\nEl reconocimiento formal de este principio económico demoró varios siglos en consolidarse. No fue sino hasta finales del siglo XIX cuando la comunidad académica y financiera comenzó a denominar oficialmente a este comportamiento recurrente como la ley de Gresham."
+  },
+  {
+   "title": "Situaciones específicas donde se cumple el principio",
+   "body": "La norma económica se manifiesta claramente cuando circulan monedas fabricadas con el mismo metal. En estos escenarios prácticos, las piezas que presentan mayor deterioro físico desplazan de manera sistemática a aquellas que se encuentran mejor conservadas en el mercado.\n\nEl desplazamiento también ocurre al circular diferentes metales cuando su valor comercial difiere del monetario. Asimismo, tradicionalmente los billetes cumplieron el rol de moneda mala frente a las piezas metálicas tradicionales utilizadas en las transacciones comerciales comunes.\n\nUn caso documentado ocurrió en España durante los años sesenta del siglo XX. En esa década se acuñaron monedas de plata de 100 pesetas que terminaron desapareciendo de la circulación monetaria ordinaria al subir el precio internacional del metal."
+  },
+  {
+   "title": "El reverso de la ley y las condiciones normativas",
+   "body": "Diversos investigadores han argumentado que la moneda mala puede generar una prima para la buena bajo ciertas condiciones. Sin embargo, estas posturas teóricas a menudo omiten la influencia crucial de las normativas de curso legal que obligan a aceptar ambos valores.\n\nEl economista Peter Bernholz denominó ley de Thiers al reverso de este principio en honor al político francés Adolphe Thiers. Este comportamiento inverso se observa en procesos de dolarización o en contextos de hiperinflación donde el dinero oficial pierde utilidad.\n\nLa ausencia de leyes efectivas de curso legal provoca que el principio funcione a la inversa según diversos analistas. Si el vendedor puede elegir, exigirá moneda buena, mientras que la obligatoriedad legal fuerza al comprador a ofrecer siempre el dinero de menor valor."
+  },
+  {
+   "title": "Aplicaciones del principio en diferentes disciplinas",
+   "body": "Los fundamentos de esta ley económica se aplican a diversas circunstancias donde el valor real difiere del valor aceptado por decreto. En el ámbito científico, algunos autores sugieren que las malas prácticas o la pseudociencia pueden desplazar a la investigación rigurosa.\n\nEl mercado de automóviles usados también refleja este problema debido a la asimetría de información entre las partes. Los vendedores de vehículos defectuosos incentivan la salida de los autos de alta calidad porque los compradores reducen sus ofertas por temor.\n\nDiversas personalidades han empleado este concepto para describir fenómenos sociales, mediáticos y culturales complejos. Se ha citado para explicar desde la calidad de las noticias difundidas por los medios hasta la persistencia de ideas simplificadas frente a las sofisticadas."
+  },
+  {
+   "title": "Consideraciones analíticas sobre el intercambio monetario",
+   "body": "El análisis del comportamiento monetario demuestra que los agentes económicos actúan guiados por incentivos financieros claros. Cuando se permite la libre elección en las transacciones comerciales, los individuos prefieren resguardar aquellos activos que perciben con mayor solidez futura.\n\nPor el contrario, la imposición estatal de aceptar distintos medios de pago por igual valor nominal altera radicalmente dicha conducta. Obliga indirectamente a circular el dinero más débil mientras los ciudadanos retienen celosamente las piezas metálicas más cotizadas.\n\nDiversos especialistas continúan debatiendo los matices teóricos de esta ley en los mercados modernos. Las revisiones académicas buscan precisar el impacto exacto que tienen las regulaciones gubernamentales sobre la circulación simultánea de diferentes medios de intercambio."
+  }
+ ],
+ "facts": [
+  "Durante la gran inflación registrada en la República de Weimar en 1923, la ley de Gresham operó a la inversa porque el dinero oficial perdió su valor y los agricultores comenzaron a acumular alimentos.",
+  "El exvicepresidente de Estados Unidos Spiro Agnew utilizó este principio económico para argumentar que las malas noticias tienden a expulsar a las buenas noticias en los medios de comunicación."
+ ],
+ "conclusion": "La ley de Gresham describe una regularidad observada en los sistemas monetarios donde la moneda de menor valor desplaza a la más valiosa de la circulación cotidiana cuando existe una regulación de curso legal. Este principio ha trascendido la historia numismática para explicar fenómenos similares en la ciencia, el mercado automotriz y la cultura.",
+ "sources": [
+  {
+   "name": "Wikipedia: Ley de Gresham (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Ley_de_Gresham"
+  }
+ ]
+}
