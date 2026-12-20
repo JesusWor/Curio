@@ -1,0 +1,45 @@
+{
+ "id": "fabf88f13bd0c481",
+ "categoryId": "technology",
+ "title": "Scentronic y la transmisión digital de olores y sabores a distancia",
+ "subtitle": "Un equipo científico crea una plataforma que digitaliza compuestos químicos y los replica de forma inalámbrica mediante internet y sensores avanzados",
+ "eventDate": "2026",
+ "date": "2026-12-20T15:38:46.233Z",
+ "minutes": 5,
+ "generated": true,
+ "intro": "Durante décadas, las pantallas y las bocinas han permitido enviar imágenes y sonidos de un punto a otro del planeta con asombrosa fidelidad. Incluso el tacto ha encontrado espacio en los sistemas digitales gracias a interfaces hápticas especializadas. Sin embargo, registrar y enviar aromas o sabores parecía un reto inalcanzable. Este panorama comenzó a transformarse con la llegada de una plataforma que aprovecha la inteligencia artificial y el internet de las cosas para enviar olores de manera remota e inmediata.",
+ "sections": [
+  {
+   "title": "El reto de procesar moléculas químicas",
+   "body": "La captura y el envío de olores y sabores representaban una tarea pendiente en el desarrollo tecnológico contemporáneo. Esto ocurría porque manipular partículas químicas en el aire resulta mucho más complicado que codificar ondas de luz o vibraciones sonoras. Lograr que un sistema procese compuestos volátiles en tiempo real demandaba innovaciones que pudieran trabajar sin cables y con gran exactitud para no distorsionar las sensaciones originales.\n\nFrente a este obstáculo, un grupo internacional con investigadores de la Universidad Estatal de Ohio, en Estados Unidos, y del Laboratorio Zhejiang, en China, creó el sistema Scentronic. El proyecto fue documentado en la revista Science Advances y propone enlazar el mundo de la química con las redes informáticas comunes. Su meta principal consiste en transformar aromas del entorno en datos digitales manipulables.\n\nEl funcionamiento general se apoya en el Internet de las Cosas, un concepto que describe aparatos cotidianos interconectados mediante la red. Al integrar algoritmos inteligentes, la plataforma interpreta las características químicas de una muestra específica y coordina réplicas físicas al instante. Así, la distancia física deja de ser un impedimento para compartir experiencias sensoriales complejas que antes requerían la presencia directa de las personas."
+  },
+  {
+   "title": "Dos extremos sincronizados en la red",
+   "body": "La arquitectura del mecanismo descansa en dos componentes esenciales que operan comunicados por internet. En el punto de origen, el dispositivo emisor recurre a una nariz electrónica equipada con seis sensores semiconductores de óxido metálico. Esta pieza percibe los compuestos orgánicos volátiles que desprenden las sustancias o alimentos que se desean analizar en un entorno determinado.\n\nUna vez captados los gases, las herramientas de aprendizaje automático analizan las alteraciones en las señales eléctricas producidas por los sensores. Con esta información, el sistema clasifica la identidad del olor con una precisión del 100 % en pruebas de laboratorio. La señal obtenida se transforma en un paquete informático listo para viajar hacia cualquier receptor conectado a la red.\n\nAl alcanzar el destino, los datos digitales activan actuadores piezoeléctricos en miniatura. Tras recibir la instrucción inalámbrica, una pequeña malla perforada vibra a frecuencias ultrasónicas cercanas a 110 kilohertzios. Este movimiento atomiza diminutas gotas de fragancia almacenadas en reservorios líquidos, expulsando el aroma preciso hacia el ambiente en el momento exacto ordenado por el emisor."
+  },
+  {
+   "title": "Diseños portátiles y rapidez de respuesta",
+   "body": "Para favorecer su integración en la rutina diaria, los especialistas construyeron prototipos en formatos fáciles de transportar o portar sobre el cuerpo. Entre estas alternativas destaca una pulsera ligera dotada de dos canales de olor, ideal para portarse en la muñeca sin estorbar las actividades comunes de los usuarios que la evalúan.\n\nTambién fabricaron un aparato de mano que cuenta con cinco canales olfativos y un collar llamativo que distribuye cinco módulos como si fueran cuentas de perlas. Estas presentaciones demuestran que los mecanismos de liberación química no demandan maquinarias voluminosas o fijas dentro de un laboratorio para realizar sus tareas de difusión.\n\nDurante los ensayos clínicos llevados a cabo con participantes voluntarios, el sistema registró un retraso promedio de apenas 65 milisegundos en la transferencia de datos mediante la nube. Esta mínima latencia asegura que la emisión de las sustancias aromáticas suceda de forma prácticamente instantánea, logrando una percepción fluida para quien recibe la señal."
+  },
+  {
+   "title": "Evaluación médica y salud a distancia",
+   "body": "El alcance de esta innovación va más allá del simple entretenimiento digital y presenta utilidades claras en la medicina. El aparato facilita la realización de pruebas sensoriales completas sin que el paciente deba trasladarse a un consultorio o clínica, lo cual optimiza tiempos y recursos tanto para enfermos como para especialistas de la salud.\n\nMediante una técnica llamada modulación por ancho de pulsos, el personal médico puede graduar la fuerza y la mezcla de los aromas administrados. Esto sirve para diagnosticar con exactitud alteraciones como la hiposmia, que es la disminución del olfato, o la parosmia, consistente en percibir olores distorsionados tras sufrir infecciones virales o golpes en la cabeza.\n\nEn pruebas con 16 personas voluntarias, el equipo comprobó que la plataforma identifica umbrales de percepción y distingue mezclas binarias de olores con notable exactitud. Los autores sostienen que esta herramienta conectada a la red agiliza una atención médica oportuna e individualizada sin requerir citas presenciales continuas en los centros asistenciales."
+  },
+  {
+   "title": "Simulación del gusto e inmersión virtual",
+   "body": "Para enriquecer las sensaciones químicas, los científicos complementaron el módulo olfativo con un simulador de gusto integrado en una taza inteligente. Este recipiente posee piezas electromagnéticas diminutas que vierten líquidos aromatizados en agua mientras dispersan los aromas correspondientes al mismo tiempo, combinando ambas vías perceptivas.\n\nAl coordinar los aromas y sabores de bebidas como el café o la cerveza, el artefacto activa a la par los receptores del gusto y del olfato humano. Esta estimulación conjunta mejora de forma apreciable cómo se perciben las bebidas, ampliando las fronteras sensoriales en entornos donde la alimentación resulta monótona o limitada.\n\nLa tecnología posee usos prometedores en condiciones extremas, pues permite perfeccionar la experiencia de las raciones en militares o de dietas complementarias en astronautas. Asimismo, el equipo vinculó esta taza con visores Meta Quest 3, permitiendo a los usuarios elegir bebidas virtuales con gestos y experimentar el sabor y aroma físicos de inmediato."
+  }
+ ],
+ "facts": [
+  "La malla microperforada del módulo receptor vibra a una frecuencia ultrasónica de aproximadamente 110 kilohertzios para atomizar las fragancias líquidas.",
+  "El tiempo que tarda en transmitirse la señal química a través de la nube es en promedio de solo 65 milisegundos.",
+  "La plataforma fue adaptada a prendas y accesorios portátiles, entre ellos un collar que acomoda cinco módulos olfativos como cuentas de perlas."
+ ],
+ "conclusion": "La plataforma Scentronic demuestra cómo la combinación de sensores químicos, aprendizaje automático y redes inalámbricas puede superar barreras técnicas históricas en la digitalización sensorial. Al incorporar tanto el olfato como el gusto en formatos vestibles y utensilios interactivos, este desarrollo no solo amplía las posibilidades de la realidad mixta y la nutrición en ambientes extremos, sino que también ofrece alternativas prácticas para el diagnóstico médico a distancia.",
+ "sources": [
+  {
+   "name": "Agencia SINC (CC BY 4.0): Una nariz electrónica con IA permite recrear olores o sabores y transmitirlos a distancia",
+   "url": "https://www.agenciasinc.es/Noticias/Una-nariz-electronica-con-IA-permite-recrear-olores-o-sabores-y-transmitirlos-a-distancia"
+  }
+ ]
+}
