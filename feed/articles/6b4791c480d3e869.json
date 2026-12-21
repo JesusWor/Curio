@@ -1,0 +1,45 @@
+{
+ "id": "6b4791c480d3e869",
+ "categoryId": "science",
+ "title": "El viaje cósmico de la Voyager 1",
+ "subtitle": "La sonda espacial se acerca a la marca de un día luz de distancia desde la Tierra",
+ "eventDate": "18 de noviembre",
+ "date": "2026-12-21T19:47:58.289Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "La nave espacial Voyager 1 se prepara para alcanzar un hito histórico en su travesía por el cosmos al situarse a una distancia equivalente a un día luz de nuestro planeta, una marca que ningún otro objeto fabricado por la humanidad ha logrado traspasar jamás.",
+ "sections": [
+  {
+   "title": "La distancia y la fecha del hito",
+   "body": "La nave estadounidense alcanzará esta marca el próximo miércoles 18 de noviembre a las 11 horas y 16 minutos, mientras que su gemela, la Voyager 2, necesitará todavía nueve años más para llegar.\n\nEl astrofísico Mario Tafalla señala que el hecho de que la sonda siga enviando información a la Tierra tras tanto tiempo constituye una proeza técnica de gran magnitud."
+  },
+  {
+   "title": "El valor científico de la sonda",
+   "body": "Los ingenieros de la NASA han logrado prolongar la vida operativa de la sonda más allá de lo previsto, administrando con eficiencia la energía decreciente de su generador.\n\nSegún la opinión de Tafalla, los datos recolectados resultan únicos porque la astronomía suele depender de observaciones mediante telescopios desde nuestro propio planeta.\n\nEl investigador destaca que las mediciones de los rayos cósmicos tomadas fuera de la heliosfera sirven como referencia directa y base para múltiples cálculos científicos."
+  },
+  {
+   "title": "La velocidad y la escala de la luz",
+   "body": "En el universo, la luz se desplaza a una velocidad constante de 299 338 kilómetros por segundo en el espacio, superando a cualquier otro objeto o elemento existente.\n\nPara contextualizar estas medidas, la Luna se encuentra a una distancia que la luz cruza en 1,3 segundos, mientras que el Sol dista ocho minutos y veinte segundos luz de nosotros.\n\nPor su parte, la separación respecto a Marte oscila entre tres y veintidós minutos luz según su órbita, y Neptuno se sitúa a cuatro horas luz de distancia."
+  },
+  {
+   "title": "Las dimensiones de la galaxia",
+   "body": "Debido a estas enormes distancias, la astronomía utiliza el año luz como unidad de medida, situando al sistema vecino de Próxima Centauri a una distancia aproximada de 4,24 años luz.\n\nLa Vía Láctea, un sistema galáctico unido por la gravedad, contiene miles de millones de estrellas y cuenta con un diámetro estimado en cien mil años luz.\n\nEn comparación, la galaxia vecina de Andrómeda alcanza un ancho aproximado de doscientos veinte mil años luz dentro del vasto universo observable."
+  },
+  {
+   "title": "El rumbo futuro de la nave",
+   "body": "El exoplaneta rocoso conocido más cercano orbita alrededor de Próxima Centauri a unos treinta y ocho billones de kilómetros, una distancia que requeriría millones de años en avión comercial.\n\nActualmente, la Voyager 1 viaja a una velocidad cercana a los 61 000 kilómetros por hora, avanzando a través del vacío hacia la estrella AC +79 3888, también llamada Gliese 445.\n\nLos astrónomos calculan que la sonda pasará cerca de ese astro oscuro de la Osa Menor dentro de unos 1,7 años luz, tras haber completado varias décadas de viaje continuo."
+  }
+ ],
+ "facts": [
+  "La luz viaja a una velocidad exacta de 299 338 kilómetros por segundo en el espacio.",
+  "Un viaje en avión comercial hasta el exoplaneta más cercano tomaría cinco millones de años.",
+  "A la Voyager 2 le tomó un total de doce años llegar hasta el planeta Neptuno."
+ ],
+ "conclusion": "La travesía continuada de la Voyager 1 demuestra la capacidad de la ingeniería humana para explorar los confines del sistema solar, proporcionando datos invaluables mientras se adentra cada vez más en la inmensidad del espacio interestelar.",
+ "sources": [
+  {
+   "name": "Agencia SINC (CC BY 4.0): ¿Cuánto falta para que la Voyager 1 se encuentre a un día luz de la Tierra?",
+   "url": "https://www.agenciasinc.es/Noticias/cuanto-falta-para-que-la-voyager-1-se-encuentre-a-un-dia-luz-de-la-tierra"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "55f65c5d469d0e82",
+ "categoryId": "economics",
+ "title": "La primera burbuja económica de la historia",
+ "subtitle": "El auge y caída del comercio de bulbos de tulipán en el siglo XVII",
+ "eventDate": "siglo XVII",
+ "date": "2026-12-21T19:27:32.143Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "La historia económica registra un periodo singular en los Países Bajos durante el siglo XVII, donde los bulbos de tulipán alcanzaron precios desorbitados antes de sufrir una estrepitosa caída. Este fenómeno es considerado por los estudiosos como la primera burbuja financiera de la historia, un acontecimiento cuyo relato tradicional fue popularizado por el periodista escocés Charles Mackay en su libro publicado en 1841.",
+ "sections": [
+  {
+   "title": "Orígenes y llegada del tulipán",
+   "body": "El comercio de tulipanes tuvo su caldo de cultivo en la prosperidad comercial neerlandesa y en el éxito de la Compañía Neerlandesa de las Indias Orientales. Las flores exóticas se convirtieron rápidamente en un símbolo de riqueza y de ostentación para las clases acomodadas que buscaban demostrar su estatus en la sociedad.\n\nEl origen de la planta se sitúa en el Imperio otomano, en la actual Turquía, donde adornaba los trajes de los sultanes. Su introducción en Europa se atribuye tradicionalmente al embajador austríaco Ogier Ghislain de Busbecq, quien llevó los primeros bulbos a Viena en el siglo XVI tras su paso por aquellas tierras.\n\nAños más tarde, en 1593, el botánico Carolus Clusius llevó una colección de bulbos a la ciudad de Leiden en los Países Bajos. Aunque el botánico guardaba celosamente sus plantas, un robo nocturno propició que los bulbos se extendieran por el territorio, encontrando en el suelo arenoso neerlandés el entorno perfecto para su cultivo."
+  },
+  {
+   "title": "El factor biológico y el exotismo",
+   "body": "La ciencia moderna ha determinado que este fenómeno estético no era otra cosa que el resultado de la acción de un parásito. El pulgón transmitía un patógeno conocido específicamente como el virus del mosaico del tulipán, alterando de manera drástica el aspecto visual de las plantas cultivadas por los horticultores.\n\nAnte la incapacidad de los horticultores para controlar el proceso de conversión de los tulipanes monocromos en multicolores, la aleatoriedad del exotismo elevó progresivamente los precios. Las variedades más raras y codiciadas recibieron nombres de personajes ilustres y almirantes de gran prestigio dentro de la sociedad."
+  },
+  {
+   "title": "La escalada de precios y el mercado del aire",
+   "body": "Durante la década de 1620, el mercado experimentó un crecimiento acelerado en los precios de los bulbos. Se documentaron ventas con cifras absurdas, como mansiones lujosas intercambiadas por una sola flor o importes equivalentes a quince años de trabajo de un artesano bien remunerado, impulsando al país entero hacia la especulación.\n\nLa situación se intensificó notablemente en 1636 debido a una epidemia de peste bubónica que redujo la mano de obra disponible. Esto multiplicó aún más los precios y consolidó un mercado alcista donde se comerciaba con bulbos aún no recolectados, una práctica conocida en la época como el negocio de aire.\n\nA pesar de la existencia de un edicto estatal previo que prohibía este tipo de transacciones por las dificultades contractuales, los particulares continuaron operando. La especulación financiera se apoyó en notas de crédito y catálogos de venta, atrayendo a todas las clases sociales, desde la burguesía hasta los artesanos."
+  },
+  {
+   "title": "El estallido de la burbuja",
+   "body": "El punto de inflexión del mercado se produjo a principios de febrero de 1637. En esa fecha se registró la última gran venta de un lote compuesto por noventa y nueve bulbos de gran rareza, los cuales alcanzaron la cifra de noventa mil florines neerlandeses.\n\nTan solo un día después de aquella última operación récord, la situación cambió de manera drástica al ponerse a la venta medio kilogramo de bulbos sin que apareciera ningún comprador interesado. Los precios sufrieron una caída en picado, dando inicio a una frenética carrera en la que todos querían vender pero nadie estaba dispuesto a comprar.\n\nLas consecuencias del colapso incluyeron numerosas bancarrotas que afectaron a compradores endeudados por adquirir flores que ya no poseían valor comercial. La falta de garantías financieras y el pánico generalizado condujeron a una situación de quiebra en la economía neerlandesa."
+  },
+  {
+   "title": "El debate historiográfico sobre el mito",
+   "body": "Investigaciones recientes encabezadas por la historiadora Anne Goldgar, junto con los trabajos de los periodistas Lizzy McNeill y Sachin Croker, han puesto en tela de juicio la magnitud real del desastre. Estos estudios sugieren que el impacto del estallido no afectó de forma severa a la economía general ni a la mayor parte de la sociedad neerlandesa.\n\nAsimismo, las investigaciones señalan que existe una clara exageración tanto en los precios récord difundidos como en los mitos populares asociados a la crisis, tales como supuestos suicidios arrojándose a los canales de Ámsterdam, apuntando a que los únicos perjudicados reales habrían sido pequeños grupos de especuladores.\n\nEn cuanto al origen de la leyenda negra sobre este episodio financiero, los expertos atribuyen la propagación del relato principal al libro de Charles Mackay. El cronista se habría apoyado fundamentalmente en diversas expresiones artísticas de la época, como cuadros, poesías y canciones populares de burla."
+  }
+ ],
+ "facts": [
+  "Un solo bulbo de la variedad Semper Augustus estableció el récord de venta al alcanzar la cifra de seis mil florines en la ciudad de Haarlem.",
+  "Durante el punto álgido del comercio especulativo, el costo de un solo bulbo llegó a equivaler al valor de veinticuatro toneladas de trigo.",
+  "En 1635 se registró la venta de un lote de cuarenta bulbos por cien mil florines, cuando una tonelada de mantequilla costaba cien florines."
+ ],
+ "conclusion": "El análisis de la tulipomanía muestra cómo un fenómeno de especulación mercantil en el siglo XVII puede transitar entre el registro histórico de una crisis financiera y la construcción posterior de un mito popular magnificado por la literatura y el arte de su tiempo.",
+ "sources": [
+  {
+   "name": "Wikipedia: Tulipomanía (artículo destacado o bueno, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Tulipoman%C3%ADa"
+  }
+ ]
+}
