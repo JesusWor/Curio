@@ -1,0 +1,45 @@
+{
+ "id": "bb8be270beef599e",
+ "categoryId": "society",
+ "title": "La invención y evolución de una lengua internacional",
+ "subtitle": "Historia, estructura y comunidad del esperanto desde su creación hasta la actualidad.",
+ "eventDate": "1887",
+ "date": "2026-12-22T17:40:12.936Z",
+ "minutes": 5,
+ "generated": true,
+ "intro": "El esperanto es una lengua planificada internacional creada a finales del siglo XIX por el oftalmólogo polaco L. L. Zamenhof con el propósito de facilitar la comunicación global sin desplazar las lenguas nativas. Con una gramática simplificada y un alfabeto fonético, este idioma ha conseguido formar una comunidad de cientos de miles de hablantes en todo el mundo que lo utilizan en la literatura, los viajes y las nuevas tecnologías.",
+ "sections": [
+  {
+   "title": "Orígenes y publicación de las bases",
+   "body": "El oftalmólogo polaco L. L. Zamenhof desarrolló el esperanto entre finales de la década de 1870 y principios de la década de 1880. Tras una década de trabajo dedicada a la traducción de literatura y a la escritura de prosa y versos originales, publicó la primera gramática oficial en Varsovia en julio de 1887 con la intención de ofrecer una alternativa neutral para la comunicación internacional.\n\nLa difusión inicial del idioma experimentó un rápido crecimiento primero en el Imperio ruso y en la Europa central y oriental, para expandirse posteriormente hacia la Europa occidental, América, China y Japón. En aquellos primeros años, los hablantes se mantenían en contacto principalmente mediante correspondencia postal hasta la celebración del primer congreso internacional.\n\nEl primer Congreso Universal de Esperanto se llevó a cabo en la ciudad francesa de Boulogne-sur-Mer en 1905, marcando un hito para la consolidación de la comunidad. En dicho encuentro se aceptó la Declaración de Boulogne, un documento fundamental que definió los objetivos del movimiento y estableció el Fundamento de Esperanto como la normativa inalterable del idioma."
+  },
+  {
+   "title": "Estructura lingüística y gramática",
+   "body": "El vocabulario del esperanto proviene principalmente de lenguas de la Europa occidental, mientras que su sintaxis y su morfología reflejan fuertes influencias eslavas. Los morfemas son invariables y pueden combinarse de manera flexible, recordando a las lenguas aglutinantes como el japonés o el turco y presentando similitudes con las lenguas aislantes como el chino.\n\nEl alfabeto del esperanto es completamente fonético bajo la regla de una letra y un fonema. Se compone de veintiocho letras basadas en una versión modificada del alfabeto latino que incluye seis caracteres con diacríticos, facilitando de este modo la lectura y la pronunciación tanto para hablantes occidentales como de otras regiones.\n\nLa gramática se rige por dieciséis reglas básicas publicadas en el libro inicial. Las distintas partes de la oración se identifican mediante sufijos específicos, de modo que los sustantivos terminan siempre en o y los adjetivos en a, permitiendo una derivación regular y sistemática de los conceptos a partir de un número reducido de raíces y afijos."
+  },
+  {
+   "title": "Conflictos políticos y persecuciones",
+   "body": "A lo largo del siglo XX, el esperanto experimentó momentos de expansión pero también graves retrocesos debido a su asociación con diversos movimientos políticos y obreros. Durante el primer tercio de siglo, el movimiento obrero europeo lo difundió ampliamente, llegando a ser conocido en Alemania como el latín de los obreros, lo que despertó suspicacias en determinados sectores conservadores.\n\nDurante los periodos de regímenes totalitarios, el idioma sufrió persecuciones severas. En la Alemania nazi, Adolf Hitler mencionó en su obra Mein Kampf que el idioma podía servir para la dominación de una conspiración judía, dado el origen de Zamenhof, lo que derivó en la persecución directa de los hablantes durante el Holocausto.\n\nEn la Unión Soviética, tras una etapa inicial de apoyo oficial al movimiento, Iósif Stalin revirtió la política en 1937 y calificó al esperanto como una lengua de espías, provocando el fusilamiento de esperantistas y una prohibición que se mantuvo efectiva hasta finales de 1956."
+  },
+  {
+   "title": "Reconocimiento y expansión internacional",
+   "body": "A pesar de no ser la lengua oficial de ningún Estado reconocido internacionalmente, el esperanto ha obtenido ciertos respaldos institucionales a lo largo de su historia. En 1954, la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura otorgó su apoyo oficial al idioma mediante la Resolución de Montevideo como lengua auxiliar internacional.\n\nOrganizaciones internacionales como la Asociación Universal de Esperanto mantienen relaciones oficiales con entidades como la propia UNESCO, la UNICEF y el Consejo de Europa. Asimismo, diversos países han incorporado la enseñanza de este idioma de forma optativa dentro de sus sistemas educativos, destacando casos como los de China y Hungría.\n\nEn el ámbito militar y tecnológico, el idioma también ha tenido aplicaciones específicas. Durante las décadas de 1950 y 1960, el Ejército de los Estados Unidos utilizó el esperanto en programas de entrenamiento táctico para las comunicaciones de fuerzas opuestas simuladas, elaborando manuales y materiales de campo en este idioma."
+  },
+  {
+   "title": "La comunidad y el renacimiento digital",
+   "body": "En la actualidad, el esperanto cuenta con una comunidad estimada de entre 400 000 y dos millones de hablantes distribuidos por todo el mundo. Las estimaciones varían debido a la naturaleza descentralizada de una lengua que no posee un territorio nacional propio, encontrándose la mayor concentración de hablantes en Europa y en Asia oriental.\n\nCon la llegada de las nuevas tecnologías y el acceso a internet, el esperanto ha experimentado un renovado impulso mediante páginas web, foros y aplicaciones de aprendizaje como Duolingo, donde cientos de miles de usuarios estudian activamente los cursos disponibles en inglés, español, francés y portugués.\n\nAdemás de las plataformas digitales, existen enciclopedias en línea como la Wikipedia en esperanto, que supera los trescientos sesenta mil artículos, y traductores automáticos o inteligencias artificiales que ya incorporan esta lengua, demostrando su vigencia y capacidad de adaptación en el siglo XXI."
+  }
+ ],
+ "facts": [
+  "El territorio neutral de Moresnet estableció el esperanto como su idioma oficial a finales del siglo XIX y su himno nacional se titulaba Amikejo, que significa lugar de amistad.",
+  "El Ejército de los Estados Unidos empleó el esperanto durante las décadas de 1950 y 1960 en un programa de entrenamiento militar conocido como El agresor para las comunicaciones de fuerzas enemigas simuladas.",
+  "Todos los documentos personales expedidos por la Autoridad de Servicio Mundial, incluyendo el Pasaporte Mundial, se redactan en esperanto junto con otros idiomas como el inglés, el francés, el español, el ruso, el árabe y el chino."
+ ],
+ "conclusion": "El esperanto se mantiene como la lengua planificada más extendida del planeta, respaldada por una rica tradición literaria, una comunidad activa y un uso constante en plataformas digitales y organizaciones internacionales, cumpliendo el propósito original de su creador de servir como un puente neutral para la comunicación entre personas de diversas culturas.",
+ "sources": [
+  {
+   "name": "Wikipedia: Esperanto (artículo destacado o bueno, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Esperanto"
+  }
+ ]
+}

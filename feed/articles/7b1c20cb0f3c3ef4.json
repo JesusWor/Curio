@@ -1,0 +1,53 @@
+{
+ "id": "7b1c20cb0f3c3ef4",
+ "categoryId": "economics",
+ "title": "La evolución del monetarismo",
+ "subtitle": "Historia y doctrinas sobre el dinero y la economía",
+ "eventDate": "siglos XVIII a XX",
+ "date": "2026-12-22T18:03:59.642Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "El monetarismo examina de qué manera la cantidad de dinero en circulación impacta a la economía en general, un campo donde convergen diversas interpretaciones teóricas.",
+ "sections": [
+  {
+   "title": "Orígenes del pensamiento monetario",
+   "body": "Las primeras explicaciones sobre cómo el dinero afecta los precios y la producción surgieron a mediados del siglo XVIII gracias a teóricos como Richard Cantillon y David Hume.\n\nPosteriormente, John Stuart Mill propuso que el nivel general de precios depende de la cantidad de dinero multiplicada por su velocidad de circulación, destacando la relevancia del crédito.\n\nA finales del siglo XIX y principios del XX, el sistema basado en metales preciosos entró en desuso, dando paso al uso extendido de papel moneda y dinero bancario."
+  },
+  {
+   "title": "Aportes de Knut Wicksell",
+   "body": "Knut Wicksell defendió la teoría cuantitativa y argumentó que la cantidad de circulante que mantiene los precios estables está determinada por la relación entre la tasa de interés y la tasa de ganancia.\n\nWicksell diferenció entre la tasa natural de interés, donde el ahorro equipara a la inversión, y la tasa bancaria, señalando que las discrepancias generan inestabilidad en los precios.\n\nComo solución práctica, sugirió que las autoridades monetarias ajustaran las tasas bancarias según el comportamiento de los precios corrientes, anticipando conceptos modernos."
+  },
+  {
+   "title": "El Grupo de Cambridge y Hawtrey",
+   "body": "El Grupo de Cambridge formalizó que el dinero no solo facilita el comercio, sino que sirve para conservar valor, introduciendo la propensión a mantener reservas líquidas.\n\nRalph George Hawtrey propuso una interpretación monetaria del ciclo económico centrada en los mayoristas y su alta sensibilidad a las variaciones en las tasas de interés.\n\nFrente a las crisis, Hawtrey abogó por una política monetaria activa y discrecional para regular constantemente el crédito y evitar espirales inflacionarias o deflacionarias."
+  },
+  {
+   "title": "La ecuación de cambio de Irving Fisher",
+   "body": "Fisher argumentó que la velocidad del dinero es estable, por lo que un incremento en la cantidad de circulante en plena ocupación se traduce principalmente en un aumento de precios."
+  },
+  {
+   "title": "Finanza funcional de Abba Lerner",
+   "body": "Lerner sostuvo que los impuestos y la deuda pública no sirven para financiar al Estado, sino como herramientas para modular la renta disponible y la demanda agregada.\n\nEstas ideas influyeron en las concepciones monetarias modernas y en las políticas de estímulo fiscal aplicadas en periodos posteriores de crisis."
+  },
+  {
+   "title": "El monetarismo moderno de Milton Friedman",
+   "body": "Milton Friedman, fundador del monetarismo moderno, sintetizó las aportaciones previas y popularizó la premisa de que la inflación constituye siempre y en todo lugar un fenómeno monetario.\n\nEn su análisis de la Gran Depresión junto a Anna Schwartz, argumentó que la contracción de la oferta monetaria por parte de la Reserva Federal empeoró severamente la crisis.\n\nFriedman propuso la regla monetaria, sugiriendo que el Estado incremente la cantidad de circulante a una tasa anual constante y predecible para mantener la estabilidad económica."
+  },
+  {
+   "title": "Reglas de política monetaria y John B. Taylor",
+   "body": "John B. Taylor demostró que la política monetaria sigue siendo útil para estabilizar la economía incluso bajo expectativas racionales, si los salarios muestran rigidez.\n\nTaylor identificó un dilema entre la volatilidad de la inflación y la de la producción, lo que dio lugar a la conocida Curva de Taylor en el análisis macroeconómico.\n\nLa Regla de Taylor, que aconseja modificar las tasas de interés de corto plazo en respuesta a cambios en la inflación y el producto, se ha vuelto un estándar internacional."
+  }
+ ],
+ "facts": [
+  "John Stuart Mill consideraba que los billetes de banco y las letras de cambio funcionaban como dinero y afectaban los precios de la misma manera que el metálico.",
+  "Knut Wicksell propuso que los bancos no necesitan calcular la tasa natural de interés de antemano, sino guiarse por la estabilidad o variación de los precios corrientes.",
+  "Milton Friedman afirmó categóricamente que la inflación es en todo momento y lugar un fenómeno de carácter estrictamente monetario."
+ ],
+ "conclusion": "El recorrido histórico del monetarismo muestra cómo las distintas corrientes han intentado descifrar el vínculo entre la masa monetaria, las tasas de interés y los precios para estabilizar la actividad económica.",
+ "sources": [
+  {
+   "name": "Wikipedia: Monetarismo (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Monetarismo"
+  }
+ ]
+}

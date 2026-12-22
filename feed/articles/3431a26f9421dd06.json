@@ -1,0 +1,45 @@
+{
+ "id": "3431a26f9421dd06",
+ "categoryId": "environment",
+ "title": "La adaptación de los últimos cazadores ante el mar",
+ "subtitle": "Un estudio sobre los cambios en la subsistencia en El Collado tras la última glaciación.",
+ "eventDate": "Entre 9100 y 8200 años",
+ "date": "2026-12-22T17:26:50.036Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "Cuando el mar comenzó a subir tras la última glaciación, las últimas comunidades que vivían de la caza y la recolección en el Mediterráneo tuvieron que modificar su relación con el entorno para asegurar su supervivencia diaria.",
+ "sections": [
+  {
+   "title": "El yacimiento de El Collado",
+   "body": "Las investigaciones recientes se centran en el estudio de miles de muestras de restos de animales que proceden de las excavaciones en El Collado, un sitio arqueológico situado en Oliva, Valencia. Este lugar ha permitido a los especialistas analizar los cambios en la selección de presas a lo largo de dos etapas diferenciadas del periodo mesolítico.\n\nEl trabajo arqueológico fue publicado en una conocida revista científica y detalla el modo de vida de estas poblaciones durante dos periodos concretos conocidos como el Mesolítico antiguo y el Mesolítico reciente. Los datos abarcan una horquilla temporal situada hace aproximadamente entre 9100 y 8200 años en la región mediterránea.\n\nA pesar del paso del tiempo y de las transformaciones del paisaje costero durante estas dos épocas, los grandes mamíferos terrestres mantuvieron un papel fundamental y destacado en la alimentación de los grupos humanos. Entre estos animales destacan de forma especial el ciervo y la cabra montés, según detallan los análisis faunísticos."
+  },
+  {
+   "title": "Estrategias del Mesolítico antiguo",
+   "body": "Durante la primera etapa analizada, los grupos humanos demostraron una preferencia clara por seleccionar animales adultos al momento de cazar. Esta práctica formaba parte de sus métodos habituales de obtención de recursos alimenticios en el entorno natural.\n\nAsimismo, cuando cazaban presas de gran tamaño, los cazadores no trasladaban el animal entero hasta el campamento. En su lugar, llevaban únicamente determinadas partes de las carcasas aprovechando el trayecto.\n\nEstas partes seleccionadas para ser transportadas al campamento eran principalmente aquellas que ofrecían un mayor valor alimenticio para el grupo, optimizando así el esfuerzo de carga en el territorio."
+  },
+  {
+   "title": "Cambios en el Mesolítico reciente",
+   "body": "Para la etapa posterior, los datos muestran diferencias notables respecto al periodo anterior en cuanto a la diversidad de las presas. En esta fase aumentó la variedad en las edades de los animales cazados por las comunidades.\n\nAdemás del cambio en las edades de los animales, se observó una transformación en la forma de trasladarlos. En este periodo predominó el transporte de carcasas completas en lugar de fragmentos seleccionados.\n\nSegún la investigadora Raquel Moya, este comportamiento señala de forma directa que existió una reorganización general en las actividades relacionadas tanto con la caza como con el posterior procesamiento de los animales."
+  },
+  {
+   "title": "La transformación del paisaje",
+   "body": "La evolución en las costumbres de caza encuentra una explicación clara en la modificación progresiva del territorio. Tras el final de la última glaciación, el nivel del mar experimentó un ascenso constante.\n\nComo consecuencia de este incremento en el nivel del mar, las llanuras costeras y las zonas húmedas cercanas a Pego-Oliva quedaron inundadas de manera progresiva, alterando el ecosistema local.\n\nDebido a esta pérdida de terreno, las comunidades locales perdieron parte de los espacios que utilizaban habitualmente para recolectar recursos, lo que incrementó las distancias y el esfuerzo para conseguir alimento."
+  },
+  {
+   "title": "Rendimiento y perspectivas",
+   "body": "El estudio también documenta una disminución en el rendimiento energético que proporcionaban las presas durante la fase más reciente. Esto coincidió con una menor presencia de grandes especies en el entorno.\n\nEntre las especies grandes afectadas se encontraba el uro, que es un antepasado salvaje del actual ganado vacuno, además del ciervo. Para compensar esto, aumentó el consumo de animales más pequeños.\n\nEl incremento en la captura de animales pequeños abarcó especialmente a los conejos, las liebres y también a algunas especies de tortugas acuáticas que habitaban en las zonas húmedas de la región."
+  }
+ ],
+ "facts": [
+  "El yacimiento de El Collado en Valencia es reconocido a nivel internacional debido a su importante registro funerario y a la presencia de restos humanos de la época mesolítica.",
+  "Antes de esta investigación, el yacimiento ya destacaba por la gran cantidad de restos de moluscos y peces que mostraban una explotación intensiva de los recursos del litoral.",
+  "Para llegar a sus conclusiones, el equipo combinó el análisis de restos de fauna con un modelo de forrajeo procedente de la ecología del comportamiento humano."
+ ],
+ "conclusion": "Los investigadores concluyen que la subida del nivel del mar no obligó a los humanos a abandonar la caza de grandes animales ni a sustituirlos por completo por especies pequeñas, demostrando que fueron sociedades capaces de ajustar sus decisiones económicas ante un entorno en constante cambio.",
+ "sources": [
+  {
+   "name": "Agencia SINC (CC BY 4.0): El aumento del nivel del mar modificó las estrategias de caza de los últimos grupos cazadores-recolectores del Mediterráneo",
+   "url": "https://www.agenciasinc.es/Noticias/el-aumento-del-nivel-del-mar-modifico-las-estrategias-de-caza-de-los-ultimos-grupos-cazadores-recolectores-del-mediterraneo"
+  }
+ ]
+}

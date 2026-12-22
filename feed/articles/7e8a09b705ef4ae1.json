@@ -1,0 +1,53 @@
+{
+ "id": "7e8a09b705ef4ae1",
+ "categoryId": "inventions",
+ "title": "La revolución química de la pastilla anticonceptiva",
+ "subtitle": "De las raíces del ñame mexicano a la transformación de la vida cotidiana global",
+ "eventDate": "1950",
+ "date": "2026-12-22T17:06:16.047Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "La historia de la píldora anticonceptiva comenzó a gestarse en las selvas de Veracruz, donde una planta silvestre permitió sintetizar la progesterona que cambiaría la medicina moderna. Este invento alteró profundamente las dinámicas sociales y cotidianas de millones de mujeres en todo el planeta, consolidándose como uno de los fármacos más influyentes de la historia contemporánea.",
+ "sections": [
+  {
+   "title": "Los antecedentes y el papel de México",
+   "body": "En la década de 1930, los científicos descubrieron que altas dosis de ciertas hormonas inhibían la ovulación. Sin embargo, la extracción a partir de animales hacía que estos tratamientos fueran extraordinariamente costosos y dependientes de las industrias farmacéuticas europeas.\n\nRussell Marker desarrolló en 1939 un método para sintetizar progesterona a partir de vegetales. Tras investigar la botánica de la región, descubrió una materia prima ideal en la saponina del ñame mexicano no comestible que crecía en las selvas tropicales cerca de Orizaba, en Veracruz.\n\nAl no interesar a su patrocinador comercial, Marker cofundó en Ciudad de México la empresa Syntex en 1944. Esta compañía rompió el monopolio europeo y logró reducir el precio de la progesterona casi doscientas veces en el transcurso de los siguientes ocho años."
+  },
+  {
+   "title": "Las investigaciones iniciales en Estados Unidos",
+   "body": "A principios de 1951, el investigador Gregory Pincus se reunió con Margaret Sanger para iniciar investigaciones sobre anticonceptivos hormonales gracias a una pequeña donación. Los experimentos iniciales confirmaron que las inyecciones de progesterona lograban suprimir la ovulación en animales.\n\nLa filántropa Katharine Dexter McCormick conoció el proyecto y decidió financiarlo de forma masiva para acelerar el desarrollo. Esto permitió incorporar al ginecólogo John Rock para dirigir los ensayos clínicos con pacientes humanas en Massachusetts.\n\nDurante los primeros ensayos con progesterona sola en pacientes humanas, se observó que altas dosis lograban suprimir la ovulación, aunque también provocaban problemas de sangrado intermenstrual y requerían cantidades demasiado elevadas del compuesto."
+  },
+  {
+   "title": "La síntesis de progestinas y el desarrollo farmacéutico",
+   "body": "Las pruebas clínicas realizadas por John Rock demostraron que dosis específicas de estos nuevos compuestos lograban suprimir la ovulación sin causar efectos adversos graves en las pacientes, lo que permitió seleccionar el compuesto noretinodrel para continuar con las evaluaciones.\n\nPosteriormente se descubrió que los compuestos contenían un pequeño porcentaje residual de estrógeno procedente de su síntesis. Los investigadores decidieron incorporar intencionalmente una proporción controlada de este estrógeno para evitar los sangrados irregulares."
+  },
+  {
+   "title": "Los ensayos clínicos y la aprobación oficial",
+   "body": "Los primeros ensayos clínicos masivos del fármaco, comercializado bajo el nombre de Enovid, comenzaron en lugares como Puerto Rico y Los Ángeles a partir de 1956, demostrando una alta eficacia anticonceptiva pero requiriendo ajustes en las dosis hormonales.\n\nLa Administración de Alimentos y Medicamentos de Estados Unidos aprobó inicialmente el producto en 1957 para el tratamiento de trastornos menstruales. Años después, tras extensos estudios, autorizó su uso comercial definitivo como anticonceptivo oral.\n\nLa disponibilidad del anticonceptivo se expandió progresivamente a nivel internacional, introduciéndose en mercados de Europa y Oceanía a comienzos de la década de 1960, aunque en algunos países enfrentó fuertes restricciones legales y morales."
+  },
+  {
+   "title": "Mecanismo de acción y pautas de consumo",
+   "body": "El tratamiento hormonal fue diseñado principalmente para inhibir el desarrollo folicular y prevenir la ovulación mediante la supresión de la liberación de hormonas en el hipotálamo y la hipófisis.\n\nComo mecanismo secundario, los progestágenos provocan modificaciones en el endometrio y aumentan la densidad del moco cervical, volviéndolo impermeable al transporte de los espermatozoides.\n\nLas tabletas se comercializan habitualmente en ciclos de veintiocho días que combinan pastillas activas con una semana de descanso o comprimidos placebos, diseñados para generar un sangrado por deprivación predecible."
+  },
+  {
+   "title": "Efectos secundarios y riesgos médicos",
+   "body": "Entre los efectos secundarios más frecuentes reportados por las usuarias figuran el sangrado intermenstrual, las náuseas, los dolores de cabeza y las modificaciones en los patrones habituales de sangrado menstrual.\n\nLas autoridades médicas establecieron que el uso de anticonceptivos hormonales combinados incrementa el riesgo de sufrir trombosis venosa profunda y tromboembolismo pulmonar, especialmente en mujeres con factores de riesgo asociados.\n\nPor otra parte, diversas investigaciones han señalado que el fármaco ofrece beneficios médicos adicionales, como la reducción de los síntomas de la endometriosis y la disminución del riesgo de desarrollar cáncer de ovario y de endometrio."
+  },
+  {
+   "title": "Contexto legal y social en España y el mundo",
+   "body": "En España, la comercialización oficial de la píldora fue legalizada en octubre de 1978. Sin embargo, durante los años anteriores del régimen franquista ya se autorizaba su uso bajo el argumento de tratar problemas menstruales.\n\nDebido a la permisividad en la aplicación de las normas durante el periodo desarrollista, era una práctica habitual que las farmacias de los barrios distribuyeran el tratamiento sin exigir la receta médica obligatoria.\n\nA nivel socioeconómico, diversos analistas señalan que la generalización del uso de anticonceptivos orales facilitó la incorporación masiva de las mujeres al mercado laboral al permitirles planificar su desarrollo profesional."
+  }
+ ],
+ "facts": [
+  "El uso de la píldora varía de forma drástica entre regiones, siendo empleada por un tercio de las mujeres en edad fértil en Gran Bretaña frente a solo el uno por ciento en Japón.",
+  "En Japón, el cabildeo de la asociación médica local retrasó la aprobación oficial del anticonceptivo oral durante casi cuarenta años por motivos sanitarios y de prevención de infecciones.",
+  "Algunas versiones recientes del tratamiento farmacéutico han sido diseñadas para eliminar por completo los comprimidos placebos y evitar los sangrados intermenstruales durante largos periodos."
+ ],
+ "conclusion": "El desarrollo de la píldora anticonceptiva oral combinada representó un punto de inflexión en la farmacología y en la organización social del siglo XX. A partir de materias primas encontradas en la naturaleza y de un largo proceso de investigación científica, este tratamiento hormonal transformó radicalmente la salud reproductiva global y las oportunidades de desarrollo de las mujeres.",
+ "sources": [
+  {
+   "name": "Wikipedia: Píldora anticonceptiva oral combinada (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/P%C3%ADldora_anticonceptiva_oral_combinada"
+  }
+ ]
+}

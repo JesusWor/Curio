@@ -1,2 +1,45 @@
-2026-12-21T21:37:57.054Z
-Lecturas nuevas: 0
+2026-12-22T18:12:38.765Z
+inventions
+  publicada: La revolución química de la pastilla anticonceptiva
+feminism
+  publicada: El surgimiento y la diversidad del feminismo de la tercera ola
+world-history
+  publicada: El conflicto que dividió a una nación
+environment
+  publicada: La adaptación de los últimos cazadores ante el mar
+society
+  descartada (gemini-3.5-flash-lite: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+): https://es.wikipedia.org/wiki/Ceremonia_del_t%C3%A9
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Dieta_mediterr%C3%A1nea
+  publicada: La invención y evolución de una lengua internacional
+latam-history
+  publicada: Leyes bajo fuego: la aventura insurgente en Apatzingán
+events
+  publicada: La transformación de Japón: el ocaso del shogunato y el nacimiento del periodo Meiji
+technology
+  publicada: El lucrativo negocio del crimen como servicio en la red
+psychology
+  publicada: El experimento del muñeco Bobo y la conducta infantil
+astronomy
+  descartada (la fuente no es adecuada): https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/
+  publicada: La infraestructura lunar que prepara el futuro de la exploración espacial
+art
+  publicada: La Creacion de Una Obra Maestra en Toledo
+economics
+  publicada: La evolución del monetarismo
+science
+  descartada (no pertenece al tema): https://www.agenciasinc.es/Noticias/openai-dice-que-ha-resuelto-parte-de-uno-de-los-problemas-matematicos-mas-importantes-de-la-humanidad
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/ahora-cuesta-mas-que-antes-que-toque-el-gordo-de-navidad
+  nada útil en https://www.agenciasinc.es/feed/Ciencia (2 demasiado cortas)
+  publicada: Los límites de la medición en la física moderna
+philosophy
+  publicada: El camino de la duda hacia la certeza en el pensamiento de Descartes
+geography
+  publicada: La gran morada de la nieve en Asia
+Lecturas nuevas: 15

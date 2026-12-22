@@ -1,0 +1,45 @@
+{
+ "id": "09b817ce2fccf325",
+ "categoryId": "technology",
+ "title": "El lucrativo negocio del crimen como servicio en la red",
+ "subtitle": "Cómo operan las organizaciones criminales que compran y venden datos en la red oscura",
+ "eventDate": "2025-2026",
+ "date": "2026-12-22T17:55:47.691Z",
+ "minutes": 6,
+ "generated": true,
+ "intro": "Pensar en un ciberdelincuente suele evocar la figura solitaria de un pirata informático en una habitación oscura. Sin embargo, detrás de la mayoría de los ataques informáticos actuales operan organizaciones con estructuras corporativas complejas. Estos grupos poseen coordinadores, proveedores y hasta áreas de atención al cliente que comercializan paquetes de información privada. En este escenario, los datos personales se han convertido en la materia prima de un mercado negro que opera con la misma eficacia que cualquier empresa moderna.",
+ "sections": [
+  {
+   "title": "El modelo empresarial del cibercrimen",
+   "body": "El término hacker suele emplearse erróneamente para señalar a quienes cometen delitos digitales, cuando en realidad describe a profesionales con conocimientos técnicos avanzados. Varios de estos especialistas trabajan protegiendo sistemas a diario. El problema surge con los llamados piratas de sombrero negro, quienes aprovechan su capacidad tecnológica para delinquir y formar organizaciones que funcionan con departamentos de recursos humanos y proveedores bien definidos.\n\nLa actividad ilícita en internet ya no exige una gran destreza informática individual, pues las herramientas técnicas se consiguen fácilmente en el mercado digital. La criminología define este esquema como crimen como servicio, una dinámica semejante a una cadena de montaje industrial. Dentro de este engranaje, distintas personas asumen tareas específicas: unas extraen los registros, otras comercializan los paquetes y terceras personas diseñan los fraudes.\n\nA diferencia de las mafias tradicionales que muestran jerarquías estrictas en el cine, las bandas cibernéticas operan mediante redes descentralizadas. Los perpetradores, los servidores empleados en la ofensiva y los usuarios afectados suelen encontrarse en países completamente diferentes. Esta distribución global complica la labor de la justicia, ya que los atacantes aprovechan que internet carece de fronteras físicas, mientras que las autoridades requieren tratados internacionales para actuar."
+  },
+  {
+   "title": "Tarifas y dinámicas en la red oscura",
+   "body": "El equipo de investigación TecSec de la Universidad Camilo José Cela ha analizado los catálogos disponibles en la red oscura. En estos espacios clandestinos se ofrecen instructivos para cometer fraudes por apenas 3 dólares. Asimismo, las listas de tarjetas bancarias sustraídas y las plantillas para fabricar identificaciones falsas rondan los 10 dólares, lo que demuestra lo económico que resulta adquirir insumos ilícitos en la actualidad.\n\nDentro de los servicios financieros ilícitos, una cuenta bancaria con saldo utilizable se cotiza en unos 200 euros, mientras que las cuentas para transferencias alcanzan los 600 euros. Pese a la abundancia de anuncios, las investigaciones revelaron una notable concentración del negocio. En un mercado analizado se descubrió que, de 15 vendedores registrados, solamente 5 concentraban el 70 % de todas las operaciones comerciales.\n\nAunque el tráfico de drogas sigue dominando la oferta en la red oscura, los registros personales ocupan el segundo lugar de importancia. Dentro de este rubro aparecen historiales médicos, credenciales médicas para elaborar recetas y documentos sanitarios adulterados. La filtración sufrida por entidades como Sanitas y HM Hospitales ilustra este fenómeno, donde se extrajeron nombres, documentos de identificación y listas de informes médicos."
+  },
+  {
+   "title": "Las tácticas del fraude y la suplantación",
+   "body": "La sustracción de registros digitales detona principalmente tres conductas delictivas: estafas monetarias, extorsiones directas y la suplantación de identidad de los afectados. Los grupos criminales aprovechan la información obtenida para desplegar engaños durante varios meses. Según advirtió la autoridad de protección de datos, los infractores fingen pertenecer a las instituciones vulneradas para exigir a las víctimas que entreguen sus claves de acceso o códigos confidenciales.\n\nEl uso de herramientas de inteligencia artificial no ha creado modalidades de fraude inéditas, pero ha perfeccionado notablemente las trampas tradicionales. Anteriormente, los mensajes maliciosos se identificaban con relativa facilidad por sus faltas gramaticales, imágenes poco creíbles o inconsistencias evidentes. En la actualidad, esas fallas han desaparecido casi por completo, lo que dificulta reconocer si una comunicación institucional recibida en el teléfono es legítima.\n\nFrente al perfeccionamiento técnico de los mensajes falsos, los expertos señalan que el indicio más confiable para detectar un intento de fraude es el sentido de urgencia. Cuando un interlocutor o mensaje presiona para enviar dinero de inmediato o exige actuar precipitadamente, conviene detenerse, colgar la llamada y verificar por canales oficiales. Sanitas calificó de alto el riesgo de phishing tras sufrir una brecha en sus sistemas."
+  },
+  {
+   "title": "El movimiento de capitales y las criptomonedas",
+   "body": "Las criptomonedas juegan un rol relevante en los mercados clandestinos debido a que permiten transferir valor con rapidez, sin la intervención de instituciones bancarias y con un margen notable de anonimato. De hecho, en las plataformas de la red oscura todas las transacciones se liquidan mediante estos activos virtuales. Sin embargo, este grado de privacidad no es absoluto ni protege enteramente a los infractores.\n\nLas divisas digitales no solo sirven como medio de pago, sino que representan un botín codiciado para el robo digital. En los análisis sobre fraude financiero, una de cada cinco ofertas se orientaba al despojo de estos recursos. Se comercializaban llaves criptográficas, monederos y cuentas de plataformas de intercambio en paquetes de miles de unidades por costos inferiores a 3 dólares por lote.\n\nEl mayor obstáculo para las organizaciones criminales radica en el blanqueo, es decir, en convertir las criptomonedas en dinero corriente utilizable en su vida cotidiana. Para conseguirlo recurren a intermediarios conocidos como mulas y compran tarjetas de regalo de forma sistemática. Asimismo, las actividades relacionadas con apuestas y juegos de azar en internet han comenzado a recibir atención jurídica por servir como vías de legitimación económica."
+  },
+  {
+   "title": "Brechas institucionales y medidas preventivas",
+   "body": "El incremento de incidentes digitales ha sido notable. La autoridad española recibió 2 765 avisos de fallas de seguridad en 2025, mientras que en doce meses posteriores la cifra subió a 8 800 casos. Entidades como Redsys expusieron 500 000 tarjetas durante el Cyber Monday del 30 de noviembre, la Agencia Tributaria sufrió consultas no autorizadas y Renfe reportó su segundo ataque del año.\n\nA menudo la vulnerabilidad no reside en la negligencia individual del usuario ni en los servidores centrales de las organizaciones, sino en los intermediarios que colaboran con ellas. En la Agencia Tributaria, las consultas masivas se efectuaron mediante certificados de colaboradores sociales. Por otra parte, la autoridad advirtió en julio de 2026 sobre la fragilidad técnica detectada en programas de reservas hoteleras.\n\nAnte la confirmación de una sustracción de credenciales, los especialistas sugieren modificar las contraseñas reutilizadas y activar de inmediato la verificación en dos pasos, catalogada como la defensa más eficaz ante estos incidentes. Asimismo, frente a cualquier inquietud sobre privacidad y seguridad cibernética, el Instituto Nacional de Ciberseguridad de España brinda asesoría confidencial y gratuita mediante la línea telefónica 017."
+  }
+ ],
+ "facts": [
+  "En los mercados clandestinos de internet, apenas 5 vendedores concentraban el 70 % de las ofertas de servicios financieros ilícitos.",
+  "En foros de la red oscura es posible comprar instructivos para aprender a defraudar por apenas 3 dólares.",
+  "La Agencia Española de Protección de Datos registró 1 576 notificaciones de brechas de seguridad únicamente durante el mes de octubre."
+ ],
+ "conclusion": "Carmen Jordá Sanz, directora del Departamento de Criminología y Seguridad de la Universidad Camilo José Cela, sostiene que la respuesta contra estas redes requiere cooperación internacional y alianzas público-privadas. Al neutralizar la rentabilidad económica y recuperar el dinero ilícito, el delito pierde incentivo. Por ello, garantizar que las entidades custodien con rigor los registros que se les confían legalmente es indispensable para frenar los abusos digitales.",
+ "sources": [
+  {
+   "name": "Agencia SINC (CC BY 4.0): Delincuencia en la red: ¿quién se ha llevado mis datos?",
+   "url": "https://www.agenciasinc.es/Opinion/delincuencia-en-la-red-quien-se-ha-llevado-mis-datos"
+  }
+ ]
+}
