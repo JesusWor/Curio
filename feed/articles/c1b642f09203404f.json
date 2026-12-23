@@ -1,0 +1,45 @@
+{
+ "id": "c1b642f09203404f",
+ "categoryId": "astronomy",
+ "title": "Drones con cohetes para explorar el polo sur de la Luna",
+ "subtitle": "La misión MoonFall del JPL busca estudiar terrenos lunares difíciles mediante pequeños vehículos autónomos de tres patas",
+ "eventDate": "2026-2028",
+ "date": "2026-12-23T17:25:35.158Z",
+ "minutes": 5,
+ "generated": true,
+ "intro": "Tras el vuelo del helicóptero Ingenuity en Marte, el Laboratorio de Propulsión a Chorro en el sur de California prepara la misión MoonFall con drones hacia el polo sur de la Luna. Este proyecto forma parte de la fase 1 de Moon Base, concebido como el primer asentamiento lunar de la humanidad. El objetivo primordial consiste en enviar tres vehículos autónomos capaces de brincar por la superficie para explorar sitios de difícil acceso y recabar información antes de llevar astronautas.",
+ "sections": [
+  {
+   "title": "El desarrollo del proyecto y las pruebas en California",
+   "body": "La NASA presentó MoonFall en marzo de 2026 y desde ese momento un grupo de cerca de 140 ingenieros y especialistas del Laboratorio de Propulsión a Chorro comenzó a trabajar para definir el concepto general. Este personal técnico diseña los prototipos, ensaya sistemas en entornos simulados e investiga soluciones reales de ensamblaje para concretar el proyecto con rapidez y precisión técnica.\n\nPara verificar la respuesta del software de vuelo, el equipo utiliza actualmente un dron comercial en pruebas de campo. Los ingenieros planean terminar el primer vehículo de MoonFall en aproximadamente un año, momento en el cual comenzarán las pruebas ambientales reglamentarias. Estas evaluaciones mecánicas y térmicas certificarán que el dron resista sin contratiempos las fuerzas del despegue y las exigencias del aterrizaje lunar.\n\nEl director del proyecto en el laboratorio, Ray Baker, explicó que el trabajo avanzó a un ritmo acelerado, pasando en pocos meses de una idea surgida en febrero al diseño preliminar y a la fabricación física de las piezas. Según indicó, el equipo entró en un periodo decisivo y se encuentra listo para iniciar el corte de metal para estructurar las primeras naves."
+  },
+  {
+   "title": "El traslado espacial desde Florida hasta la órbita lunar",
+   "body": "El lanzamiento de la misión ocurrirá a finales de 2028 desde la Estación de la Fuerza Espacial de Cabo Cañaveral, en Florida, a bordo de un cohete New Glenn perteneciente a Blue Origin. Esta operación transportará tres drones equipados con tres patas cada uno, mientras que una cuarta unidad idéntica se quedará resguardada en la Tierra en calidad de repuesto ante contingencias.\n\nUna nave Elytra Dark adaptada por la compañía Firefly Aerospace se desprenderá del cohete para trasladar a los exploradores mecánicos desde la órbita terrestre hasta las inmediaciones de la Luna. Una vez allí, dicha nave liberará a los drones a una altitud aproximada de 22 millas, equivalentes a unos 35 kilómetros por encima de la superficie del satélite natural.\n\nCada dron de MoonFall tiene un peso de 550 libras, unos 250 kilogramos, y cuenta con un diámetro de 6.6 pies junto a una altura de 3.8 pies. Cada unidad integra seis pequeños motores de cohete para posarse de manera autónoma en lugares distintos y estratégicos elegidos previamente por los planificadores para obtener ventajas operativas de análisis territorial."
+  },
+  {
+   "title": "Desplazamientos autónomos durante el día lunar",
+   "body": "Las operaciones de vuelo se desarrollarán exclusivamente durante la etapa de luz de un único día lunar, lapso que dura aproximadamente 14 días terrestres. Durante este periodo, cada artefacto ejecutará hasta cuatro saltos parabólicos para alcanzar una distancia acumulada de alrededor de 3.1 millas, lo que equivale a 5 kilómetros en la superficie según su reserva de propelente.\n\nLa subdirectora del proyecto en el JPL, Autumn Lui, destacó que estas máquinas sobrevolarán e inspeccionarán zonas geográficas inaccesibles para vehículos terrestres o astronautas, realizando labores de reconocimiento para Moon Base. Lui aclaró que, aunque se les llama drones por desempeñar funciones similares a los terrestres, en realidad son pequeñas naves espaciales con plenas capacidades independientes.\n\nLas trayectorias de vuelo se trazarán antes de que comience el viaje espacial, pero el despegue y aterrizaje dependerán por completo de programas y algoritmos similares a los de Ingenuity. Mediante cámaras de navegación, sensores de detección de peligros e instrumentos de vuelo, los vehículos ajustarán sus movimientos en el aire y definirán con exactitud zonas de descenso libres de riesgos."
+  },
+  {
+   "title": "Instrumentación científica y cámaras de alta resolución",
+   "body": "Los drones incorporarán un sistema visual llamado Lunar Dashcam, diseñado en el JPL a partir de la tecnología de cámaras utilizada en la llegada del explorador Perseverance a Marte. Este equipo incluye 10 cámaras de ultraalta definición de 24 megapíxeles para crear secuencias aceleradas de imágenes del paisaje y mapas precisos que faciliten la comprensión visual del entorno.\n\nEstas mismas cámaras registrarán el impacto de los propulsores y las almohadillas de las patas sobre el regolito lunar. Los datos obtenidos en este proceso servirán para entender mejor las interacciones mecánicas con el polvo de la superficie y apoyarán el diseño de maniobras para futuros alunizajes que involucren naves de mayor tamaño u otras misiones de exploración.\n\nLa carga útil incluye el Sistema de Espectrómetro de Neutrones para localizar hielo bajo el regolito identificando hidrógeno, junto al Espectrómetro de Transferencia Lineal de Energía II para evaluar los niveles de radiación y proteger futuras cuadrillas humanas. Asimismo, una Matriz de Retrorreflectores Láser ayudará en tareas de navegación, localización de las unidades y posibles ensayos geofísicos."
+  },
+  {
+   "title": "Supervivencia nocturna y componentes comerciales",
+   "body": "El diseño de la misión redujo al mínimo los mecanismos móviles seleccionando antenas fijas y paneles solares estáticos. Estos paneles solares recargan las baterías tras cada aterrizaje, pero los drones deben realizar su siguiente salto en un plazo de unas 72 horas, debido al cambio constante en el ángulo de incidencia de la luz solar en el satélite.\n\nSiguiendo la pauta del helicóptero marciano, los especialistas del laboratorio emplean componentes electrónicos y computadoras comerciales de venta directa. Ray Baker señaló que aprovechan los resultados previos obtenidos en Marte, ya que estos dispositivos accesibles y de bajo costo posibilitan efectuar revisiones tempranas y continuas en el hardware sin elevar los gastos de desarrollo tecnológico del proyecto.\n\nAl agotarse el combustible y desvanecerse la luz solar, se activará el experimento CASTLE, desarrollado con un sismómetro de Caltech para tolerar las temperaturas nocturnas extremas. Esta plataforma autónoma operará durante unos 18 meses, enviando señales directamente a la Tierra al volver a salir el Sol, lo que consolidará la presencia de Estados Unidos en el polo sur."
+  }
+ ],
+ "facts": [
+  "La flotilla espacial cuenta con un cuarto dron idéntico que se mantendrá guardado en la Tierra para servir como repuesto si ocurre un percance.",
+  "El sistema CASTLE cuenta con su propia antena y enlace de radio para comunicarse directamente con la Tierra sin recurrir a los sistemas principales del dron.",
+  "A diferencia del experimento CASTLE, los demás instrumentos y circuitos electrónicos de los drones no están fabricados para resistir las temperaturas de la noche lunar."
+ ],
+ "conclusion": "La misión MoonFall demuestra cómo las lecciones aprendidas de artefactos que volaron en otros mundos pueden reutilizarse en nuevos desafíos espaciales. Al combinar sensores científicos, computadoras comerciales y propulsores autónomos, este conjunto de drones busca inspeccionar zonas complicadas del polo sur lunar antes de que comience el asentamiento humano de Moon Base.",
+ "sources": [
+  {
+   "name": "NASA: NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+  }
+ ]
+}

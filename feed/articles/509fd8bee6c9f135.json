@@ -1,0 +1,45 @@
+{
+ "id": "509fd8bee6c9f135",
+ "categoryId": "psychology",
+ "title": "La obediencia bajo la lupa: el experimento de Stanley Milgram",
+ "subtitle": "Un análisis sobre la disposición humana para acatar órdenes y sus implicaciones éticas en la psicología social",
+ "eventDate": "1961",
+ "date": "2026-12-23T17:47:11.123Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "En julio de 1961, poco después del juicio a Adolf Eichmann en Jerusalén, el psicólogo Stanley Milgram ideó una serie de pruebas en la Universidad de Yale para examinar hasta qué punto una persona ordinaria es capaz de acatar órdenes que entran en conflicto con su propia conciencia personal.",
+ "sections": [
+  {
+   "title": "Método y desarrollo del ensayo social",
+   "body": "Mediante un anuncio publicado en un cartel en Florida, Connecticut, se convocó a voluntarios para un supuesto estudio sobre memoria y aprendizaje a cambio de una remuneración económica. A los participantes se les ocultó el verdadero propósito de la investigación, el cual consistía en analizar la obediencia a la autoridad.\n\nEl montaje requería tres figuras: el experimentador, un maestro y un alumno, este último interpretado por un cómplice. El voluntario recibía siempre el rol de maestro y tenía la tarea de castigar al alumno con descargas eléctricas ficticias cada vez que este último cometiera un error en una lista de pares de palabras.\n\nA medida que el nivel de voltaje aumentaba teóricamente, el alumno simulaba quejas de dolor, gritos de agonía y golpes en el cristal que los separaba. Ante la inquietud de los maestros, el investigador empleaba frases imperativas para exigirles que continuaran con el procedimiento."
+  },
+  {
+   "title": "Resultados cuantitativos y desconcierto general",
+   "body": "Antes de realizar la prueba, el equipo de investigación y diversos expertos estimaron que el promedio de castigo sería bajo y que solo los perfiles sádicos aplicarían el voltaje máximo. Sin embargo, los resultados reales mostraron un panorama radicalmente distinto que desconcertó a los especialistas.\n\nEl estudio demostró que el 65 por ciento de los participantes aplicaron la descarga máxima de 450 voltios a pesar de manifestar incomodidad y nerviosismo. Ninguno de los voluntarios se negó a continuar antes de alcanzar los 300 voltios, el límite en el cual el alumno dejaba de dar respuestas.\n\nEstudios posteriores realizados por otros investigadores, como el análisis de Thomas Blass en 1999, confirmaron que porcentajes similares de obediencia se mantenían constantes sin importar la época o la localización geográfica de las pruebas."
+  },
+  {
+   "title": "Reacciones y controversias éticas",
+   "body": "El contexto histórico estuvo marcado por la cercanía con el juicio a Adolf Eichmann y los principios del Código de Núremberg de 1947. Diversos críticos señalaron que los profesionales ignoraron las normativas éticas y legales que regulaban la experimentación con seres humanos.\n\nAutores como Joseph Dimow advirtieron desde los inicios que el diseño buscaba comprobar si los ciudadanos comunes cumplirían órdenes inmorales de forma similar a los alemanes durante el régimen nazi. Posteriormente, otros analistas destacaron el peligro latente en el lado oscuro de la naturaleza humana."
+  },
+  {
+   "title": "Interpretaciones teóricas del fenómeno",
+   "body": "Para explicar los resultados obtenidos, Stanley Milgram propuso dos modelos teóricos principales en el campo de la psicología social. La primera fue la teoría del conformismo, inspirada en los trabajos de Solomon Asch sobre la influencia del grupo de referencia en la conducta individual.\n\nDe acuerdo con esta primera perspectiva, un individuo que carece de conocimientos para decidir durante una situación de crisis transfiere la toma de decisiones al grupo jerárquico circundante. El entorno social se convierte de esta manera en el modelo principal de comportamiento para la persona.\n\nLa segunda propuesta fue la teoría de la cosificación o estado agéntico. Según esta premisa, la esencia de la obediencia radica en que el individuo se percibe a sí mismo como un mero instrumento para ejecutar los deseos ajenos, eximiéndose de la responsabilidad moral por sus propios actos."
+  },
+  {
+   "title": "Variaciones experimentales y explicaciones alternas",
+   "body": "A lo largo de sus publicaciones, Milgram describió numerosas variaciones metodológicas para comprobar cómo influían factores como la distancia física respecto a la víctima o la autoridad. Se observó que al incrementar la cercanía con el alumno o disminuir la presencia del investigador, las tasas de obediencia disminuían considerablemente.\n\nOtras interpretaciones alternativas, formuladas por investigadores como Robert Shiller, sugieren que los resultados podrían explicarse por la confianza aprendida hacia las figuras expertas o por la dificultad de los sujetos para reconocer la malevolencia en una autoridad aparentemente benevolente.\n\nRecientes réplicas y adaptaciones del estudio, llevadas a cabo mediante simulaciones computacionales o formatos televisivos como el documental francés Le jeu de la mort, han arrojado conclusiones similares sobre la propensión de las personas a continuar con las dinámicas bajo presión."
+  }
+ ],
+ "facts": [
+  "Los voluntarios reclutados mediante un cartel en Connecticut recibieron una remuneración de cuatro dólares más dietas, lo que equivaldría a 28 dólares actuales.",
+  "En el experimento número 8, donde todos los participantes fueron mujeres en lugar de hombres, los niveles de obediencia se mantuvieron similares aunque ellas manifestaron mayor estrés.",
+  "El músico inglés Peter Gabriel incluyó en su álbum So de 1986 un tema titulado We do what we're told en clara referencia al trabajo de Stanley Milgram."
+ ],
+ "conclusion": "El experimento de Stanley Milgram sigue siendo un punto de referencia indispensable para comprender los mecanismos de la obediencia social y los límites de la responsabilidad individual frente a la autoridad, a pesar de los constantes debates sobre su validez ética.",
+ "sources": [
+  {
+   "name": "Wikipedia: Experimento de Milgram (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Experimento_de_Milgram"
+  }
+ ]
+}

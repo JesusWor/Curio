@@ -1,0 +1,45 @@
+{
+ "id": "4c5279b106187b6b",
+ "categoryId": "society",
+ "title": "El origen y la expansión del alfabeto fenicio",
+ "subtitle": "Un sistema de escritura consonántico que transformó la comunicación en el Mediterráneo antiguo.",
+ "eventDate": "1200 a. C.",
+ "date": "2026-12-23T17:39:47.519Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "Los mercaderes fenicios difundieron por el mundo mediterráneo un sistema de escritura consonántico compuesto por veintidós letras. Esta innovación simplificó los métodos complejos previos y facilitó que la gente común aprendiera a escribir, lo que modificó las estructuras sociales de las civilizaciones que lo adoptaron y adaptaron a sus propios idiomas.",
+ "sections": [
+  {
+   "title": "Los primeros hallazgos y las dudas sobre su origen",
+   "body": "Cuando los investigadores redescubrieron este sistema de escritura en el siglo XIX, no existían certezas sobre sus inicios. Las primeras hipótesis apuntaban a una derivación de los jeroglíficos egipcios debido al entusiasmo generado por su reciente desciframiento, aunque los especialistas no hallaron vínculos demostrables entre ambos métodos gráficos.\n\nAnte la falta de pruebas concluyentes sobre una conexión egipcia, surgieron nuevas teorías que propusieron relaciones con la escritura hierática o cuneiforme. Algunos especialistas incluso plantearon que se trató de una invención completamente independiente surgida de la creatividad de un solo individuo o desarrollada por los hicsos.\n\nPor otra parte, los hablantes del idioma cananeo en la península del Sinaí ya empleaban el alfabeto protosinaítico desde el 1850 a. C. No obstante, las inscripciones halladas en Canaán fueron breves y esporádicas hasta el surgimiento de los reinos semíticos en los siglos XIII y XII a. C."
+  },
+  {
+   "title": "De la inscripción de Ahiram a la expansión comercial",
+   "body": "La evidencia más antigua considerada formalmente como alfabeto fenicio corresponde al epitafio grabado en el sarcófago del rey Ahiram. Dicho testimonio epigráfico se fecha de manera aproximada alrededor del 1200 a. C. en la región de Canaán.\n\nPor convención histórica, los expertos denominan escritura protocananea al periodo anterior a mediados del siglo XI a. C., momento en que aparecen puntas de flecha de bronce con inscripciones. El uso del término fenicio propiamente dicho se aplica recién a partir del año 1050 a. C.\n\nA partir del siglo IX a. C., la adaptación de este sistema alfabético logró una enorme difusión con diversas variantes a lo largo de todo el mar Mediterráneo. Su éxito comercial impulsó la presencia de inscripciones en colonias y ciudades antiguas como Biblos y Cartago."
+  },
+  {
+   "title": "La naturaleza fonética y su impacto social",
+   "body": "El triunfo del sistema fenicio se fundamenta en su carácter fonético, donde cada sonido quedaba representado por un único signo. Esta simplicidad contrastaba fuertemente con la complejidad de los jeroglíficos y la escritura cuneiforme empleados en la misma época.\n\nLa expansión de esta tecnología escrita generó transformaciones duraderas en las civilizaciones vecinas. Al tratarse del primer modelo fonético generalizado, su sencillez facilitó el aprendizaje de la escritura entre los sectores de la población que no pertenecían a las élites.\n\nDe este modo, el alfabeto ayudó a disminuir el monopolio informativo que ostentaban las jerarquías reales y religiosas. No obstante, algunos reinos de Oriente Medio mantuvieron el uso del sistema cuneiforme en asuntos legales y litúrgicos durante la era común."
+  },
+  {
+   "title": "Evolución gráfica y adaptación a otros idiomas",
+   "body": "En su diseño original, las veintidós letras fenicias carecían de vocales. Con el paso de los siglos, distintas tradiciones epigráficas incorporaron recursos para representar algunos sonidos vocálicos utilizando determinadas consonantes como apoyo.\n\nCuando el sistema llegó al territorio griego, los habitantes ajustaron las grafías y transformaron algunas consonantes en vocales, ya que el modelo fenicio original no poseía ninguna. Este proceso derivó en la creación de los alfabetos griego y latino.\n\nEl uso de trazos angulares y rectilíneos respondía al hábito de inscribir las letras con un estilete sobre superficies duras. Con el tiempo surgieron variantes cursivas, como el alfabeto neopúnico desarrollado en el Norte de África durante la época romana."
+  },
+  {
+   "title": "Nombres, numerales y el registro contemporáneo",
+   "body": "Para nombrar sus letras, el alfabeto fenicio aplicó un sistema de acrofonía basado en los nombres de las escrituras predecesoras y en los valores de los jeroglíficos iniciales. Diversos investigadores han debatido sobre la evolución de estos términos vinculados a la vida rural y marinera.\n\nAsimismo, las grafías fenicias cumplieron funciones numéricas limitadas, tales como la representación de cifras del uno al diez en monedas acuñadas en Sidón. El sistema contaba con símbolos específicos para las cantidades de uno, cinco, diez, veinte y cien.\n\nEn el ámbito informático actual, este antiguo sistema de escritura forma parte del estándar Unicode desde julio de 2006, específicamente en la versión 5.0 dentro del bloque asignado para salvaguardar textos epigráficos de diversas culturas semíticas."
+  }
+ ],
+ "facts": [
+  "El sistema numérico fenicio empleaba un trazo vertical simple para el uno y una línea horizontal para el diez, mientras que cantidades mayores se formaban combinando estos signos.",
+  "Para separar las palabras en sus textos, los escribas fenicios utilizaban ocasionalmente un pequeño punto o un bastoncillo.",
+  "La propuesta de incluir el alfabeto fenicio en el estándar Unicode como una variación delfabético hebreo fue desestimada antes de su aprobación definitiva en 2006."
+ ],
+ "conclusion": "El alfabeto fenicio sentó las bases para el desarrollo de la escritura alfabética moderna en Occidente y Oriente Medio. Su simplicidad fonética y su difusión a través del comercio marítimo transformaron las prácticas de lectura y escritura en la antigüedad mediterránea.",
+ "sources": [
+  {
+   "name": "Wikipedia: Alfabeto fenicio (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Alfabeto_fenicio"
+  }
+ ]
+}

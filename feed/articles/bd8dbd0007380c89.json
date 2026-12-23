@@ -1,0 +1,45 @@
+{
+ "id": "bd8dbd0007380c89",
+ "categoryId": "technology",
+ "title": "Citas fantasma: cuando la inteligencia artificial inventa la ciencia",
+ "subtitle": "Un estudio revela cómo los modelos de lenguaje introducen miles de referencias falsas en repositorios académicos.",
+ "eventDate": "2025",
+ "date": "2026-12-23T17:59:00.289Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "Imagina revisar un artículo científico y descubrir que los libros o documentos mencionados simplemente no existen en la realidad. Esto sucede debido al uso de herramientas tecnológicas avanzadas para redactar escritos y buscar bibliografía en la actualidad. Una investigación internacional demuestra cómo los programas de inteligencia artificial están alterando los registros de la ciencia al generar miles de referencias falsas.",
+ "sections": [
+  {
+   "title": "El origen de la investigación sobre referencias falsas",
+   "body": "Todo comenzó cuando un equipo de investigadores de la Universidad de Cornell decidió analizar de qué manera las herramientas tecnológicas están modificando las prácticas habituales dentro del ámbito científico. Durante su trabajo cotidiano, estos especialistas notaron que muchos colaboradores comenzaban a depender en exceso de los sistemas computacionales no solo para redactar los textos, sino también para localizar las fuentes documentales necesarias.\n\nPara medir el tamaño real del problema, los expertos auditaron un total de 111 millones de citas procedentes de 2,5 millones de artículos publicados a lo largo de cinco años. Este análisis exhaustivo abarcó cuatro plataformas digitales clave de distribución científica, las cuales cubren disciplinas tan variadas como la física, la biología, las ciencias sociales y la investigación médica.\n\nTras procesar y limpiar cada cadena de referencia para contrastarla con bases de datos reales, los autores comprobaron que los errores humanos tradicionales se mantenían bajos. Sin embargo, la situación cambió de manera drástica al coincidir con la llegada masiva de los modelos de lenguaje avanzado al alcance del público general."
+  },
+  {
+   "title": "El crecimiento acelerado tras el lanzamiento de ChatGPT",
+   "body": "La fecha clave en este fenómeno coincide con la irrupción generalizada de los asistentes conversacionales en el mercado tecnológico. A partir de ese momento específico, los registros bibliográficos comenzaron a mostrar un repunte muy marcado en la cantidad de anomalías detectadas en las publicaciones científicas analizadas por los autores del estudio.\n\nAl principio, los propios científicos responsables del estudio necesitaron un largo periodo de tiempo para convencerse de que el fenómeno ocurría a gran escala. No obstante, una vez que examinaron los datos con detalle, comprobaron con sorpresa que la presencia de estas citas inventadas se había extendido de forma notable por todo el sistema.\n\nEste incremento repentino demuestra que la dependencia de los sistemas automatizados para armar la bibliografía dejó de ser un hecho aislado. El problema afecta de manera transversal a numerosos trabajos académicos que integran pequeñas fallas generadas por la inteligencia artificial sin que los redactores verifiquen su autenticidad."
+  },
+  {
+   "title": "Disciplinas más afectadas y otros problemas ocultos",
+   "body": "El impacto de esta tecnología no se distribuye de igual manera en todas las ramas del conocimiento humano. Las áreas de ciencias sociales y la informática concentran la mayor cantidad de referencias defectuosas, debido principalmente a que los especialistas de estos sectores utilizan con mayor frecuencia asistentes de escritura basados en inteligencia artificial.\n\nLos investigadores advierten que la aparición de una cita inventada suele ser tan solo la señal visible de fallas mayores dentro de un texto. Según los autores, cuando una persona confía ciegamente en estos modelos, es probable que existan otros problemas de calidad ocultos a lo largo de todo el documento académico.\n\nDelegar tareas complejas sin comprobar cada detalle debilita el rigor metodológico. Los especialistas recalcan que la falta de verificación humana compromete la solidez de los registros científicos, abriendo la puerta a múltiples imprecisiones difíciles de detectar a simple vista por los revisores."
+  },
+  {
+   "title": "Los autores jóvenes asumen el riesgo reputacional",
+   "body": "El análisis detallado de las publicaciones revela patrones muy claros acerca de quiénes cometen estos errores en la comunidad científica. Los datos demuestran que las referencias alucinadas aparecen con mayor frecuencia en aquellos trabajos que se encuentran firmados por investigadores que apenas inician su trayectoria académica.\n\nMientras los principiantes cargan con la responsabilidad de presentar información incorrecta, el sistema genera dinámicas de reconocimiento desiguales. La manera en que operan los modelos tecnológicos termina afectando la equidad dentro de las instituciones dedicadas a la investigación y la docencia superior."
+  },
+  {
+   "title": "Desigualdad en el crédito y perspectivas futuras",
+   "body": "Un aspecto llamativo descubierto por el equipo de Cornell es que, al inventar referencias, los sistemas tecnológicos suelen atribuirlas a científicos varones con largas trayectorias. Esto refuerza las desigualdades previas en el reconocimiento académico, beneficiando de forma desproporcionada a figuras ya consagradas que no participaron en la creación de esos textos.\n\nAunque los informes más recientes indican que las nuevas versiones de estos programas informáticos mejoran su desempeño al recuperar datos, el director del estudio mantiene una postura de cautela. La tecnología por sí sola no puede resolver el problema de fondo si los usuarios continúan mostrando una dependencia excesiva hacia ella.\n\nLos especialistas concluyen que, aunque las futuras herramientas tecnológicas logren reducir las alucinaciones textuales, la actitud de los investigadores debe cambiar. El peligro de que los científicos se vuelvan cada vez más descuidados persiste, afectando la equidad y la transparencia en el ecosistema global del conocimiento."
+  }
+ ],
+ "facts": [
+  "El estudio estimó que durante 2025 se incluyeron 128 193 citas inventadas en artículos científicos y prepublicaciones de cuatro grandes repositorios.",
+  "La investigación analizó un total de 111 millones de citas procedentes de 2,5 millones de artículos publicados entre 2020 y 2025.",
+  "Las cuatro plataformas digitales clave analizadas fueron arXiv, bioRxiv, SSRN y PubMed Central."
+ ],
+ "conclusion": "El uso generalizado de la inteligencia artificial en la redacción académica plantea retos profundos para la comunidad científica. La generación masiva de referencias falsas no solo deteriora la precisión de los registros, sino que también expone a los investigadores novatos a mayores riesgos reputacionales, perpetuando asimetrías y desigualdades en el reconocimiento profesional que la tecnología por sí sola no puede resolver.",
+ "sources": [
+  {
+   "name": "Agencia SINC (CC BY 4.0): La IA distorsiona la literatura científica: más de 128 000 citas inventadas en un año",
+   "url": "https://www.agenciasinc.es/Noticias/la-ia-distorsiona-la-literatura-cientifica-mas-de-128-000-citas-inventadas-en-un-ano"
+  }
+ ]
+}

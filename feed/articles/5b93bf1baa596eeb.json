@@ -1,0 +1,43 @@
+{
+ "id": "5b93bf1baa596eeb",
+ "categoryId": "inventions",
+ "title": "La fuerza del agua: el ingenio milenario del molino hidráulico",
+ "subtitle": "Un recorrido por la historia y la tecnología de las máquinas que aprovecharon la corriente natural para transformar el trabajo humano",
+ "eventDate": "Antigüedad clásica",
+ "date": "2026-12-23T17:41:30.112Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "El molino hidráulico representa uno de los aprovechamientos más antiguos de la fuerza motriz natural mediante la combinación de ruedas y turbinas. Desde las primeras aplicaciones dedicadas a la molienda de cereales y el riego hasta su posterior evolución hacia plantas hidroeléctricas, este ingenio transformó las labores industriales y agrícolas aprovechando el caudal de ríos y mareas.",
+ "sections": [
+  {
+   "title": "Orígenes en la Antigüedad clásica",
+   "body": "Los historiadores sitúan las primeras bases tecnológicas del molino de agua en el mundo griego y romano. Los griegos inventaron los dos componentes principales de estas estructuras: la rueda hidráulica y el engranaje dentado. Estas innovaciones sentaron las bases para el desarrollo de distintos tipos de molinos que posteriormente se replicarían en diversas regiones del Mediterráneo y Europa.\n\nLa evidencia más temprana de una rueda impulsada por agua aparece en los tratados técnicos del ingeniero griego Filón de Bizancio. M. J. T. Lewis demostró que las descripciones de ruedas hidráulicas en dichos textos datan del siglo III antes de nuestra era. Asimismo, el engranaje conocido como tympanum ya estaba completamente desarrollado y se atestiguó en pinturas helenísticas.\n\nDurante los siglos posteriores, la tecnología se expandió hacia otras regiones a través de rutas comerciales y conquistas. Según la tradición histórica griega, la India recibió molinos de agua procedentes del Imperio Romano a principios del siglo IV gracias a la introducción de Metrodoros. Paralelamente, los ingenieros bajo el dominio de los califatos copiaron estos sistemas de las provincias bizantinas."
+  },
+  {
+   "title": "Mecanismos y funcionamiento básico",
+   "body": "En su estructura más elemental, el molino hidráulico capta la corriente de un río mediante un canal o caz que la conduce hacia un depósito o balsa. La presión hidrográfica del agua empuja las aspas de la rueda o turbina, generando un movimiento de rotación en el eje que pone en marcha la maquinaria interna del ingenio.\n\nUna forma fundamental de clasificar los molinos es según la orientación de sus ruedas en horizontales o verticales. El molino griego o de rodezno utiliza una rueda horizontal sobre un eje vertical, un modelo antiguo que requiere mayor velocidad del agua. En contraste, el molino romano emplea una rueda vertical y un sistema de engranajes más complejo.\n\nTras ejercer su presión sobre la rueda hidráulica, el agua abandonaba la estructura para regresar al curso fluvial mediante un canal llamado socaz. En ocasiones, este caudal de salida se reaprovechaba para tareas secundarias como el consumo humano o las labores de regadío en los campos circundantes."
+  },
+  {
+   "title": "La evolución de la rueda hidráulica",
+   "body": "La rueda hidráulica consiste en una estructura circular provista de palas o recipientes conocidos como cangilones. El investigador M. J. T. Lewis fechó la aparición de la rueda de eje vertical a principios del siglo III antes de nuestra era y la de eje horizontal cerca del año 240 de ese mismo periodo, identificando como posibles lugares de invención a Mesopotamia y Alejandría.\n\nA finales del primer siglo antes de nuestra era, el ingeniero militar romano Vitruvio ofreció la primera descripción técnica de una rueda hidráulica con engranajes, desarrollando los conocimientos previos de Ctesibio y el tornillo de Arquímedes. Hacia el año 300, los romanos sustituyeron los compartimentos de madera por cangilones de arcilla.\n\nEl potencial de estas estructuras creció notablemente con los siglos hasta alcanzar aplicaciones industriales de gran envergadura. A mediados del siglo XIX, Gran Bretaña construyó ruedas hidráulicas con diámetros de entre 7 y 12 metros destinadas a la industria, cuyas unidades lograban producir potencias estimadas desde 65 kilovatios hasta 190 kilovatios."
+  },
+  {
+   "title": "Variantes como los molinos flotantes",
+   "body": "Una de las variantes más singulares fue el molino flotante o de nave, un ingenio muy antiguo compuesto por una rueda hidráulica instalada al costado de una o dos barcazas. Estas estructuras giraban impulsadas directamente por la fuerza de la corriente fluvial sin necesidad de edificar grandes presas fijas en el cauce del río.\n\nA pesar de su utilidad durante siglos, la decadencia y desaparición de los molinos flotantes se produjo hacia finales del siglo XIX, aunque algunos ejemplares lograron sobrevivir hasta bien entrado el siglo XX. En la actualidad, la adopción de tecnologías similares ha inspirado el desarrollo de los modernos molinos flotantes eólicos."
+  },
+  {
+   "title": "Tipología hidrodinámica en España",
+   "body": "Desde una perspectiva morfológica e hidrodinámica, los molinos documentados en España se pueden dividir en cinco grupos principales. Entre ellos destacan los megahidráulicos, que emplean ruedas horizontales y grandes balsas trapezoidales debido a que su potencia motriz depende principalmente del caudal de agua disponible.\n\nOtro grupo relevante es el de los molinos ortohidráulicos, caracterizados por utilizar ruedas verticales y corrientes canalizadas que impactan sobre cámaras hidráulicas. Asimismo, los monohidráulicos operan con una sola rueda horizontal y combinan el caudal con la altura de caída para accionar las piedras de molienda."
+  }
+ ],
+ "facts": [
+  "En el Renacimiento italiano, el pintor Leonardo da Vinci diseñó una rueda hidráulica específica con el propósito de llenar una torre de agua."
+ ],
+ "conclusion": "El desarrollo del molino hidráulico refleja la capacidad humana para transformar la energía de la naturaleza en fuerza motriz útil. Desde las innovaciones clásicas en Grecia y Roma hasta la diversificación de sus diseños en Europa y su posterior transición hacia la generación eléctrica, esta tecnología impulsó la evolución industrial y agrícola a lo largo de los siglos.",
+ "sources": [
+  {
+   "name": "Wikipedia: Molino hidráulico (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Molino_hidr%C3%A1ulico"
+  }
+ ]
+}

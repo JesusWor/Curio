@@ -1,2 +1,80 @@
-2026-12-22T19:53:22.318Z
-Lecturas nuevas: 0
+2026-12-23T18:08:06.801Z
+geography
+  descartada (quedó muy corta: 498 palabras): https://es.wikipedia.org/wiki/Volga
+  descartada (gemini-3.5-flash-lite: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+): https://es.wikipedia.org/wiki/R%C3%ADo_Amazonas
+  descartada (gemini-3.5-flash-lite: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+): https://es.wikipedia.org/wiki/Desierto_de_Gobi
+  publicada: El cauce del Misisipi en Norteamérica
+economics
+  publicada: La reconstrucción económica de Europa tras la guerra
+astronomy
+  publicada: Drones con cohetes para explorar el polo sur de la Luna
+environment
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/los-neandertales-retiraban-la-carne-de-sus-muertos-pero-no-como-alimento
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/el-pez-cebra-apunta-a-nuevas-regiones-del-adn-implicadas-en-malformaciones-oculares
+  nada útil en https://www.agenciasinc.es/feed/Tierra (1 demasiado cortas)
+  nada útil en Wikipedia (0 demasiado cortas)
+society
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Ceremonia_del_t%C3%A9
+  publicada: El origen y la expansión del alfabeto fenicio
+inventions
+  publicada: La fuerza del agua: el ingenio milenario del molino hidráulico
+latam-history
+  descartada (la fuente no es adecuada): https://es.wikipedia.org/wiki/Virreinato_del_Per%C3%BA
+  publicada: El poder absoluto del Sapa Inca en el Tahuantinsuyo
+science
+  publicada: Un avance matemático anunciado por inteligencia artificial
+psychology
+  publicada: La obediencia bajo la lupa: el experimento de Stanley Milgram
+feminism
+  descartada (la fuente no es adecuada): https://es.wikipedia.org/wiki/Derecho_a_la_educaci%C3%B3n
+  publicada: La larga lucha por el sufragio femenino en los Estados Unidos
+art
+  publicada: El mito y el arte del rapto de las sabinas
+philosophy
+  descartada (la introducción no tiene respaldo): https://es.wikipedia.org/wiki/Discurso_del_m%C3%A9todo
+  publicada: Las leyes y el equilibrio del poder según Montesquieu
+world-history
+  publicada: El estratega de las estepas
+technology
+  publicada: Citas fantasma: cuando la inteligencia artificial inventa la ciencia
+events
+  descartada (gemini-3.5-flash-lite: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+): https://es.wikipedia.org/wiki/Batalla_de_Lepanto
+  descartada (gemini-3.5-flash-lite: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+): https://es.wikipedia.org/wiki/Paz_de_Westfalia
+  descartada (gemini-3.5-flash-lite: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+): https://es.wikipedia.org/wiki/Guerra_de_los_Siete_A%C3%B1os
+  publicada: La tormenta de fuego que rediseñó Londres en 1666
+Lecturas nuevas: 14
