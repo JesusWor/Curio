@@ -1,7 +1,2 @@
-2026-12-23T18:17:56.361Z
-environment
-  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/los-neandertales-retiraban-la-carne-de-sus-muertos-pero-no-como-alimento
-  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/el-pez-cebra-apunta-a-nuevas-regiones-del-adn-implicadas-en-malformaciones-oculares
-  nada útil en https://www.agenciasinc.es/feed/Tierra (1 demasiado cortas)
-  publicada: La contaminación atmosférica y sus efectos globales
-Lecturas nuevas: 1
+2026-12-23T19:32:59.304Z
+Lecturas nuevas: 0
