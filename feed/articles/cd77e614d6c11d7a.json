@@ -1,0 +1,45 @@
+{
+ "id": "cd77e614d6c11d7a",
+ "categoryId": "astronomy",
+ "title": "Un planeta que alimenta a su propia estrella con gas atmosférico",
+ "subtitle": "Astrónomos usando el telescopio espacial Hubble detectan un fenómeno inédito de sifonamiento magnético en un exoplaneta joven.",
+ "eventDate": "2019",
+ "date": "2026-12-24T17:44:20.969Z",
+ "minutes": 5,
+ "generated": true,
+ "intro": "Los planetas jóvenes situados fuera de nuestro sistema solar enfrentan condiciones extremas debido a la intensa radiación y los vientos de sus estrellas anfitrionas. Recientemente, investigadores que utilizaron el telescopio espacial Hubble descubrieron un exoplaneta cuya atmósfera no solo se desvanece en el espacio, sino que es canalizada directamente hacia la estrella por el campo magnético estelar, revelando una interacción magnética nunca antes vista.",
+ "sections": [
+  {
+   "title": "El descubrimiento de un mundo en órbita cercana",
+   "body": "El exoplaneta investigado se llama DS Tucanae A b y fue catalogado como un mundo cálido de tamaño similar a Neptuno. Este planeta orbita alrededor de su estrella cada ocho días a una distancia menor a 8 millones de millas, lo que equivale a 13 millones de kilómetros. Su estrella anfitriona es DS Tuc A, descrita como una estrella joven y similar al Sol que se localiza a unos 140 años luz de la Tierra.\n\nEl satélite TESS descubrió este planeta en el año 2019 mediante el método de tránsito. Gracias a esta detección inicial, los astrónomos identificaron que el cuerpo celeste representaba el objetivo perfecto para buscar evidencias de escape atmosférico debido a la combinación de su órbita cercana y una estrella muy activa. La investigación fue publicada en la revista Nature Astronomy.\n\nLeonardo dos Santos, astrónomo asociado en el Instituto de Ciencia del Telescopio Espacial y autor principal del estudio, lideró al equipo que observó el planeta por primera vez con el telescopio Hubble en 2020. Las capacidades del telescopio para captar luz ultravioleta y obtener espectros de alta resolución resultaron fundamentales para examinar la atmósfera superior del exoplaneta y calcular el movimiento del gas de hidrógeno."
+  },
+  {
+   "title": "El rompecabezas del gas que se mueve en dirección contraria",
+   "body": "Durante el análisis inicial de los datos recopilados, los investigadores notaron comportamientos inusuales, aunque al principio no comprendían con exactitud la naturaleza del fenómeno. Por esta razón, solicitaron tiempo adicional de uso en el telescopio espacial Hubble para observar más tránsitos planetarios, lo que generó nuevas interrogantes mientras intentaban dar sentido a las mediciones obtenidas durante varios años.\n\nEl misterio principal radicaba en que las observaciones registraron corrientes de gas de hidrógeno que se desplazaban hacia la estrella a velocidades muy elevadas, calculadas entre 60 y 250 millas por segundo, equivalentes a 100 y 400 kilómetros por segundo. La expectativa inicial del equipo científico era detectar un flujo de gas que se alejara impulsado por los vientos estelares y no en dirección contraria hacia la estrella.\n\nAdemás del flujo inesperado, los científicos detectaron indicios de gas de hidrógeno tanto delante como detrás del planeta en su trayectoria. Para interpretar esta información, contrastaron los registros con modelos informáticos desarrollados por el coautor Andres Presa, perteneciente a la Universidad de Leiden en los Países Bajos, lo que permitió proponer una explicación coherente sobre el fenómeno observado."
+  },
+  {
+   "title": "El campo magnético estelar como trampa de gas",
+   "body": "La conclusión del equipo fue que la atmósfera del planeta que lograba escapar quedaba atrapada por las líneas del campo magnético de la estrella, las cuales la canalizaban hacia la superficie estelar. Del mismo modo que ocurre con el campo magnético terrestre, estrellas como DS Tuc A poseen polos magnéticos norte y sur, pero su composición de plasma y su juventud generan una estructura magnética mucho más compleja.\n\nDentro de esta configuración magnética estelar, algunas líneas de campo forman bucles que conectan ambos polos, otras crean circuitos más pequeños sobre la superficie y ciertas líneas se curvan directamente hacia el espacio exterior. Según explicó Leonardo dos Santos, se requiere una salida masiva de gas desde el planeta para que este avance hasta cruzarse y ser capturado por el campo magnético de la estrella.\n\nUna vez que el gas atmosférico es capturado por estas estructuras invisibles, fluye a lo largo de las líneas del campo magnético hasta ser finalmente absorbido por la estrella. Este mecanismo representa el primer ejemplo documentado de interacción magnética entre una estrella y un planeta a través de un proceso de sifonamiento magnético."
+  },
+  {
+   "title": "Consecuencias en la evolución del exoplaneta",
+   "body": "Como resultado de este proceso de pérdida masiva, el remanente del exoplaneta podría quedar reducido exclusivamente a un núcleo denso y de naturaleza rocosa. No obstante, los científicos calculan que la velocidad de evaporación disminuirá a medida que la estrella envejezca, reduzca su actividad y la atmósfera del planeta adquiera una mayor concentración de elementos metálicos debido a la constante pérdida de hidrógeno.\n\nPara determinar si este comportamiento es un caso aislado o responde a un patrón común, el equipo de investigación cuenta con un nuevo programa en el telescopio Hubble destinado al estudio de otros sistemas planetarios. El científico Parke Loyd señaló que los indicios iniciales de este sondeo sugieren que muchos planetas presentan atmósferas en escape."
+  },
+  {
+   "title": "El rol histórico del telescopio espacial Hubble",
+   "body": "El telescopio espacial Hubble acumula más de tres décadas de funcionamiento continuo, periodo durante el cual ha consolidado descubrimientos revolucionarios que transforman la comprensión fundamental del universo. Este observatorio espacial se mantiene operando gracias a un proyecto de cooperación internacional en el que participan la agencia estadounidense NASA y la Agencia Espacial Europea.\n\nLas operaciones de la misión y del telescopio son gestionadas desde el Centro de Vuelo Espacial Goddard de la NASA, situado en Greenbelt, Maryland, con el soporte técnico de Lockheed Martin Space. Por su parte, el Instituto de Ciencia del Telescopio Espacial en Baltimore, operado por la Asociación de Universidades para la Investigación en Astronomía, se encarga de dirigir las operaciones científicas.\n\nDesde su lanzamiento efectuado en el año 1990, el telescopio Hubble ha modificado profundamente el conocimiento humano sobre el cosmos mediante una amplia gama de investigaciones y descubrimientos científicos notables. Sus registros continúan ofreciendo imágenes icónicas del espacio y datos archivados de gran valor para la comunidad astronómica internacional."
+  }
+ ],
+ "facts": [
+  "El exoplaneta DS Tucanae A b completa una vuelta alrededor de su estrella anfitriona cada ocho días.",
+  "El gas de hidrógeno expulsado por el planeta viaja hacia la estrella a velocidades extremas que van de los 100 a los 400 kilómetros por segundo.",
+  "El telescopio espacial Hubble fue lanzado al espacio en el año 1990 y acumula más de tres décadas de operaciones científicas."
+ ],
+ "conclusion": "El estudio del exoplaneta DS Tucanae A b y su interacción magnética con la estrella DS Tuc A ejemplifica los complejos procesos físicos que experimentan los mundos jóvenes en el universo. Gracias a la tecnología de alta resolución del telescopio espacial Hubble y al análisis continuo de los datos, la astronomía moderna sigue descifrando cómo los campos magnéticos estelares moldean la evolución de los sistemas planetarios.",
+ "sources": [
+  {
+   "name": "NASA: NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+  }
+ ]
+}

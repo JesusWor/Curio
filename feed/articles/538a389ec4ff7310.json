@@ -1,0 +1,45 @@
+{
+ "id": "538a389ec4ff7310",
+ "categoryId": "psychology",
+ "title": "La arquitectura invisible de la mente",
+ "subtitle": "Un recorrido por los límites, modelos y mecanismos de la memoria a corto plazo",
+ "eventDate": "siglo XX",
+ "date": "2026-12-24T17:53:47.237Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "La capacidad para retener pequeñas cantidades de información durante breves periodos de tiempo ha sido objeto de estudio en la psicología durante décadas. Mientras algunas teorías defienden la existencia de un almacén independiente, otros modelos discuten sus límites exactos.",
+ "sections": [
+  {
+   "title": "Orígenes y el modelo multialmacén",
+   "body": "La distinción entre la memoria a corto plazo y la memoria a largo plazo tiene sus raíces en el siglo XIX. Durante los años sesenta, Atkinson y Shiffrin desarrollaron un modelo explicativo conocido como modelo modal o multialmacén, el cual asume que todos los recuerdos transitan inicialmente por un almacén a corto plazo antes de pasar al almacenamiento de larga duración de forma indefinida.\n\nA pesar de la popularidad de este planteamiento, en la actualidad existen controversias sobre los mecanismos exactos que permiten esta transferencia. Ciertos autores cuestionan si la totalidad de los recuerdos o solamente una fracción de ellos logran ser retenidos de forma indefinida por el sistema cognitivo humano.\n\nIncluso la existencia de una separación genuina y estricta entre ambos tipos de almacén ha sido puesta en duda por algunos investigadores. Mientras unos defienden la independencia basándose en datos empíricos, otros proponen modelos de carácter unitario."
+  },
+  {
+   "title": "Evidencias y controversias sobre la independencia",
+   "body": "Uno de los principales argumentos a favor de la separación de los almacenes proviene del análisis de la amnesia anterógrada. Los pacientes afectados por esta condición conservan intacta la habilidad para retener pequeñas cantidades de datos durante periodos muy breves de hasta treinta segundos, pero muestran serias dificultades para consolidar recuerdos duraderos.\n\nAsimismo, las manipulaciones experimentales demuestran que las tareas distractoras afectan negativamente el recuerdo de las últimas palabras de una lista, presumiblemente almacenadas en la memoria a corto plazo. En contraste, las palabras iniciales, asociadas a la memoria a largo plazo, no se ven alteradas de la misma manera por estas distracciones.\n\nPor otro lado, existen posturas contrarias que argumentan en favor de un modelo unitario. Investigadores como Tarnow señalaron que no se observa una discontinuidad clara en la curva del olvido al evaluar periodos de latencia que van desde los seis hasta los seiscientos segundos."
+  },
+  {
+   "title": "Bases biológicas y memoria de trabajo",
+   "body": "En cuanto a la relación con la memoria de trabajo, la comunidad científica acepta que son conceptos diferenciados. Mientras la memoria a corto plazo funciona principalmente como un almacén pasivo de información, la memoria de trabajo abarca los procesos de almacenamiento temporal y manipulación activa.\n\nAlan Baddeley propuso un influyente modelo de memoria de trabajo que incluye mecanismos específicos de almacenamiento a corto plazo, destacando el bucle fonológico, ampliamente estudiado mediante material verbal, y la agenda visoespacial para la información visual."
+  },
+  {
+   "title": "Duración y causas del olvido",
+   "body": "La duración limitada de la memoria a corto plazo sugiere que los contenidos decaen de forma espontánea con el paso del tiempo. Para contrarrestar esta limitación temporal y conservar la información por más tiempo, las personas suelen recurrir a la repetición encubierta o ensayo mental.\n\nNo obstante, la teoría del desvanecimiento espontáneo no cuenta con un consenso absoluto en la comunidad investigadora. Algunos autores cuestionan que este fenómeno sea el responsable principal del olvido a corto plazo y consideran que los datos disponibles aún no son concluyentes."
+  },
+  {
+   "title": "Capacidad y estrategias de agrupación",
+   "body": "En lo que respecta a la capacidad de almacenamiento, existe un consenso sobre la existencia de límites estrictos. En un artículo clásico, el psicólogo George Miller sugirió que el span de memoria humano se sitúa tradicionalmente en aproximadamente siete elementos más o menos dos.\n\nEste span de memoria varía según la población y el material evaluado. Se ha demostrado que factores como la longitud de las palabras y la similitud fonológica perjudican el recuerdo, mientras que la familiaridad y la pertenencia a una misma categoría semántica facilitan la retención."
+  }
+ ],
+ "facts": [
+  "El célebre paciente HM sufría de amnesia anterógrada, lo que impedía la formación de nuevos recuerdos a largo plazo a pesar de mantener intacta su memoria a corto plazo.",
+  "George Miller propuso en su artículo clásico que la capacidad de la memoria a corto plazo humana es de aproximadamente siete elementos, más o menos dos.",
+  "Un corredor estadounidense logró recordar una serie de 79 dígitos tras escucharlos una sola vez, organizándolos mentalmente como tiempos de carreras."
+ ],
+ "conclusion": "El estudio de la memoria a corto plazo continúa generando debates teóricos en torno a su independencia, sus bases biológicas y los mecanismos exactos que rigen su duración y capacidad dentro de la psicología cognitiva.",
+ "sources": [
+  {
+   "name": "Wikipedia: Memoria a corto plazo (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Memoria_a_corto_plazo"
+  }
+ ]
+}

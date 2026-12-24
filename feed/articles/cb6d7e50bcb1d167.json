@@ -1,0 +1,45 @@
+{
+ "id": "cb6d7e50bcb1d167",
+ "categoryId": "world-history",
+ "title": "La transformación de Japón bajo la dinastía Meiji",
+ "subtitle": "Un recorrido por la modernización y el ascenso de una potencia mundial a finales del siglo XIX",
+ "eventDate": "23 de octubre de 1868 a 30 de julio de 1912",
+ "date": "2026-12-24T17:54:34.893Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "La llegada al trono del emperador Meiji marcó el inicio de un periodo de cuarenta y cinco años en el que Japón abandonó su aislamiento feudal para convertirse en una potencia industrial y militar global.",
+ "sections": [
+  {
+   "title": "La Restauración Meiji y el fin del shogunato",
+   "body": "El ascenso del emperador Mutsuhito en 1868 puso fin a siglos de dominio militar y dio paso a una serie de reformas políticas destinadas a equiparar al país con las naciones occidentales.\n\nPara obtener apoyo financiero y consolidar su autoridad, la oligarquía promulgó la Carta de juramento, un documento con cinco estatutos que promovía la participación y el conocimiento internacional.\n\nComo parte de la escenificación del nuevo orden, la capital fue trasladada a Tokio y los antiguos señores feudales entregaron voluntariamente sus tierras al emperador, centralizando el poder administrativo."
+  },
+  {
+   "title": "El camino hacia un gobierno representativo",
+   "body": "La presión ciudadana y el conocimiento de los sistemas extranjeros impulsaron a diversos líderes a exigir la creación de una monarquía constitucional y una asamblea legislativa en el país.\n\nFiguras como Itagaki Taisuke fundaron partidos políticos y redactaron documentos críticos contra el poder de la oligarquía, promoviendo el debate público a pesar de las restricciones impuestas.\n\nFinalmente, el emperador concedió la Constitución de 1889, estableciendo una Dieta Imperial con poderes limitados mientras la soberanía principal continuaba residiendo en la figura imperial."
+  },
+  {
+   "title": "Reorganización social y religiosa",
+   "body": "El gobierno reorganizó la antigua nobleza en cinco rangos y separó la religión sintoísta de la administración budista, fortaleciendo el culto en torno a la familia imperial.\n\nAsimismo, se legalizó el cristianismo y se permitió la circulación de nuevas corrientes de pensamiento influenciadas por las metodologías y las ideologías occidentales.\n\nIntelectuales como Yukichi Fukuzawa argumentaron que Japón debía orientarse hacia los países civilizados, lo que fomentó el desarrollo tecnológico pero también sentó bases de carácter colonialista."
+  },
+  {
+   "title": "Modernización económica y industrialización",
+   "body": "Para acelerar su desarrollo económico, el gobierno contrató a miles de expertos extranjeros y envió a estudiantes al extranjero para adquirir conocimientos técnicos y científicos.\n\nCon el respaldo estatal, grandes conglomerados empresariales conocidos como Zaibatsu guiaron la transición hacia una economía de mercado de tipo capitalista libre.\n\nJapón introdujo una moneda unificada basada en el yen, un sistema bancario moderno y redes de comunicación, emergiendo finalmente como la primera nación industrializada de Asia."
+  },
+  {
+   "title": "Militarismo y expansión internacional",
+   "body": "Ante la presión de las potencias occidentales y para evitar el destino colonial de otros países asiáticos, los líderes Meiji impulsaron la modernización militar y el servicio obligatorio.\n\nTras obtener victorias en conflictos contra China y Rusia, Japón consolidó su posición como una potencia internacional con influencia en la región asiática.\n\nMediante alianzas estratégicas con el Reino Unido y su participación en los mercados internacionales, el país amplió su presencia comercial y territorial tras la Primera Guerra Mundial."
+  }
+ ],
+ "facts": [
+  "El nombre Meiji significa Era de culto a las reglas o culto al gobierno, reflejando el inicio de una nueva etapa histórica para Japón.",
+  "Durante la transformación institucional se produjo el movimiento Ee ja nai ka, caracterizado por un estallido espontáneo de comportamiento extático en la sociedad.",
+  "Para impulsar su rápida modernización educativa y técnica, el gobierno japonés empleó a más de tres mil expertos provenientes de diversos países extranjeros."
+ ],
+ "conclusion": "La era Meiji representó una transformación profunda en la historia japonesa al transitar desde el aislamiento feudal hasta la industrialización y el reconocimiento internacional, dejando cimentadas las estructuras políticas, económicas y militares que definirían el rumbo del país durante el siglo XX.",
+ "sources": [
+  {
+   "name": "Wikipedia: Era Meiji (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Era_Meiji"
+  }
+ ]
+}
