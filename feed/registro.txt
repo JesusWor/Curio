@@ -1,38 +1,7 @@
-2026-12-24T17:55:25.606Z
-latam-history
-  publicada: La larga y compleja invasión de las tierras mayas de Yucatán
-science
-  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/ahora-cuesta-mas-que-antes-que-toque-el-gordo-de-navidad
-  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/encuestas-recuentos-y-reparto-de-escanos-las-elecciones-en-la-clase-de-matematicas
-  nada útil en https://www.agenciasinc.es/feed/Ciencia (5 demasiado cortas)
-  publicada: Electricidad en paquete: la química que encendió el mundo moderno
-technology
-  publicada: Un virus informatico autónomo pone a prueba la seguridad digital
+2026-12-24T18:06:56.682Z
 environment
   descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/los-neandertales-retiraban-la-carne-de-sus-muertos-pero-no-como-alimento
   descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/el-pez-cebra-apunta-a-nuevas-regiones-del-adn-implicadas-en-malformaciones-oculares
   nada útil en https://www.agenciasinc.es/feed/Tierra (1 demasiado cortas)
-  falló Wikipedia: gemini-3.8-flash: 0 TimeoutError: The operation was aborted due to timeout
-philosophy
-  publicada: La genealogía de la moral y la crítica a los valores occidentales
-inventions
-  publicada: El resplandor del filamento: historia y secretos del foco incandescente
-art
-  publicada: La gran catedral levantada sobre los vestigios de una tumba en Hispania
-geography
-  publicada: La Dinámica Natural y Humana del Mar Mediterráneo
-astronomy
-  publicada: Un planeta que alimenta a su propia estrella con gas atmosférico
-economics
-  publicada: La Compañía del Mar del Sur y la crisis financiera de 1720
-feminism
-  publicada: El largo recorrido histórico y legal hacia la igualdad en el matrimonio
-events
-  publicada: La llegada de expediciones castellanas a América y su impacto global
-psychology
-  publicada: La arquitectura invisible de la mente
-world-history
-  publicada: La transformación de Japón bajo la dinastía Meiji
-society
-  publicada: La historia y la persistencia del náhuatl en México
-Lecturas nuevas: 14
+  publicada: La crisis biológica del Devónico
+Lecturas nuevas: 1
