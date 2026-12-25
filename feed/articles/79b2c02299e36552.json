@@ -1,0 +1,45 @@
+{
+ "id": "79b2c02299e36552",
+ "categoryId": "science",
+ "title": "La fugaz sustancia del fuego en la historia de la ciencia",
+ "subtitle": "Un recorrido por el auge y la caída del flogisto",
+ "eventDate": "1786",
+ "date": "2026-12-25T17:39:37.961Z",
+ "minutes": 5,
+ "generated": true,
+ "intro": "Durante más de un siglo, los pensadores europeos intentaron explicar por qué las cosas arden mediante un principio invisible llamado flogisto. Esta idea dominó los laboratorios hasta que los experimentos demostraron su falsedad.",
+ "sections": [
+  {
+   "title": "Los orígenes en la alquimia y los cuatro elementos",
+   "body": "Las bases de esta doctrina se remontan a la antigüedad y a la clásica división de la materia en cuatro elementos fundamentales. El alquimista y químico alemán Johann Becher adaptó estas nociones en 1667 al proponer que los cuerpos estaban formados por mezclas de agua y tierra, relegando el fuego y el aire a meras fuerzas transformadoras en los procesos naturales.\n\nDentro de su propuesta, Becher introdujo tres clases de tierras minerales dotadas de propiedades específicas. Entre ellas destacó la tierra denominada terra pinguis, considerada la portadora principal del carácter combustible y responsable de la inflamabilidad que se liberaba en forma de vapores durante la combustión de los cuerpos.\n\nEsta visión sobre los componentes materiales abrió el camino para que otros estudiosos profundizaran en la naturaleza de los combustibles. Aunque las ideas iniciales de Becher sufrieron modificaciones posteriores, sentaron el precedente teórico que definiría la química durante los siguientes cien años en diversos reinos de Europa."
+  },
+  {
+   "title": "La formalización de Georg Ernst Stahl",
+   "body": "A principios del siglo XVIII, el profesor Georg Ernst Stahl transformó el concepto original al renombrar la terra pinguis como flogisto, término derivado del griego que significa inflamable. Según su perspectiva, esta entidad constituía una sustancia transferible que impregnaba los materiales susceptibles de arder, a pesar de resultar imposible aislarla en un recipiente cerrado.\n\nBajo este esquema teórico, la madera se entendía simplemente como una combinación de ceniza y flogisto. Del mismo modo, los metales se explicaban como el resultado de unir un residuo incombustible con esta misteriosa sustancia, de tal forma que calentar escorias junto con carbón permitía recuperar el metal original en los talleres.\n\nLa aceptación de esta doctrina se extendió rápidamente entre los círculos académicos debido a su capacidad aparente para unificar múltiples fenómenos cotidianos. Sin embargo, el propio sistema ignoraba ciertos desajustes evidentes, como el incremento de peso que experimentaban algunos metales al ser sometidos al fuego."
+  },
+  {
+   "title": "La difusión y ampliación de Johann Heinrich Pott",
+   "body": "Años más tarde, el investigador Johann Heinrich Pott intentó hacer la teoría más accesible para el público general. Argumentaba que el flogisto funcionaba como una esencia universal que impregnaba toda la materia, comparándolo con la luz o el fuego en cuanto a su naturaleza escurridiza y difícil de definir con precisión matemática.\n\nPott elaboró una serie de propiedades detalladas para explicar cómo esta esencia influía en los cuerpos inanimados, sugiriendo que su presencia causaba expansión y actuaba como la base misma de los colores y la fermentación. Asimismo, observó que el aire parecía atraer el flogisto liberado por las sustancias durante sus transformaciones.\n\nAunque estas formulaciones aportaron gran cantidad de detalles adicionales, no constituyeron una ruptura con el modelo establecido. Su objetivo principal consistió en dotar de coherencia explicativa a las observaciones diarias de los artesanos y estudiosos de la naturaleza."
+  },
+  {
+   "title": "Los gases y las aplicaciones neumáticas",
+   "body": "El auge de la química neumática en el siglo XVIII llevó a los científicos a utilizar la teoría para estudiar los fluidos elásticos. Joseph Priestley observó que cualquier sustancia arde de forma limitada en espacios cerrados, deduciendo que el aire alcanzaba un límite máximo en su capacidad para absorber el flogisto desprendido.\n\nA partir de este razonamiento, el residuo gaseoso que quedaba tras la combustión dentro de un recipiente estanco fue denominado aire flogistizado. Priestley interpretó que este gas ya no podía admitir más flogisto, lo cual explicaba por qué se detenían las reacciones y por qué la respiración eliminaba dicha sustancia de los organismos vivos.\n\nDel mismo modo, cuando se descubrió el gas oxígeno mediante el calentamiento de óxidos, se le interpretó inicialmente bajo el mismo paradigma. Se creyó que se trataba de aire desflogistizado, es decir, un medio con una gran avidez por capturar más flogisto y mantener encendidas las llamas por más tiempo."
+  },
+  {
+   "title": "El declive definitivo y la revolución de Lavoisier",
+   "body": "La decadencia de la doctrina comenzó cuando Antoine Lavoisier realizó mediciones precisas de masa en sus experimentos de calcinación durante la década de 1760. Al calentar metales como el plomo y el estaño, descubrió que los residuos pesaban más que el material original, lo cual contradecía la idea de que los cuerpos perdían flogisto al arder.\n\nPara comprobar su hipótesis, Lavoisier diseñó recipientes sellados con mercurio y demostró que los volúmenes de aire disminuían durante la oxidación en lugar de aumentar. Los resultados contradecían las previsiones de la escuela flogística, revelando que las sustancias ganaban peso al combinarse con un componente presente en la atmósfera.\n\nGracias a estas demostraciones experimentales, la comunidad científica abandonó de forma progresiva la vieja explicación basada en el principio inflamable. Este cambio de paradigma abrió las puertas a la nueva química del oxígeno y transformó profundamente los métodos de investigación en toda Europa."
+  }
+ ],
+ "facts": [
+  "La palabra flogisto proviene de un término griego que significa inflamar, aunque existen registros de su uso previo a la formulación formal de Stahl.",
+  "Johann Heinrich Pott propuso que el movimiento del flogisto consistía en una rotación circular constante alrededor de su propio eje.",
+  "El científico Joseph Priestley denominó aire desflogistizado al gas que hoy conocemos como oxígeno tras aislarlo calentando cal roja de mercurio."
+ ],
+ "conclusion": "La teoría del flogisto representó un esfuerzo intelectual notable por sistematizar los fenómenos del fuego y la materia antes de la llegada de la química moderna. Aunque los experimentos cuantitativos de Antoine Lavoisier demostraron sus contradicciones y dieron paso a la era del oxígeno, el debate en torno a esta sustancia hipotética impulsó descubrimientos fundamentales sobre los gases y la conservación de la masa.",
+ "sources": [
+  {
+   "name": "Wikipedia: Teoría del flogisto (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Teor%C3%ADa_del_flogisto"
+  }
+ ]
+}

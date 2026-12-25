@@ -1,0 +1,44 @@
+{
+ "id": "8d0a9f9a811a3c87",
+ "categoryId": "art",
+ "title": "La última cena en la iconografía y el arte cristiano",
+ "subtitle": "Un recorrido por las representaciones pictóricas y arquitectónicas del banquete bíblico",
+ "eventDate": "1494-1497",
+ "date": "2026-12-25T17:26:22.004Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "La última comida compartida por Jesús y sus apóstoles ha inspirado innumerables expresiones plásticas a lo largo de los siglos, transformándose en un tema central de la iconografía cristiana plasmado en murales, refectorios y diversos soportes artísticos que evolucionaron desde la época paleocristiana hasta la edad contemporánea.",
+ "sections": [
+  {
+   "title": "Orígenes y primeras representaciones",
+   "body": "Las representaciones pictóricas iniciales de la última cena comenzaron en el arte paleocristiano utilizando mobiliario a la romana, específicamente el triclinio. Con el paso del tiempo, estas obras transitaron hacia el mobiliario medieval y moderno, mostrando una mesa de tablero rectangular en torno a la cual los apóstoles se sentaban en bancos o sillas.\n\nDurante los periodos paleocristiano, bizantino, prerrománico, románico y gótico, los artistas establecieron diversas convenciones visuales. Entre los elementos recurrentes se encontraba la posición de Cristo, que pasó de estar situada en un extremo a ubicarse en el centro de la composición.\n\nEn estas etapas tempranas también se fijaron otras características iconográficas tradicionales. Destacaba la presencia de un apóstol imberbe inclinado sobre Cristo, identificado como Juan, y la separación de otro apóstol, Judas, quien en algunos casos aparecía junto a un perro que roe un hueso como símbolo de posesión por Satán."
+  },
+  {
+   "title": "La evolución hacia el Renacimiento y los cenacoli italianos",
+   "body": "Esta cercanía se acentuaba cuando los artistas decidían dar importancia a la representación de los muebles y elementos arquitectónicos del cenáculo, proyectándolos hacia el mobiliario y la arquitectura real de la estancia. Este recurso estimulaba notablemente la técnica del trampantojo en los muros.\n\nEntre los cenacoli florentinos destacan los trabajos iniciales de fra Angelico y Andrea Del Castagno, donde ya era visible la utilización de las leyes de perspectiva en la mesa y los planos de las paredes. Posteriormente, Ghirlandaio experimentó con el ilusionismo arquitectónico en al menos tres de sus obras."
+  },
+  {
+   "title": "La obra cumbre de Leonardo da Vinci",
+   "body": "Para esta creación, Leonardo escogió representar el momento posterior al anuncio de Cristo de que uno de los presentes lo traicionaría. En la escena, todos los apóstoles se preguntan de forma individual si ellos son los culpables de la futura traición.\n\nEl artista introdujo modificaciones sustanciales respecto a la iconografía renacentista previa. Decidió no representar a Judas delante de la mesa, sino incluirlo junto a los demás apóstoles, y aisló la figura de Jesucristo en el centro, agrupando al resto de los personajes de tres en tres según sus actitudes."
+  },
+  {
+   "title": "Simbolismo y referencias filosóficas en el mural",
+   "body": "En el mural milanés, las posturas y movimientos de cada personaje caracterizan su actitud particular. Asimismo, la estructura de la composición refleja posibles influencias de obras filosóficas de la época vinculadas al pensamiento clásico y neoplatónico.\n\nSiguiendo corrientes neoplatónicas de autores como Marsilio Ficino, Leonardo estructuró a los apóstoles en cuatro tríadas distintas. Las dos agrupaciones ubicadas en el extremo luminoso de la derecha corresponden específicamente a tríadas platónicas de carácter simbólico.\n\nEstas agrupaciones artísticas poseían un significado doctrinal preciso dentro de la concepción estética y filosófica del autor. La primera de estas tríadas representaba que el amor constituye esencialmente el deseo de la belleza, el cual logra perfeccionarse a través de lo divino."
+  },
+  {
+   "title": "Perdurabilidad del tema en el arte posterior y el cine",
+   "body": "Tras el Renacimiento y el Manierismo, el motivo iconográfico de la última cena continuó desarrollándose durante los periodos del Barroco y la Edad Contemporánea. Los artistas de estas épocas mantuvieron vivo el interés por plasmar el banquete bíblico mediante diversos enfoques estéticos.\n\nLa influencia de esta temática rebasó los límites de la pintura tradicional y la arquitectura religiosa para adentrarse en otros lenguajes creativos como el cinematográfico, demostrando la vigencia cultural de la escena a lo largo de los siglos.\n\nDe este modo, tanto las pinturas murales conservadas en los antiguos refectorios como sus reinterpretaciones modernas continúan siendo objeto de estudio dentro de la historia del arte, consolidando un legado visual que abarca múltiples soportes y estilos."
+  }
+ ],
+ "facts": [
+  "Leonardo da Vinci decidió aislar la figura de Jesucristo en el centro de su mural y agrupar a los apóstoles de tres en tres.",
+  "El cineasta Luis Buñuel incluyó una recreación fotográfica de la última cena interpretada por doce personajes dentro de su película Viridiana."
+ ],
+ "conclusion": "La última cena se consolidó como un motivo recurrente e indispensable dentro de la historia del arte sacro, transitando desde las soluciones técnicas de los primitivos talleres cristianos hasta las complejas composiciones geométricas y conceptuales del Renacimiento italiano, cuya huella persiste tanto en los refectorios monumentales como en la cultura visual contemporánea.",
+ "sources": [
+  {
+   "name": "Wikipedia: La última cena (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/La_%C3%BAltima_cena"
+  }
+ ]
+}

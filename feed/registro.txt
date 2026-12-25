@@ -1,2 +1,39 @@
-2026-12-24T19:29:13.118Z
-Lecturas nuevas: 0
+2026-12-25T17:39:37.963Z
+society
+  publicada: El Camino del Té y sus Tradiciones en Asia y el Mundo
+astronomy
+  publicada: El rover Curiosity y su récord histórico en Marte
+world-history
+  publicada: El maestro de la armonía en tiempos de caos
+events
+  publicada: La muralla de escudos frente a la caballería de Al-Ándalus
+latam-history
+  descartada (no pertenece al tema): https://es.wikipedia.org/wiki/Guerra_del_Pac%C3%ADfico
+  publicada: El efímero trono de Maximiliano y Carlota
+geography
+  publicada: El estrecho de Bering: geografía, historia y proyectos entre dos continentes
+economics
+  publicada: El derrumbe de las hipotecas que sacudió la economía mundial
+art
+  publicada: La última cena en la iconografía y el arte cristiano
+philosophy
+  publicada: La estructura de la justicia y el estado ideal en la obra de Platón
+feminism
+  publicada: La vida y el pensamiento de una pionera del feminismo
+environment
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/los-neandertales-retiraban-la-carne-de-sus-muertos-pero-no-como-alimento
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/el-pez-cebra-apunta-a-nuevas-regiones-del-adn-implicadas-en-malformaciones-oculares
+  nada útil en https://www.agenciasinc.es/feed/Tierra (1 demasiado cortas)
+  publicada: La fuga tóxica en Bhopal
+psychology
+  publicada: Los orígenes y la evolución del psicoanálisis
+inventions
+  publicada: La captura de la luz
+technology
+  publicada: Juguetes con inteligencia artificial y el desarrollo infantil
+science
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/ahora-cuesta-mas-que-antes-que-toque-el-gordo-de-navidad
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/encuestas-recuentos-y-reparto-de-escanos-las-elecciones-en-la-clase-de-matematicas
+  nada útil en https://www.agenciasinc.es/feed/Ciencia (5 demasiado cortas)
+  publicada: La fugaz sustancia del fuego en la historia de la ciencia
+Lecturas nuevas: 15
