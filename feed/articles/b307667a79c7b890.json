@@ -1,0 +1,45 @@
+{
+ "id": "b307667a79c7b890",
+ "categoryId": "philosophy",
+ "title": "Los tratados sobre la primera filosofía de Aristóteles",
+ "subtitle": "Un recorrido por el origen y el contenido de los textos que componen la Metafísica",
+ "eventDate": "Antigua Grecia",
+ "date": "2026-12-26T15:55:23.836Z",
+ "minutes": 5,
+ "generated": true,
+ "intro": "La obra atribuida a Aristóteles y conocida como Metafísica surge de tratados dispersos que Andrónico de Rodas agrupó tras los escritos de física. Esta disciplina aborda los primeros principios y las causas de las cosas, generando diversas interpretaciones a lo largo del tiempo entre los estudiosos.",
+ "sections": [
+  {
+   "title": "Orígenes de la primera filosofía",
+   "body": "El libro primero de la obra describe la llamada primera filosofía como un saber enfocado en los primeros principios y en las causas de las cosas. Quienes poseen este conocimiento son considerados sabios porque comprenden el porqué de los fenómenos, a diferencia de quienes solo actúan guiados por la memoria y las sensaciones directas. Con este fundamento, los sabios se encuentran mejor preparados para mandar.\n\nAntes de examinar el concepto del ser, Aristóteles analiza los axiomas del razonamiento en el mismo libro. Sostiene que el principio de no contradicción constituye el cimiento más seguro para el pensamiento. Asimismo, expone su conocida teoría sobre las cuatro causas y revisa de manera breve las aportaciones de los pensadores anteriores, desde Tales hasta Platón.\n\nEl segundo libro plantea una posible objeción acerca del modo en que se adquieren los primeros principios y la sabiduría. Aristóteles responde que postular una cadena causal infinita resulta absurdo. Por lo tanto, concluye que debe existir una causa inicial que no haya sido originada por sí misma, idea que retoma posteriormente al argumentar sobre la existencia de una divinidad."
+  },
+  {
+   "title": "El estudio del ser y sus sentidos",
+   "body": "El libro cuarto introduce la noción de analogía y examina una ciencia que estudia lo que es en tanto que algo que es, junto con los atributos que le pertenecen por sí mismo. El autor aclara que esta disciplina no coincide con las ciencias particulares, ya que estas últimas se limitan a seccionar una parcela concreta de la realidad, mientras que la ontología abarca el campo más extenso.\n\nLa constitución de esta ciencia universal tropieza con la dificultad de que el verbo ser y sus derivados se emplean en múltiples sentidos en el discurso. Frente a posturas anteriores, Aristóteles reconoce la polisemia de estos términos y señala que no poseen una univocidad estricta. Para explicar la conexión entre sus diversos significados, recurre al ejemplo del término sano aplicado a distintos ámbitos.\n\nA pesar de no constituir un género unívoco, las diferentes significaciones del ser poseen una unidad peculiar derivada de su referencia común hacia un punto central. Este término fundamental y primero es la entidad o sustancia, motivo por el cual la filosofía primera se ocupa de manera prioritaria de aquello que es primero en el ámbito de lo real."
+  },
+  {
+   "title": "Clasificación de saberes y léxico filosófico",
+   "body": "El libro quinto funciona como un diccionario de léxico filosófico que recopila definiciones de alrededor de treinta términos clave, tales como causa, naturaleza y unidad. En este apartado se retoma la distinción de las cuatro causas y se diferencia claramente entre la episteme, entendida como ciencia primera, y la téchne, referida al arte o la técnica.\n\nEl libro séptimo centra su objetivo en la sustancia como el tipo primario de ser que la filosofía debe comprender. Tras examinar diversas opciones como la esencia, el universal platónico, el género y la materia, se descarta que la materia última pueda considerarse sustancia por carecer de propiedades propias, destacando en cambio la combinación de materia y forma."
+  },
+  {
+   "title": "Acto, potencia y movimiento",
+   "body": "El libro noveno se propone definir los conceptos de acto y potencia, dedicando los primeros capítulos a la potencialidad. Este término se interpreta como un principio de cambio presente en otra cosa o en uno mismo en tanto que otro. Posteriormente, el análisis avanza hacia la actualidad para explicar cómo se transforma la realidad.\n\nEl movimiento es entendido por el autor como el paso de la potencia al acto mediante la acción de las causas. Este proceso de actualización representa un estado completado de aquello que poseía el potencial de serlo. Aristóteles establece distinciones temporales entre la realidad y la potencialidad frente a las distinciones sincrónicas entre materia y forma.\n\nHacia el final de la obra, el libro duodécimo distingue tres tipos de sustancias: la sensible y perecedera sujeta a cuatro clases de cambios, la sensible y eterna que solo experimenta cambios de lugar, y la sustancia inmóvil identificada con lo divino. Aquí se describe al primer motor como una causa inmaterial, eterna e inalterable."
+  },
+  {
+   "title": "Críticas matemáticas y carácter de la obra",
+   "body": "Los libros decimotercero y decimocuarto abordan la filosofía de las matemáticas. En estos apartados se exponen diversas observaciones críticas dirigidas específicamente contra las teorías formuladas por Platón en relación con los objetos matemáticos, cerrando así el recorrido por los distintos tratados que componen el conjunto de la obra.\n\nDiversos investigadores han señalado el carácter asistemático e inconcluso de estos textos. Por ejemplo, Pierre Aubenque argumenta que el propio Aristóteles dejó la investigación abierta al percatarse de sus múltiples dificultades, convirtiéndose con el paso de los siglos en un programa destinado a dar inteligibilidad a un corpus heterogéneo.\n\nA lo largo de los libros tercero, cuarto y sexto se hacen patentes las dificultades y contradicciones que atraviesan los tratados. Estas problemáticas no llegan a resolverse de manera definitiva en el resto de los escritos, reflejando la complejidad de un proyecto que pretendía unificar el estudio del ser bajo una sola disciplina."
+  }
+ ],
+ "facts": [
+  "El libro quinto de la Metafísica contiene un glosario con definiciones de unos treinta términos clave como causa y naturaleza.",
+  "El término metafísica no fue acuñado por Aristóteles, sino por Andrónico de Rodas para ordenar los escritos posteriores a la física.",
+  "El filósofo Avicena encontró inspiración en el libro quinto de esta obra para redactar su propio libro de definiciones."
+ ],
+ "conclusion": "La Metafísica de Aristóteles perdura como un complejo conjunto de tratados que, a pesar de sus contradicciones internas y su carácter asistemático, sentó las bases para el estudio ontológico y teológico en la tradición filosófica occidental.",
+ "sources": [
+  {
+   "name": "Wikipedia: Metafísica (Aristóteles) (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Metaf%C3%ADsica_(Arist%C3%B3teles)"
+  }
+ ]
+}

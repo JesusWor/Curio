@@ -1,0 +1,45 @@
+{
+ "id": "c59dade633163e2c",
+ "categoryId": "economics",
+ "title": "La Flota de Indias y el comercio colonial",
+ "subtitle": "Historia del monopolio marítimo entre España y la Nueva España",
+ "eventDate": "1522-1778",
+ "date": "2026-12-26T16:49:28.903Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "El ataque de un corsario francés a los barcos de Hernán Cortés obligó a la corona española a proteger las travesías atlánticas mediante una flota armada, dando origen a un sistema de comercio que duró más de dos siglos y conectó a Europa con América y Asia.",
+ "sections": [
+  {
+   "title": "Orígenes y evolución de las travesías",
+   "body": "La monarquía hispánica instauró en 1522 un sistema de convoyes tras una orden de Carlos V. El objetivo principal era evitar los ataques piratas en el océano Atlántico y asegurar que las mercancías llegaran sin contratiempos a su destino americano.\n\nLos barcos salían inicialmente desde Sevilla y posteriormente desde Cádiz, haciendo escalas en puertos accesibles como Sanlúcar de Barrameda. El punto de llegada fundamental en el continente americano era el puerto de Veracruz, después de realizar una parada previa en la isla de La Habana.\n\nEsta organización experimentó cambios administrativos notables a lo largo de los años. En 1717 el rey Felipe V ordenó trasladar el monopolio a Cádiz, y el ciclo completo de este sistema de flotas concluyó de manera definitiva en el último tercio del siglo XVIII."
+  },
+  {
+   "title": "La primera red comercial global",
+   "body": "A partir de 1565 se estableció una conexión directa entre la Flota de Indias y el Galeón de Manila. Este barco realizaba viajes anuales entre las islas Filipinas y la Nueva España, creando una ruta de intercambio comercial sin precedentes entre Asia y América.\n\nLas mercancías obtenidas en los mercados asiáticos se encontraban con los productos europeos y americanos en la Feria de Xalapa. Allí se realizaban transacciones de gran magnitud que integraban la economía de tres continentes bajo el control de la corona.\n\nEl final de este rígido sistema comercial llegó cuando Carlos III promulgó un reglamento que suprimió el monopolio. Con esta medida se abrieron los puertos peninsulares a la navegación independiente hacia América, sustituyendo las grandes flotas por barcos de aviso."
+  },
+  {
+   "title": "Instituciones del monopolio mercantil",
+   "body": "La Corona de Castilla creó la Casa de la Contratación en Sevilla a principios del siglo XVI para controlar toda la actividad comercial con los territorios americanos. Esta entidad también funcionaba como escuela para pilotos y ejercía atribuciones de carácter judicial.\n\nDe manera paralela operaba el Consulado de Cargadores a Indias, fundado en la primera mitad del siglo XVI. Este organismo agrupaba a los comerciantes que operaban con el Nuevo Mundo y asumía tareas gremiales, financieras, administrativas y judiciales.\n\nAmbas instituciones experimentaron traslados geográficos a lo largo de su existencia. La sede institucional del consulado se ubicó primero en Sevilla y luego se mudó a Cádiz, donde permaneció activa hasta su posterior disolución en el siglo XIX."
+  },
+  {
+   "title": "Embarcaciones, pasajeros y mercancías",
+   "body": "Las travesías marítimas combinaban buques de guerra de la Real Armada Española con naves mercantes del consulado. Los barcos militares protegían el trayecto y transportaban a funcionarios de la administración imperial, eclesiásticos y miembros de la milicia.\n\nEn las embarcaciones mercantes viajaban además inmigrantes y personas esclavizadas de diversos orígenes. Estas últimas eran empleadas tanto en las labores de navegación como en las actividades productivas de las minas, las haciendas y el servicio doméstico americano.\n\nEl intercambio comercial incluía metales preciosos, tintes, cueros y especias desde América. En sentido contrario se enviaban desde Europa herramientas, libros, textiles de lujo, vino y mercurio, este último indispensable para el procesamiento de la plata."
+  },
+  {
+   "title": "El Real Tesoro y los impuestos",
+   "body": "Además del comercio operado por particulares, la flota transportaba a Europa los gravámenes destinados directamente a la monarquía. Entre ellos destacaba el quinto real, que correspondía a la quinta parte de los metales extraídos y separados en la Ciudad de México.\n\nLas embarcaciones también trasladaban préstamos y donativos monetarios entregados por corporaciones e individuos prominentes del virreinato. Estos recursos financieros se utilizaban para cubrir diversos costos vinculados con la defensa de los dominios imperiales.\n\nLa recaudación obtenida a través de estos impuestos permitía sostener el aparato burocrático de la corona española. Del mismo modo, servía para financiar los gastos militares generados por la protección territorial y las constantes confrontaciones bélicas en Europa."
+  }
+ ],
+ "facts": [
+  "La Flota de Indias se organizó de manera regular cada dos años desde Sevilla durante más de dos siglos.",
+  "El sistema combinaba el transporte atlántico con el Galeón de Manila para conectar América con Asia.",
+  "El Real Consulado de Cargadores a Indias mantuvo su sede en Cádiz hasta su disolución definitiva en 1868."
+ ],
+ "conclusion": "El sistema de la Flota de Indias estructuró el intercambio económico entre España y sus virreinatos americanos mediante un rígido monopolio institucional y militar, el cual canalizó metales preciosos y mercancías globales hasta su disolución a finales del siglo XVIII.",
+ "sources": [
+  {
+   "name": "Wikipedia: Flota de Indias (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Flota_de_Indias"
+  }
+ ]
+}

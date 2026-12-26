@@ -1,0 +1,45 @@
+{
+ "id": "50fc40a902c6423f",
+ "categoryId": "inventions",
+ "title": "La evolución y funcionamiento de los automóviles modernos",
+ "subtitle": "Un recorrido por la historia, las partes, los sistemas de propulsión y el impacto ambiental de los vehículos de motor",
+ "eventDate": "Siglo XX y siglo XXI",
+ "date": "2026-12-26T16:23:24.646Z",
+ "minutes": 5,
+ "generated": true,
+ "intro": "El automóvil es un vehículo motorizado con ruedas utilizado para el transporte de personas que ha transformado la vida cotidiana desde sus primeras funciones hasta la incorporación de tecnologías recientes enfocadas en la seguridad y el confort de los pasajeros.",
+ "sections": [
+  {
+   "title": "Definición y evolución general del automóvil",
+   "body": "El término automóvil proviene del griego y del latín, haciendo referencia a un vehículo autopropulsado destinado al transporte sin necesidad de carriles. En la actualidad, la mayoría de estos vehículos están equipados con un motor de combustión interna, aunque los modelos híbridos y eléctricos ganan terreno como intento de mitigación frente a la producción de gases de efecto invernadero.\n\nDurante las últimas décadas del siglo pasado, los automóviles incorporaron diversas funciones orientadas a la comodidad y a la seguridad de los pasajeros. Entre estas funciones destacan las bolsas de aire, el sistema de alarma antirrobo, el aire acondicionado, los elevalunas eléctricos, el sistema de posicionamiento global y las cámaras de asistencia.\n\nAdemás, en las primeras décadas del siglo XXI se generalizó la incorporación de sistemas avanzados de asistencia a la conducción conocidos como ADAS. Estas tecnologías utilizan sensores, cámaras y radares para mejorar la protección tanto de los ocupantes del vehículo como de los peatones y ciclistas en las vías públicas."
+  },
+  {
+   "title": "Métodos de propulsión y tipos de motores",
+   "body": "Los primeros motores empleados en las máquinas automóviles funcionaban con vapor. Su principio consistía en quemar un combustible, como leña o carbón, para calentar agua dentro de una caldera y generar una elevada presión que se transformaba en movimiento mediante un sistema de cilindros.\n\nActualmente, los motores más utilizados en la automoción son los de combustión interna, especialmente los alternativos tipo Otto y diésel, donde el combustible reacciona con el oxígeno del aire dentro de los cilindros. En este proceso termodinámico, parte de la energía liberada se transforma en energía mecánica.\n\nPor otro lado, los vehículos con accionamiento eléctrico consumen electricidad suministrada mediante baterías que realizan reacciones químicas de reducción y oxidación. Aunque ofrecen ventajas como la sencillez y la recuperación de energía al frenar, su principal desventaja radica en la corta autonomía y el tiempo de recarga."
+  },
+  {
+   "title": "Combustibles y alternativas energéticas",
+   "body": "Los combustibles más utilizados para accionar los motores provienen del petróleo y del gas natural, destacando la gasolina, el diésel, el gas licuado del petróleo y el gas natural comprimido. Asimismo, en algunos países se emplean biocombustibles como el bioetanol y el biodiésel obtenidos a partir de productos agrícolas u oleaginosas.\n\nExisten debates sobre la viabilidad energética de los biocombustibles y su competencia con la disponibilidad de tierras para cultivar alimentos. Sin embargo, el impacto sobre el ambiente y el precio de la comida depende directamente del insumo utilizado, siendo más sostenible la producción de etanol a partir de caña de azúcar.\n\nOtra fuente de energía analizada es el hidrógeno, considerado un vector energético que puede aprovecharse mediante un motor de combustión interna o una pila de combustible. Adicionalmente, se han investigado motores experimentales de aire comprimido, aunque su uso no resulta práctico porque consumen más energía en su generación de la que recuperan."
+  },
+  {
+   "title": "Clasificación técnica y datos comerciales",
+   "body": "Los vehículos automóviles se clasifican de acuerdo con normativas de homologación en distintas categorías. La categoría L agrupa a los vehículos de menos de cuatro ruedas, la categoría M comprende los vehículos destinados al transporte de personas, la categoría N abarca los transportes de mercancías y la categoría O incluye remolques y semirremolques.\n\nLos establecimientos comerciales que venden automóviles nuevos proporcionan catálogos con información técnica detallada para los compradores. Estos documentos incluyen datos sobre el tipo de motor, la cilindrada, la potencia máxima, el par motor y el tipo de sistema de alimentación de combustible o aire.\n\nAdemás de los datos mecánicos, los catálogos comerciales detallan las prestaciones del vehículo, tales como la velocidad máxima y los tiempos de aceleración. También especifican los consumos en distintos ciclos, las emisiones de carbono, las características de la transmisión, los frenos, las dimensiones de las ruedas y la capacidad de la cajuela."
+  },
+  {
+   "title": "Contaminación y normativas de emisiones",
+   "body": "La contaminación generada por los transportes representa un problema actual en el mundo, ya que aproximadamente el veintiséis por ciento de las energías primarias se destinan al transporte y este sector contribuye con el veintitrés por ciento de las emisiones de efecto invernadero. Por esta razón, diversas marcas han impulsado la electrificación con vehículos híbridos.\n\nEn Europa se implementaron etiquetas energéticas para informar sobre el nivel de contaminación de los automóviles. Los vehículos clasificados con las letras A y B emiten niveles reducidos de dióxido de carbono por debajo de los ciento veinte gramos por kilómetro, mientras que los clasificados con la letra G superan el doble de esa cantidad.\n\nLa sociedad JATO Dynamics evaluó el promedio de emisiones contaminantes por marca, situando a la empresa FIAT en el primer lugar de la investigación. Asimismo, la normativa europea introdujo regulaciones para reducir de manera paulatina los niveles medios permitidos de dióxido de carbono para cada fabricante de automóviles."
+  }
+ ],
+ "facts": [
+  "Los primeros motores utilizados en las máquinas automóviles fueron de vapor y funcionaban mediante el calentamiento de agua con leña o carbón dentro de una caldera.",
+  "La sociedad JATO Dynamics evaluó qué marcas producen en promedio los vehículos menos contaminantes, posicionando a FIAT en el primer lugar.",
+  "Existen prototipos de motores experimentales que funcionan con aire comprimido, aunque no resultan prácticos debido a que consumen más energía en su generación."
+ ],
+ "conclusion": "El automóvil se consolida como un complejo sistema tecnológico cuyo desarrollo histórico ha estado ligado a la búsqueda de mejores fuentes de energía y a la necesidad de atender los retos ambientales derivados de su uso masivo en la sociedad.",
+ "sources": [
+  {
+   "name": "Wikipedia: Automóvil (artículo destacado o bueno, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Autom%C3%B3vil"
+  }
+ ]
+}

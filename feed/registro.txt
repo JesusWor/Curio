@@ -1,2 +1,42 @@
-2026-12-25T19:16:27.187Z
-Lecturas nuevas: 0
+2026-12-26T16:52:26.355Z
+philosophy
+  publicada: Los tratados sobre la primera filosofía de Aristóteles
+psychology
+  publicada: La presión del grupo y la percepción visual
+inventions
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/C%C3%A1mara_oscura
+  publicada: La evolución y funcionamiento de los automóviles modernos
+world-history
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Alejandro_Magno
+  publicada: El renacer a orillas del Nilo: La civilización de los faraones
+geography
+  publicada: El coloso interior entre Europa y Asia
+science
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/ahora-cuesta-mas-que-antes-que-toque-el-gordo-de-navidad
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/encuestas-recuentos-y-reparto-de-escanos-las-elecciones-en-la-clase-de-matematicas
+  nada útil en https://www.agenciasinc.es/feed/Ciencia (5 demasiado cortas)
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Deriva_continental
+  publicada: La ciencia del calor y la energía
+environment
+  publicada: El musgo como esponja natural para rastrear la biodiversidad
+technology
+  publicada: Nuevas alternativas químicas para la producción sostenible de amoniaco
+society
+  publicada: Las rutas y el culto milenario del Camino de Santiago
+feminism
+  publicada: El origen y la evolución de la teoría feminista
+events
+  publicada: La crisis de la patata y la tragedia social de Irlanda
+latam-history
+  descartada (no pertenece al tema): https://es.wikipedia.org/wiki/Guerra_de_los_Mil_D%C3%ADas
+  publicada: El Grito de Lares y el primer intento separatista en Puerto Rico
+economics
+  publicada: La Flota de Indias y el comercio colonial
+art
+  descartada (no pertenece al tema): https://es.wikipedia.org/wiki/David
+  publicada: El mito de Laocoonte reinterpretado por el Greco en sus últimos años
+astronomy
+  descartada (solo 10 de 15 párrafos tienen respaldo): https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/
+  nada útil en https://www.nasa.gov/news-release/feed/ (6 demasiado cortas)
+  publicada: La aberración de la luz y el movimiento estelar
+Lecturas nuevas: 15

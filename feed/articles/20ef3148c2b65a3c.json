@@ -1,0 +1,45 @@
+{
+ "id": "20ef3148c2b65a3c",
+ "categoryId": "science",
+ "title": "La ciencia del calor y la energía",
+ "subtitle": "Un recorrido por los principios fundamentales de la termodinámica",
+ "eventDate": "siglo XIX",
+ "date": "2026-12-26T16:40:01.397Z",
+ "minutes": 5,
+ "generated": true,
+ "intro": "La termodinámica es la rama de la física que describe los estados de equilibrio termodinámico a nivel macroscópico. Constituye una teoría fenomenológica que estudia sistemas reales a partir de razonamientos deductivos, sin modelizar y siguiendo un método experimental. En esta disciplina se examinan los procesos de transferencia de calor entre cuerpos y la manera en que la materia se transforma en sus diferentes fases al reaccionar ante cambios de volumen, presión y temperatura.",
+ "sections": [
+  {
+   "title": "Orígenes y etimología del término",
+   "body": "La historia del nombre de esta disciplina resulta intrincada. Se escribió por primera vez como adjetivo con un guion intercalado y, entre 1854 y 1868, apareció como el sustantivo termodinámica para representar la ciencia de los motores térmicos generalizados. Diversos autores atribuyen su acuñación a distintas figuras clave del desarrollo científico de aquella época.\n\nEl biofísico estadounidense Donald Haynie afirma que el concepto fue acuñado en 1840 a partir de las raíces griegas therme, que significa calor, y dynamis, que significa poder. Por otro lado, Pierre Perrot señala que el término fue acuñado por James Joule en 1858 para designar la ciencia de las relaciones entre el calor y la energía.\n\nA pesar de la atribución a Joule, este investigador nunca utilizó dicho concepto en sus trabajos, sino que empleó la frase motor termodinámico perfecto. Hacia 1858, el término funcional comenzó a utilizarse formalmente en un artículo redactado por William Thomson sobre la teoría de Carnot."
+  },
+  {
+   "title": "Ramas principales de estudio",
+   "body": "El estudio de los sistemas termodinámicos se ha desarrollado en diversas ramas relacionadas que aplican modelos teóricos y experimentales a distintos tipos de sistemas. Entre ellas destaca la termodinámica clásica, que describe los estados de los sistemas en situación de casi equilibrio mediante propiedades macroscópicas y medibles desarrolladas durante el siglo XIX.\n\nOtra rama fundamental es la física estadística, también conocida como termodinámica estadística. Este campo surgió con el desarrollo de las teorías atómicas y moleculares entre finales del siglo XIX y principios del siglo XX, complementando a la termodinámica clásica con una interpretación de las interacciones microscópicas entre partículas individuales.\n\nAsimismo, dentro de la disciplina se distingue la termodinámica del equilibrio y la termodinámica de no equilibrio. Esta última se ocupa de sistemas que no se encuentran en equilibrio termodinámico, ya que la mayoría de los sistemas naturales están sujetos de forma continua a flujos de materia y energía con su entorno."
+  },
+  {
+   "title": "Los principios rectores de la disciplina",
+   "body": "La termodinámica se fundamenta en cuatro principios que describen el comportamiento de la energía y la materia en sistemas macroscópicos. El principio cero establece el equilibrio termodinámico, mientras que el primer principio aborda la conservación de la energía, afirmando que esta magnitud se puede intercambiar entre sistemas en forma de calor o trabajo.\n\nEn relación con el segundo principio, existen enunciados destacados como el de Clausius y el de Kelvin-Planck. El enunciado de Kelvin-Planck afirma la imposibilidad de construir una máquina térmica que, operando en un ciclo, convierta todo el calor absorbido en trabajo sin necesidad de expulsar calor de desecho al ambiente."
+  },
+  {
+   "title": "Sistemas y variables termodinámicas",
+   "body": "Un sistema se define como un conjunto de materia limitado por paredes reales o imaginarias impuestas por el observador. En la naturaleza se clasifican en abiertos, si intercambian masa y energía con los alrededores; cerrados, si solo intercambian energía; y aislados, cuando no existe intercambio ni de masa ni de energía.\n\nLas variables relacionadas con el estado interno de un sistema se denominan variables o coordenadas termodinámicas. Entre las principales se encuentran la masa, el volumen, la densidad, la presión y la temperatura, las cuales permiten describir la situación en la que se encuentra un determinado sistema termodinámico.\n\nPor su parte, las propiedades de los sistemas se clasifican en intensivas y extensivas. Las propiedades intensivas no dependen de la cantidad de sustancia ni del tamaño del sistema, mientras que las extensivas dependen de la cantidad de sustancia y son aditivas al dividir el sistema en varias partes."
+  },
+  {
+   "title": "Rendimiento, teoremas y aplicaciones",
+   "body": "Un concepto central en la ingeniería térmica es el rendimiento de las máquinas térmicas, el cual se define como la relación entre la energía de salida y la energía de entrada. En 1824, Nicolas Léonard Sadi Carnot demostró que el rendimiento de una máquina térmica con la máxima eficiencia posible depende únicamente de las temperaturas de los focos entre los que opera.\n\nEl rendimiento máximo corresponde al de una máquina térmica reversible, la cual constituye una idealización teórica. Cualquier máquina real construida tendrá un rendimiento menor que el de una máquina reversible que opere entre los mismos focos térmicos.\n\nLos conceptos y herramientas de la termodinámica describen cómo los sistemas reaccionan a los cambios en su entorno. Esto permite aplicar sus principios a una amplia variedad de ramas de la ciencia y de la ingeniería, abarcando desde motores, reacciones químicas y fenómenos de transporte hasta el estudio de los agujeros negros."
+  }
+ ],
+ "facts": [
+  "El físico James Joule fue señalado por Pierre Perrot como el creador del término termodinámica en 1858 para describir las relaciones entre el calor y la energía, aunque Joule nunca utilizó realmente dicha palabra en sus escritos.",
+  "El físico James Clerk Maxwell señaló en 1872 que el principio cero de la termodinámica permite medir la temperatura mediante el uso de cuerpos que se encuentran en equilibrio térmico entre sí.",
+  "El universo es considerado dentro de esta disciplina como un sistema aislado perfecto, ya que la variación total de su energía es igual a cero."
+ ],
+ "conclusion": "La termodinámica se consolida como una de las disciplinas científicas más robustas de la física al explicar mediante un riguroso aparato formal los intercambios de calor, energía y trabajo en la materia. Desde sus raíces históricas en el estudio de los motores térmicos hasta sus complejas aplicaciones contemporáneas en ingeniería y astrofísica, sus principios rigen la comprensión de los procesos macroscópicos que ocurren en la naturaleza.",
+ "sources": [
+  {
+   "name": "Wikipedia: Termodinámica (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Termodin%C3%A1mica"
+  }
+ ]
+}

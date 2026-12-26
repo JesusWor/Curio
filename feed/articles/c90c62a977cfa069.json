@@ -1,0 +1,45 @@
+{
+ "id": "c90c62a977cfa069",
+ "categoryId": "psychology",
+ "title": "La presión del grupo y la percepción visual",
+ "subtitle": "Una revisión de los experimentos de Solomon Asch sobre la conformidad social en la década de 1950.",
+ "eventDate": "Década de 1950",
+ "date": "2026-12-26T16:04:52.876Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "En un aula universitaria, un grupo de estudiantes observa varias líneas dibujadas en tarjetas para determinar su longitud. Lo que parece una simple prueba de visión es en realidad un montaje diseñado por el psicólogo Solomon Asch para medir hasta qué punto la presión de la mayoría puede obligar a una persona a negar lo que sus propios ojos están viendo claramente.",
+ "sections": [
+  {
+   "title": "El diseño de la prueba de visión",
+   "body": "El investigador Solomon Asch ideó una metodología para observar cómo las personas reaccionan ante situaciones donde la opinión general contradice la realidad objetiva. El objetivo principal era estudiar las condiciones que inducen a los individuos a permanecer independientes o a someterse a las presiones grupales.\n\nDurante las sesiones, se reunía a un grupo de entre 7 y 9 estudiantes en un aula. Se les mostraban dos tarjetas: una con una línea vertical y otra con tres líneas verticales de distinta longitud, debiendo indicar cuál de estas últimas coincidía con la primera."
+  },
+  {
+   "title": "El desarrollo de las sesiones",
+   "body": "El procedimiento completo constaba de 18 comparaciones de tarjetas. Los cómplices recibieron la instrucción previa de ofrecer respuestas incorrectas en 12 de esas ocasiones para medir el impacto en la decisión del participante genuino.\n\nEn las dos primeras pruebas, tanto los cómplices como el sujeto crítico respondieron de manera correcta y unánime. Sin embargo, a partir de la tercera prueba, los colaboradores comenzaron a señalar de forma intencional una opción errónea.\n\nAnte las respuestas equivocadas del grupo, el participante experimentaba desconcierto. Aunque al inicio intentaba mantenerse firme, la repetición constante de la mentira provocaba que muchos terminaran cediendo a la presión colectiva."
+  },
+  {
+   "title": "Resultados cuantitativos del estudio",
+   "body": "El estudio se llevó a cabo con un total de 123 participantes distintos. Los datos revelaron que, bajo condiciones normales y sin presión de grupo, las personas se equivocaban en estas mediciones apenas el 1 por ciento de las veces.\n\nLa introducción de la presión grupal elevó el porcentaje de errores hasta el 36.8 por ciento. La variabilidad entre los sujetos fue notable, ya que las reacciones dependieron de cada individuo evaluado.\n\nSolamente un 5 por ciento de los sujetos se adaptó siempre a la opinión errónea de la mayoría, mientras que un 25 por ciento desafió siempre al grupo dando la respuesta correcta. El 75 por ciento restante falló al menos una vez."
+  },
+  {
+   "title": "Reacciones y variables de la conformidad",
+   "body": "A pesar de contestar acertadamente en varias ocasiones, muchos participantes manifestaron un malestar extremo. Un tercio de los sujetos se conformó con el punto de vista mayoritario cuando había al menos tres cómplices presentes.\n\nPor el contrario, aquellos individuos que realizaban las mediciones sin estar expuestos a la opinión de la mayoría no mostraban ninguna dificultad para identificar y señalar la respuesta correcta."
+  },
+  {
+   "title": "Comparaciones y conexiones históricas",
+   "body": "Por el contrario, en el experimento de Milgram los sujetos culpaban directamente al experimentador por las acciones cometidas durante la prueba, mostrando una atribución de responsabilidad diferente.\n\nLos hallazgos de Asch también han servido para aportar evidencia empírica a ideas presentes en obras de ficción como la novela 1984 de George Orwell, además de ilustrar antiguos conceptos históricos sobre pruebas de lealtad."
+  }
+ ],
+ "facts": [
+  "En circunstancias normales, sin la presión de la mayoría, los participantes solo daban una respuesta errónea el 1 por ciento de las veces.",
+  "Solo un 5 por ciento de los sujetos analizados se adaptó siempre a la opinión errónea que sostenía la mayoría de los cómplices.",
+  "Un 25 por ciento de los participantes desafió siempre la opinión de la mayoría y ofreció de forma consistente la respuesta objetivamente correcta."
+ ],
+ "conclusion": "Los trabajos experimentales conducidos por Solomon Asch demostraron que la presión del grupo ejerce una influencia considerable sobre el juicio individual, obligando en numerosas ocasiones a las personas a dudar de la realidad objetiva para adaptarse a una mayoría.",
+ "sources": [
+  {
+   "name": "Wikipedia: Experimento de Asch (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Experimento_de_Asch"
+  }
+ ]
+}
