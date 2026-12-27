@@ -1,0 +1,44 @@
+{
+ "id": "81fd017c71723c7f",
+ "categoryId": "philosophy",
+ "title": "La naturaleza humana bajo la lupa de David Hume",
+ "subtitle": "Un recorrido por las ideas centrales del Tratado de la naturaleza humana publicado en 1738",
+ "eventDate": "1738–1740",
+ "date": "2026-12-27T17:33:14.231Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "En el siglo XVIII, el filósofo escocés David Hume publicó una obra que pretendía transformar por completo el estudio del ser humano. Con una propuesta basada en la observación y la experiencia, el libro generó tanto rechazo inicial en Gran Bretaña como una profunda influencia posterior en pensadores de diversas épocas.",
+ "sections": [
+  {
+   "title": "El proyecto empírico y el método de la ciencia",
+   "body": "El libro se inscribe dentro de las corrientes del empirismo, el escepticismo y el naturalismo. En sus páginas iniciales, el autor plantea la necesidad de colocar la ciencia y la filosofía sobre una base completamente novedosa. Esta base consiste en realizar una investigación rigurosa y empírica centrada en la naturaleza humana.\n\nPara llevar a cabo este propósito, el pensador escocés tomó como modelo los grandes logros obtenidos por Isaac Newton dentro de las ciencias físicas. Su intención principal era introducir ese mismo método experimental de razonamiento en el estudio de la psicología humana.\n\nEl objetivo final al aplicar este método consistía en descubrir con precisión la extensión y la fuerza que posee la comprensión humana. De este modo, se buscaba entender los límites y las capacidades del pensamiento mediante la observación directa de los procesos mentales."
+  },
+  {
+   "title": "El origen del conocimiento y las percepciones",
+   "body": "Dentro de su teoría sobre el conocimiento, el autor afirma de manera categórica que todo el saber humano proviene de los sentidos. Ninguna idea surge en la mente sin haber pasado antes por una experiencia sensorial previa que le sirva de origen.\n\nA partir de este principio, las percepciones de la mente se dividen en dos categorías principales que se diferencian por su intensidad. Las impresiones son aquellas percepciones que penetran con mayor fuerza y violencia en la conciencia, abarcando las sensaciones, pasiones y emociones.\n\nEn contraste directo con las impresiones, las ideas se definen como imágenes débiles que surgen en el pensamiento y en el razonamiento. Estas copias desvaídas actúan en nuestra mente cuando recordamos o reflexionamos sobre las sensaciones experimentadas previamente."
+  },
+  {
+   "title": "Las pasiones y el problema de la inducción",
+   "body": "Frente a las posturas defendidas por los filósofos racionalistas, el autor argumenta que el comportamiento humano está gobernado primordialmente por las pasiones y no por la razón. La conducta responde a impulsos emotivos más que a cálculos intelectuales.\n\nAsimismo, la obra expone el conocido problema de la inducción al sostener que el razonamiento inductivo y la creencia en la causa y el efecto no pueden justificarse lógicamente mediante la razón pura. No existe una demostración racional estricta que pruebe la necesidad absoluta de una causa.\n\nDebido a la imposibilidad de demostrar racionalmente la causalidad, la fe que depositamos en la inducción y en la conexión entre causa y efecto resulta ser únicamente el producto del hábito mental y de la costumbre acumulada a lo largo del tiempo."
+  },
+  {
+   "title": "La moralidad y el problema del ser al deber ser",
+   "body": "En el terreno de la ética, el libro destaca la existencia de una gran diferencia entre las proposiciones descriptivas, que señalan lo que es, y las proposiciones prescriptivas, que indican lo que debe ser. Esta distinción señala que muchos escritores solían mezclar ambos planos indebidamente al justificar sus argumentos morales.\n\nComo parte de su defensa de una postura emotivista, el filósofo sostiene que la moral se fundamenta en el sentimiento y en la pasión en lugar de apoyarse en la razón. Las reglas morales surgen de las reacciones emotivas ante los motivos y las acciones de las personas.\n\nA raíz de esta subordinación de lo racional ante lo emotivo, la obra incluye una de sus declaraciones más célebres al afirmar que la razón es y solo debe ser esclava de las pasiones. La razón resulta totalmente impotente para producir o prevenir acciones por sí misma."
+  },
+  {
+   "title": "La identidad personal y el libre albedrío",
+   "body": "El texto también aborda cuestiones relativas a la identidad personal y ofrece un análisis dentro del debate sobre el libre albedrío. Al intentar examinar introspectivamente aquello que llamamos yo mismo, el autor se encuentra únicamente con percepciones particulares y pasajeras.\n\nDebido a la imposibilidad de captar un núcleo permanente, la mente se describe como un conjunto o una colección formada por diferentes percepciones que se suceden con extrema rapidez en un flujo constante.\n\nComo consecuencia de este flujo incesante de impresiones e ideas, el autor concluye que la continuidad e identidad que los seres humanos solemos atribuir a la mente y al propio hombre no es real, sino una construcción de carácter ficticio."
+  }
+ ],
+ "facts": [
+  "Diversos filósofos contemporáneos han destacado la enorme relevancia de este tratado, al punto de que Isaiah Berlin afirmó que ningún hombre ha influido en la historia de la filosofía de una manera tan profunda o perturbadora.",
+  "Por su parte, el pensador Jerry Fodor calificó el texto de Hume como el documento fundador de la ciencia cognitiva y llegó a describirlo como el filósofo más importante de habla inglesa."
+ ],
+ "conclusion": "La obra de David Hume logró redefinir los cimientos de la reflexión filosófica al desplazar el protagonismo de la razón pura hacia el análisis empírico de la experiencia, las pasiones y la naturaleza humana, dejando un legado perdurable en el pensamiento occidental.",
+ "sources": [
+  {
+   "name": "Wikipedia: Tratado de la naturaleza humana (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Tratado_de_la_naturaleza_humana"
+  }
+ ]
+}

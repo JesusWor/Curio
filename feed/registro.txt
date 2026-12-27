@@ -1,2 +1,46 @@
-2026-12-26T17:59:41.795Z
-Lecturas nuevas: 0
+2026-12-27T17:44:32.650Z
+technology
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/desaparece-la-mancha-oleosa-del-buque-con-7-000-toneladas-de-gasoleo-mientras-se-estudia-su-remolque
+  publicada: El debate sobre los límites de la inteligencia artificial
+psychology
+  publicada: El reflejo de la autoestima en la mente
+feminism
+  publicada: La abadesa alemana que expandió los límites femeninos en la Edad Media
+geography
+  publicada: El Volga: el coloso fluvial de Europa
+astronomy
+  descartada (la introducción no tiene respaldo): https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/
+  nada útil en https://www.nasa.gov/news-release/feed/ (6 demasiado cortas)
+  descartada (la fuente no es adecuada): https://es.wikipedia.org/wiki/Piedra_de_Rosetta
+  descartada (no pertenece al tema): https://es.wikipedia.org/wiki/Calendario_gregoriano
+  publicada: El legado astronómico de Hiparco de Nicea
+society
+  descartada (la fuente no es adecuada): https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_Octubre
+  publicada: El origen y la evolución de la escritura cirílica
+world-history
+  publicada: El fin de los imperios en el continente africano
+latam-history
+  publicada: La Noche de Tlatelolco y el Movimiento Estudiantil
+philosophy
+  publicada: La naturaleza humana bajo la lupa de David Hume
+environment
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/los-neandertales-retiraban-la-carne-de-sus-muertos-pero-no-como-alimento
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/el-pez-cebra-apunta-a-nuevas-regiones-del-adn-implicadas-en-malformaciones-oculares
+  nada útil en https://www.agenciasinc.es/feed/Tierra (1 demasiado cortas)
+  publicada: La transformación global de los bosques y sus efectos ambientales
+science
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/ahora-cuesta-mas-que-antes-que-toque-el-gordo-de-navidad
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/encuestas-recuentos-y-reparto-de-escanos-las-elecciones-en-la-clase-de-matematicas
+  nada útil en https://www.agenciasinc.es/feed/Ciencia (5 demasiado cortas)
+  publicada: La antigua práctica de la alquimia
+events
+  publicada: La Noche en que Cayó el Muro de Berlín
+economics
+  publicada: La sacudida del oro negro
+inventions
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/C%C3%A1mara_oscura
+  descartada (la introducción no tiene respaldo): https://es.wikipedia.org/wiki/M%C3%A1quina_de_coser
+  publicada: La invención del sello postal y su historia
+art
+  publicada: La historia y el arte detrás del David de Miguel Ángel
+Lecturas nuevas: 15

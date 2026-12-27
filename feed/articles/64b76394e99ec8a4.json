@@ -1,0 +1,45 @@
+{
+ "id": "64b76394e99ec8a4",
+ "categoryId": "inventions",
+ "title": "La invención del sello postal y su historia",
+ "subtitle": "Cómo el sistema de correos cambió para siempre con el pago previo y el diseño de Rowland Hill",
+ "eventDate": "1840",
+ "date": "2026-12-27T17:42:47.556Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "El sello postal surgió como un comprobante del pago previo de los envíos efectuados por correo en forma de etiqueta. Su historia está ligada a una reforma postal británica y a una anécdota protagonizada por el profesor Rowland Hill en Escocia.",
+ "sections": [
+  {
+   "title": "El sistema antiguo y la propuesta de reforma",
+   "body": "Antes de la reforma postal, el funcionamiento del correo era diferente y el pago recaía en el destinatario. Las tarifas dependían de los kilómetros recorridos en lugar del peso real de la correspondencia.\n\nRowland Hill propuso un cambio radical en el modelo existente. Defendió que el envío debía ser abonado por el remitente mediante una tarifa uniforme calculada en función del peso y no de la distancia.\n\nUna anécdota popular sobre un viaje de Hill a Escocia ilustra los problemas de aquel sistema antiguo. En el relato, una mujer no podía pagar el rescate de una carta hasta que el profesor decidió costearla."
+  },
+  {
+   "title": "El origen del mito y la intervención oficial",
+   "body": "La anécdota de la posadera fue recogida en diversos medios y publicaciones a lo largo del tiempo, como en un magacín francés y en diccionarios de la época.\n\nA pesar de su popularidad, Eugène Vaillé afirmó que la historia fue desmentida por el propio Rowland Hill en sus memorias. No obstante, refleja los problemas reales a los que se enfrentó la reforma del correo.\n\nTras la publicación del folleto Post Office Reform de Hill, se creó un comité en la Cámara de los Comunes en 1837 para estudiar los sistemas de franqueo."
+  },
+  {
+   "title": "El nacimiento del Penny Black",
+   "body": "En 1839 se dictó una providencia que autorizó al Tesoro a regular el franqueo previo. El Gobierno se encargó de emitir sobres timbrados y sellos adhesivos diseñados por Hill.\n\nEl primer sello postal del mundo fue el Penny Black de la reina Victoria, puesto en circulación el 6 de mayo de 1840. Mostraba el perfil de la monarca y la palabra Postage.\n\nEl éxito del nuevo sistema postal fue rotundo y el número de cartas se triplicó en apenas una semana. Debido a esto, Rowland Hill fue nombrado director de Correos del Reino Unido."
+  },
+  {
+   "title": "Métodos de impresión y evolución material",
+   "body": "La fabricación de los sellos postales requiere procesos complejos de impresión. Entre los métodos tradicionales se encuentran el huecograbado, la tipografía y la litografía.\n\nAdemás de los diseños y las técnicas de impresión, la forma de los sellos experimentó variaciones tempranas. Gran Bretaña emitió un sello octogonal en 1847 y la colonia de El Cabo introdujo uno triangular en 1853.\n\nLas características principales de un sello incluyen el país emisor, el dentado, los márgenes, el pie de imprenta, la imagen, el valor facial y el color."
+  },
+  {
+   "title": "Falsificaciones, errores y coleccionismo",
+   "body": "Durante la impresión pueden producirse fallos y errores. Algunos defectos menores crean variedades coleccionables, mientras que otros errores mayores, como centros invertidos, elevan el valor de la pieza.\n\nLos sellos también han sido objeto de falsificaciones y fraudes orientados tanto al uso postal como al engaño a coleccionistas. Falsificadores conocidos utilizaron diversas técnicas para imitar piezas valiosas.\n\nEl coleccionismo de sellos, conocido como filatelia, se practica en todo el mundo. Puede ser un pasatiempo accesible o una actividad formal en la que se invierten grandes sumas buscando piezas raras."
+  }
+ ],
+ "facts": [
+  "El primer sello postal de la historia fue el Penny Black, emitido el 6 de mayo de 1840 y diseñado con el perfil de la reina Victoria.",
+  "El sistema postal ideado por Rowland Hill provocó que el número de cartas se triplicara en una sola semana tras su lanzamiento.",
+  "Gran Bretaña es el único país del mundo exento de incluir su nombre en alfabeto latino en los sellos postales internacionales, ya que fue el primero en emitirlos."
+ ],
+ "conclusion": "La invención del sello postal transformó radicalmente las comunicaciones y dio origen a la filatelia, convirtiendo un simple comprobante de pago en un objeto de estudio, colección y patrimonio cultural en todo el mundo.",
+ "sources": [
+  {
+   "name": "Wikipedia: Sello postal (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Sello_postal"
+  }
+ ]
+}

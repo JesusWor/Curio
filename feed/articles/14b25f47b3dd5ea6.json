@@ -1,0 +1,44 @@
+{
+ "id": "14b25f47b3dd5ea6",
+ "categoryId": "psychology",
+ "title": "El reflejo de la autoestima en la mente",
+ "subtitle": "Una mirada al sesgo de autoservicio y la forma en que explicamos los éxitos y los fracasos",
+ "date": "2026-12-27T16:50:02.817Z",
+ "minutes": 5,
+ "generated": true,
+ "intro": "Imagina a un conductor en una carretera cualquiera que piensa que maneja mejor que el resto de las personas. Este curioso fenómeno mental cotidiano es una muestra de cómo funciona nuestra percepción cuando evaluamos nuestras capacidades. A través de la teoría de la atribución, la psicología estudia este mecanismo en el cual las personas se apropian de los logros y apartan los tropiezos.",
+ "sections": [
+  {
+   "title": "Orígenes y definición del fenómeno",
+   "body": "El concepto conocido como sesgo de autoservicio aparece cuando un individuo se adjudica el mérito de sus victorias, pero rechaza la responsabilidad de sus derrotas. Dale Miller y Michael Ross fueron los primeros en sugerir este particular sesgo en la atribución de los actos. Asimismo, esta conducta surge debido a un sesgo estadístico donde la gente cree que supera el promedio en diversas áreas gracias a su propia autoestima.\n\nEntre los investigadores y autores también se le llama tendencia autofavorable o, de manera coloquial, sesgo egoísta. Esta denominación describe la actitud con la que cada persona encara el resultado de sus propias acciones cotidianas. Las personas suelen inclinarse por una atribución interna cuando alcanzan un triunfo, mientras que optan por una atribución externa al sufrir un tropiezo.\n\nLos efectos de este comportamiento provocan que la mayoría de los individuos conserven una buena opinión de sí mismos y una alta autoestima. Por ejemplo, un estudiante que obtiene una calificación alta dirá que fue por su inteligencia y esfuerzo, mientras que otro con una nota baja culpará al profesor. Cuando alguien recurre a causas externas para justificar un resultado negativo, se le conoce como auto-handicap."
+  },
+  {
+   "title": "La protección de la autoestima",
+   "body": "De acuerdo con las explicaciones motivacionales, el sesgo egoísta opera impulsado por un profundo deseo de resguardar la propia autoestima. Las investigaciones señalan que las causas de los resultados negativos se vinculan con carencias personales que a su vez se han relacionado con la depresión. Esto ocurre debido precisamente a la función protectora que cumple la autoestima dentro de este sesgo.\n\nAdemás, este sesgo guarda una fuerte conexión con la ilusión de control. Los individuos interpretan sus experiencias como el producto de factores tanto internos como externos. De este modo, logran obtener una mayor sensación de poder sobre el resultado final de las acciones que llevan a cabo en su vida diaria.\n\nUn claro ejemplo de esta ilusión se observa cuando un empresario incrementa sus beneficios económicos y atribuye dicho éxito a sus habilidades de manejo y técnicas, dejando de lado los factores externos. Esto le otorga una falsa sensación de control al pensar que sus capacidades le permiten aumentar las ganancias de manera constante."
+  },
+  {
+   "title": "La excepción en cuadros depresivos",
+   "body": "Resulta relevante mencionar el caso de las personas que padecen depresión, ya que a este sector de la población no les afecta ni el sesgo egoísta ni la ilusión de control. Los autores indican que estas personas no necesitan activar mecanismos para proteger su autoestima.\n\nLa razón principal por la cual este grupo no experimenta el sesgo se debe a que su nivel de autoestima ya se encuentra muy bajo. En consecuencia, las dinámicas mentales de autoprotección descritas en la teoría de la atribución no se manifiestan de la misma manera que en el resto de la población."
+  },
+  {
+   "title": "Evidencia experimental y social",
+   "body": "Diversos estudios han documentado este comportamiento en diferentes contextos sociales. Por ejemplo, en 1979, Ross y Sicoly realizaron experimentos donde descubrieron que la mayoría de los jóvenes canadienses sobrestimaban el tiempo que dedicaban a las labores domésticas, mientras subestimaban el esfuerzo de sus propias parejas.\n\nOtro ámbito donde se observa este fenómeno es en los procesos de separación legal. Un estudio realizado por Gray y Silver en 1990 demostró que las parejas que se encuentran en un proceso de divorcio suelen culpar directamente a sus ex cónyuges de haber provocado la ruptura.\n\nEn el entorno laboral también se manifiesta esta tendencia. Los empresarios suelen señalar a sus subordinados cuando los resultados de la compañía no son óptimos, en contraste con los trabajadores, quienes tienden a explicar sus propias situaciones basándose en las circunstancias del entorno."
+  },
+  {
+   "title": "Crisis económicas y emociones",
+   "body": "Un análisis empírico desarrollado por Keusch, Bollen y Hassink investigó el impacto de la crisis económica en la administración corporativa. Los investigadores compararon cartas dirigidas a accionistas de empresas europeas muy capitalizadas en periodos de crisis y sin crisis, concluyendo que los directivos adoptan actitudes más egoístas durante las recesiones.\n\nEl estudio determinó que en situaciones de crisis las cartas presentan actitudes más egoístas porque los directivos hacen referencia a condiciones económicas externas para presentarse de forma positiva. Aunque no existe evidencia clara de si este comportamiento ocurre de manera intencional o inconsciente, estas cartas son determinantes en las asignaciones de capital.\n\nFinalmente, la investigación liderada por Martin Coleman demostró que las emociones específicas influyen directamente en este sesgo. Mediante una prueba con 360 participantes con una edad promedio de 19 años, se comprobó que emociones como la culpa y la repugnancia tienen un efecto significativo en el sesgo egoísta."
+  }
+ ],
+ "facts": [
+  "La mayoría de los conductores encuestados en las observaciones sobre este sesgo consideran que manejan mejor que el promedio general.",
+  "Un experimento con jóvenes canadienses demostró que estos sobreestimaban el tiempo dedicado a las tareas domésticas frente al de sus parejas.",
+  "Un estudio con 360 participantes jóvenes confirmó que emociones particulares como la culpa y la repugnancia afectan el sesgo egoísta."
+ ],
+ "conclusion": "El sesgo de autoservicio actúa como un mecanismo psicológico cotidiano que protege nuestra autoestima al atribuir los triunfos al mérito personal y los fracasos a factores externos. Aunque se manifiesta de manera constante en la vida diaria, en el ámbito laboral y en situaciones de crisis económica, su ausencia en personas con depresión evidencia su función protectora original.",
+ "sources": [
+  {
+   "name": "Wikipedia: Sesgo de autoservicio (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Sesgo_de_autoservicio"
+  }
+ ]
+}

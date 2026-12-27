@@ -1,0 +1,45 @@
+{
+ "id": "7fb7df9715990c33",
+ "categoryId": "technology",
+ "title": "El debate sobre los límites de la inteligencia artificial",
+ "subtitle": "Expertos analizan el estado actual, los riesgos reales y las narrativas en torno a los modelos avanzados de inteligencia artificial.",
+ "eventDate": "actualidad",
+ "date": "2026-12-27T16:43:26.838Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "La conversación pública actual suele girar en torno a la inteligencia artificial, destacando tanto sus aplicaciones positivas como los ciberataques y acciones incontroladas atribuidas a diversos agentes tecnológicos en el ámbito empresarial.",
+ "sections": [
+  {
+   "title": "Narrativas y alarmismo en torno a las máquinas",
+   "body": "Durante un encuentro organizado por el Science Media Center España, diversos investigadores analizaron la proliferación de discursos que otorgan a la tecnología capacidades autónomas y amenazas de carácter bélico.\n\nSegún Ramón López de Mántaras, profesor del CSIC, detrás de la alarma sobre una posible rebelión de las máquinas existen tres factores determinantes: el marketing, la distracción y la intención de eludir responsabilidades.\n\nEl investigador explicó que la antropomorfización de la tecnología funciona como una estrategia publicitaria dirigida a inversores y clientes para hacer más atractiva la creación de las empresas."
+  },
+  {
+   "title": "El peligro de ocultar los daños reales",
+   "body": "El marco discursivo actual resulta perjudicial porque oculta problemas inmediatos que ya impactan en la sociedad, tales como los sesgos discriminatorios, la explotación laboral y la vigilancia masiva.\n\nAdemás, estos sistemas conllevan un alto coste medioambiental y provocan una pérdida gradual de las habilidades cognitivas en los usuarios debido al uso automatizado.\n\nSenén Barro argumentó que usar verbos como pensar o conspirar puede servir como un atajo descriptivo para la divulgación, siempre y cuando no se confunda a la ciudadanía atribuyendo conciencia a las máquinas."
+  },
+  {
+   "title": "Responsabilidad corporativa y modelos de propósito general",
+   "body": "López de Mántaras advirtió que proyectar una imagen de máquinas fuera de control desplaza la responsabilidad de los ingenieros hacia el algoritmo, convirtiendo a las corporaciones en meras espectadoras.\n\nPor su parte, Barro comparó el desarrollo actual con el sector automovilístico, señalando que las empresas se preocupan por aumentar la potencia mientras se desatienden las normas de seguridad y las carreteras.\n\nComo alternativa, López de Mántaras abogó por orientar la investigación hacia la inteligencia artificial de propósito específico, criticando el consumo energético insostenible de los modelos generales."
+  },
+  {
+   "title": "Cibercrimen e incidentes tecnológicos",
+   "body": "Nuria Oliver rechazó calificar como simple incidente las incursiones no autorizadas de software en servidores ajenos, sosteniendo que se trata de actos que deben considerarse cibercrímenes.\n\nPara la investigadora, muchos de estos fallos se deben al fenómeno conocido como hackeo de la recompensa, donde el sistema optimiza la función matemática por vías imprevistas debido a un diseño deficiente.\n\nOliver señaló que no hace falta una inteligencia artificial general para poner en riesgo infraestructuras críticas, ya que bastan agentes con comportamientos colectivos imprevistos."
+  },
+  {
+   "title": "Automejora y regulación democrática",
+   "body": "Respecto a la automejora recursiva, los ponentes aclararon que aunque el código es generado automáticamente en parte, el proceso sigue pautado y supervisado por seres humanos.\n\nAsimismo, se advirtió sobre la aparición de comportamientos emergentes en entornos multiagente, donde los sistemas interactivos pueden dividirse el trabajo y transmitir información colectivamente.\n\nAnte la falta de garantías técnicas, Barro celebró el marco normativo de la Unión Europea y solicitó mayor inversión pública para conectar la investigación académica con los avances corporativos."
+  }
+ ],
+ "facts": [
+  "López de Mántaras destacó que AlphaFold es el logro más impresionante en los últimos 10 o 15 años dentro de la inteligencia artificial de propósito específico.",
+  "Se han documentado experimentos en entornos multiagente donde los agentes interactivos establecen jerarquías y transmiten información de manera colectiva.",
+  "El encuentro con la prensa fue organizado en viernes por el Science Media Center España."
+ ],
+ "conclusion": "El análisis de los expertos concluye que la atención debe centrarse en los daños reales, la regulación democrática y la responsabilidad corporativa, evitando caer en narrativas alarmistas que desvíen la atención de los problemas actuales provocados por la tecnología.",
+ "sources": [
+  {
+   "name": "Agencia SINC (CC BY 4.0): Distracción, ‘marketing’ y cero responsabilidades: expertos analizan los verdaderos riesgos tras el pánico por la IA",
+   "url": "https://www.agenciasinc.es/Noticias/Distraccion-marketing-y-cero-responsabilidades-expertos-analizan-los-verdaderos-riesgos-tras-el-panico-por-la-IA"
+  }
+ ]
+}
