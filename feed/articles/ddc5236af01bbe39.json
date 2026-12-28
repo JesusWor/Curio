@@ -1,0 +1,45 @@
+{
+ "id": "ddc5236af01bbe39",
+ "categoryId": "environment",
+ "title": "La colonización de la tortuga boba en el litoral mediterráneo",
+ "subtitle": "Un estudio revela cómo el cambio climático ha alterado las zonas de anidación de esta especie",
+ "eventDate": "2001-2023",
+ "date": "2026-12-28T21:09:22.887Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "Durante décadas, la costa mediterránea española se consideró demasiado fría para el desarrollo de la tortuga boba. Sin embargo, el calentamiento global está alterando esta realidad y permite a la ciencia observar un proceso de colonización en tiempo real. Un equipo de investigación analizó más de dos décadas de datos para entender cómo los nidos esporádicos dieron paso al establecimiento de una población reproductora activa en el litoral.",
+ "sections": [
+  {
+   "title": "Antecedentes y contexto de la especie",
+   "body": "Un equipo de investigación liderado por expertos de la Universitat de Barcelona y la Universitat Autònoma de Barcelona decidió estudiar este fenómeno. Los científicos reconstruyeron más de dos décadas de seguimiento a lo largo del litoral mediterráneo español abarcando el periodo entre 2001 y 2023.\n\nPara llevar a cabo este trabajo, el estudio publicado en la revista Proceedings of the National Academy of Sciences combinó datos biométricos con técnicas de genómica de alto rendimiento. El objetivo principal era rastrear la transición desde nidos esporádicos hasta el establecimiento de una población reproductora permanente."
+  },
+  {
+   "title": "Análisis de nidos y muestras genómicas",
+   "body": "Los investigadores analizaron un total de 69 nidos monitorizados a lo largo de 23 años. A partir de ellos, obtuvieron muestras genómicas de 330 crías y 13 hembras nidificantes. Esto elevó la muestra total a 343 individuos distribuidos en 57 nidos diferentes para su análisis detallado.\n\nLas puestas de esta especie ocurren habitualmente entre los meses de junio y agosto, mientras que los nacimientos se registran entre agosto y octubre. Los datos mostraron que cada puesta tuvo un tamaño medio de 95,3 huevos.\n\nAdemás del tamaño de las puestas, los registros indicaron una tasa media de eclosión del 53,7 por ciento. Asimismo, el análisis demostró que se generaron crías viables en el 91,5 por ciento de los casos analizados por los científicos."
+  },
+  {
+   "title": "Las tres fases del proceso de colonización",
+   "body": "El despegue de la nidificación estuvo relacionado con un cambio ambiental decisivo. A partir de 2010, las temperaturas de la arena en la costa mediterránea española comenzaron a superar de forma constante el umbral térmico necesario para la incubación de los huevos.\n\nEl umbral térmico se define como contar con al menos 35 días consecutivos con la arena a 25 grados centígrados a una profundidad de 40 centímetros. Con base en este patrón térmico y genético, los investigadores dividieron el proceso de colonización en tres fases diferenciadas.\n\nLa primera fase abarcó de 2001 a 2010 con nidificación esporádica e irregular. La segunda fase fue una colonización incipiente que culminó en 2015 con la primera hembra que puso varios nidos en una temporada. La tercera fase comenzó en 2016 con el regreso de una hembra remigrante."
+  },
+  {
+   "title": "Orígenes geográficos y diversidad genética",
+   "body": "Para conocer la procedencia de los ejemplares, los científicos compararon los genomas con una base de referencia internacional. Los resultados indicaron que el 86 por ciento de los nidos analizados tenían un origen exclusivamente mediterráneo, procedentes sobre todo de Grecia.\n\nPor el contrario, únicamente dos nidos mostraron un origen exclusivo del Atlántico noroccidental, y ambos fueron puestos en 2023 por la misma hembra. Además, el estudio descubrió una elevada mezcla genética entre los diferentes ejemplares analizados.\n\nEl 52,6 por ciento de los nidos presentó indicios de hibridación entre distintos orígenes geográficos. Los investigadores señalan que esta mezcla podría incrementar la diversidad genética y la capacidad adaptativa de la nueva colonia ante los cambios ambientales."
+  },
+  {
+   "title": "Estimación poblacional y perspectivas futuras",
+   "body": "El análisis de parentesco permitió estimar que la población reproductora mínima en la costa mediterránea española está compuesta por 38 hembras y 43 machos. Los autores también identificaron varios eventos de renidificación y episodios de remigración en distintas temporadas.\n\nEl seguimiento espacial confirmó que las hembras muestran fidelidad al sitio de anidación. Aunque la distancia media entre los primeros nidos fue mayor, las puestas sucesivas se concentraron en una media de apenas 8,13 kilómetros de distancia.\n\nLos autores resumen que la ruptura ocasional de la fidelidad al lugar de nacimiento permite a estas especies establecer nuevas áreas de cría. Concluyen que mantener el seguimiento genómico será clave para detectar el regreso de hembras nacidas en España y orientar las estrategias de conservación."
+  }
+ ],
+ "facts": [
+  "El estudio analizó 69 nidos monitorizados a lo largo de 23 años, obteniendo muestras genómicas de 330 crías y 13 hembras nidificantes.",
+  "El 86 por ciento de los nidos analizados procedían de poblaciones mediterráneas, principalmente de Grecia.",
+  "La distancia media entre las puestas sucesivas de las hembras se concentró en apenas 8,13 kilómetros."
+ ],
+ "conclusion": "La investigación demuestra que el calentamiento global está facilitando la colonización de la tortuga boba en el Mediterráneo occidental. A través del análisis genómico y el seguimiento a largo plazo, la ciencia observa cómo una especie cambia sus hábitos de reproducción y establece nuevas poblaciones frente a las alteraciones ambientales.",
+ "sources": [
+  {
+   "name": "Agencia SINC (CC BY 4.0): Así colonizaron las tortugas bobas las playas españolas: impulsadas por el cambio climático",
+   "url": "https://www.agenciasinc.es/Noticias/asi-colonizaron-las-tortugas-bobas-las-playas-espanolas-impulsadas-por-el-cambio-climatico"
+  }
+ ]
+}

@@ -1,2 +1,47 @@
-2026-12-27T18:26:39.788Z
-Lecturas nuevas: 0
+2026-12-28T21:12:03.531Z
+astronomy
+  descartada (la fuente no es adecuada): https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/
+  descartada (la fuente no es adecuada): https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/
+  nada útil en https://www.nasa.gov/news-release/feed/ (6 demasiado cortas)
+  publicada: El camino de leche que reveló la estructura del firmamento
+inventions
+  publicada: La ciencia y la historia detrás de la espuma limpiadora
+events
+  publicada: El telescopio contra el dogma: el proceso y condena de Galileo
+world-history
+  publicada: Un choque de imperios en varios continentes
+science
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/ahora-cuesta-mas-que-antes-que-toque-el-gordo-de-navidad
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/encuestas-recuentos-y-reparto-de-escanos-las-elecciones-en-la-clase-de-matematicas
+  nada útil en https://www.agenciasinc.es/feed/Ciencia (5 demasiado cortas)
+  publicada: La arquitectura secreta de la herencia biológica
+latam-history
+  descartada (no pertenece al tema): https://es.wikipedia.org/wiki/Independencia_de_la_Argentina
+  descartada (no pertenece al tema): https://es.wikipedia.org/wiki/Guerra_del_Pac%C3%ADfico
+  publicada: La cuenta pendiente que desató cañonazos en Veracruz
+art
+  descartada (la fuente no es adecuada): https://es.wikipedia.org/wiki/Casablanca_(pel%C3%ADcula)
+  descartada (solo 10 de 15 párrafos tienen respaldo): https://es.wikipedia.org/wiki/El_grito
+  descartada (la introducción no tiene respaldo): https://es.wikipedia.org/wiki/La_balsa_de_la_Medusa
+  publicada: Del infierno de Dante al bronce universal de Rodin
+psychology
+  nada útil en Wikipedia (0 demasiado cortas)
+society
+  publicada: Un recorrido por la historia de la alimentación y la cultura culinaria
+economics
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Banco_de_Inglaterra
+  publicada: El cercamiento de tierras y el surgimiento del capitalismo
+philosophy
+  descartada (la introducción no tiene respaldo): https://es.wikipedia.org/wiki/Discurso_del_m%C3%A9todo
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Tratado_teol%C3%B3gico-pol%C3%ADtico
+  publicada: La defensa de Sócrates ante el tribunal de Atenas
+environment
+  publicada: La colonización de la tortuga boba en el litoral mediterráneo
+geography
+  publicada: La geografía y la historia del desierto de Atacama
+feminism
+  publicada: La defensa del intelecto femenino en la Nueva España
+technology
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/desaparece-la-mancha-oleosa-del-buque-con-7-000-toneladas-de-gasoleo-mientras-se-estudia-su-remolque
+  publicada: El dilema de frenar la inteligencia artificial
+Lecturas nuevas: 14
