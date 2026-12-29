@@ -1,0 +1,45 @@
+{
+ "id": "a6098af6e1aae75b",
+ "categoryId": "philosophy",
+ "title": "El debate filosófico sobre los universales y el nominalismo",
+ "subtitle": "Un recorrido por la doctrina que niega la existencia de objetos abstractos y universales",
+ "eventDate": "Edad Media",
+ "date": "2026-12-29T18:32:50.973Z",
+ "minutes": 5,
+ "generated": true,
+ "intro": "En el terreno de la metafísica, el nominalismo plantea que todo lo que existe en el mundo es particular y que los conceptos universales no tienen una existencia real. Esta postura surge como una respuesta directa al problema de los universales, un debate histórico sobre la naturaleza de las cosas compartidas que ha atravesado distintas épocas y culturas desde la antigüedad griega hasta la filosofía contemporánea.",
+ "sections": [
+  {
+   "title": "Orígenes en la filosofía antigua",
+   "body": "Los primeros antecedentes de la discusión se remontan a la antigua Grecia, donde Platón defendió una postura realista al postular la existencia de formas universales y abstractas separadas del mundo físico, como la belleza en sí misma. Frente a esta visión, los epicúreos comenzaron a perfilar ideas precursoras del nominalismo al considerar que los conceptos generales eran solo anticipaciones mentales derivadas de las sensaciones cotidianas.\n\nEl término universal proviene de la traducción de un concepto acuñado por Aristóteles, quien a pesar de rechazar las formas platónicas tampoco adoptó el nominalismo. Por su parte, los estoicos, especialmente Crisipo, fueron los primeros pensadores en describir de manera explícita argumentos de carácter nominalista dentro de la tradición filosófica clásica.\n\nEstas discusiones iniciales sentaron las bases para que el problema sobre la naturaleza de las palabras y los conceptos se trasladara a la Europa medieval, donde el debate adquiriría un papel central en la enseñanza y la teología. Las discrepancias entre posturas sobre qué representan los nombres marcaron el desarrollo del pensamiento occidental durante los siglos siguientes."
+  },
+  {
+   "title": "El desarrollo en la Edad Media",
+   "body": "Durante la Edad Media, el filósofo y teólogo francés Roscelino de Compiègne destacó como uno de los primeros defensores del nominalismo. Las ideas continuaron con Pedro Abelardo y alcanzaron su máxima influencia con Guillermo de Ockham, cuya versión del nominalismo se conoce a veces como conceptualismo, al proponer que los universales existen únicamente como conceptos dentro de la mente humana.\n\nGuillermo de Ockham argumentaba que solo existían los individuos y que no era necesario postular la existencia de entidades abstractas como la humanidad dentro de las personas. Este principio de economía explicativa, que evita asumir más entidades de las estrictamente necesarias, es conocido en la historia de la ciencia y la filosofía como la famosa navaja de Ockham.\n\nA pesar de su influencia, los críticos del conceptualismo medieval argumentaban que este enfoque solo respondía a una cuestión psicológica. Señalaban que si un concepto se aplica correctamente a varios individuos, debe existir alguna semejanza compartida entre ellos que justifique dicha clasificación, lo cual devolvía el debate al problema metafísico inicial."
+  },
+  {
+   "title": "Filosofía moderna y contemporánea",
+   "body": "En el periodo moderno, el nominalismo experimentó un renacimiento de la mano de pensadores como Thomas Hobbes y Pierre Gassendi, quienes recuperaron los argumentos sobre la naturaleza particular de la realidad. Estas posturas cuestionaron las explicaciones tradicionales basadas en esencias y abrieron paso a nuevas formas de entender el lenguaje y el conocimiento en Occidente.\n\nDentro de la filosofía analítica contemporánea, la doctrina ha sido defendida por autores como Rudolf Carnap, Nelson Goodman, H. H. Price y D. C. Williams. Estos pensadores han continuado explorando las implicaciones de rechazar los universales y han propuesto diferentes maneras de abordar el problema de la clasificación y la predicación.\n\nEstudiosos recientes como Michael Allen Gillespie han analizado cómo el nominalismo influyó profundamente en la configuración de la modernidad y la época contemporánea. Según este autor, al sostener que todo ser real es individual, el nominalismo alteró la forma en que el ser humano concibe el mundo y sus propias raíces culturales."
+  },
+  {
+   "title": "Perspectivas en la filosofía india",
+   "body": "La tradición filosófica de la India también presenta una división entre posturas realistas y nominalistas. Ciertas escuelas hindúes ortodoxas, como Purva Mimamsa, Nyāya y Vaiśeṣika, adoptaron el realismo al sostener que tanto el objeto individual percibido como la clase universal a la que pertenece existen de manera objetiva en la realidad.\n\nEn contraste con las escuelas ortodoxas, las corrientes budistas, en particular las escuelas Sautrāntika y Yogācāra, adoptaron una postura claramente nominalista. Desde su perspectiva, las palabras no se refieren a objetos verdaderos y existentes, sino únicamente a conceptos producidos en el intelecto que carecen de poderes causales reales.\n\nDentro de esta tradición, el pensador Dignāga formuló una teoría nominalista del significado conocida como apohavada o teoría de las exclusiones. Esta propuesta explicaba que las palabras se refieren a clases de objetos mediante la exclusión de otras entidades, de modo que la categoría de una vaca se define por todo aquello que no es."
+  },
+  {
+   "title": "Variantes y tipos de nominalismo",
+   "body": "Existen diversas variantes de nominalismo que van desde posturas extremas hasta enfoques cercanos al realismo. El nominalismo de predicados establece que un objeto posee una propiedad determinada si y solo si le corresponde un predicado específico, aunque sus críticos señalan que esto no ofrece una explicación metafísica suficiente de la similitud.\n\nOtra vertiente es el nominalismo de conceptos, que afirma que un particular tiene una propiedad si cae bajo un concepto mental determinado. Asimismo, el nominalismo de semejanza sostiene que los objetos comparten propiedades porque se asemejan adecuadamente a casos tomados como paradigma, como ocurre al clasificar diferentes deportes.\n\nFinalmente, la teoría de los tropos propone que existen casos particulares de propiedades, como el color verde específico de una prenda de vestir. Esta variante intenta explicar las semejanzas a nivel macroeconómico a partir de similitudes en un nivel micro y de relaciones de carácter causal."
+  }
+ ],
+ "facts": [
+  "El término nominalismo tiene su origen etimológico en la voz latina nomen, que significa nombre.",
+  "El filósofo John Stuart Mill expresó un resumen de la doctrina mediante el apotegma de que no existe nada general excepto los nombres.",
+  "En la teoría nominalista del significado llamada apohavada, la categoría de una vaca se define excluyendo aquello que no es, como los caballos o los elefantes."
+ ],
+ "conclusion": "El nominalismo se consolidó a lo largo de los siglos como una de las respuestas críticas más importantes frente al problema de la existencia de los universales. Al desplazar el foco desde las esencias abstractas hacia los objetos particulares y los conceptos mentales, esta corriente filosófica ha transformado de manera permanente la forma en que se analiza el lenguaje, el conocimiento y la realidad.",
+ "sources": [
+  {
+   "name": "Wikipedia: Nominalismo (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Nominalismo"
+  }
+ ]
+}

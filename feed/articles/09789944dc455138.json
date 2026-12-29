@@ -1,0 +1,45 @@
+{
+ "id": "09789944dc455138",
+ "categoryId": "geography",
+ "title": "La inmensa cuenca del océano Pacífico",
+ "subtitle": "Un recorrido por la geografía, la historia y las características del mar más grande de la Tierra.",
+ "eventDate": "1513",
+ "date": "2026-12-29T17:55:15.870Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "El océano Pacífico es el cuerpo de agua más extenso del planeta, cubriendo una tercera parte de la superficie global. Su inmensidad abarca miles de kilómetros, alberga una cantidad impresionante de islas y posee una historia marcada por exploraciones y profundas transformaciones culturales.",
+ "sections": [
+  {
+   "title": "Extensión y límites geográficos",
+   "body": "Este vasto océano se extiende desde las regiones árticas hasta los márgenes congelados de la Antártida. Cuenta con una anchura máxima ubicada a cinco grados de latitud norte y se comunica con el océano Atlántico mediante pasos naturales situados en el extremo austral americano, además del canal de Panamá.\n\nLa Organización Hidrográfica Internacional ha establecido diversas delimitaciones para dividir este enorme cuerpo de agua en Pacífico Norte y Pacífico Sur. Estas divisiones consideran fronteras con archipiélagos, mares marginales y continentes, aunque algunas modificaciones recientes aún generan debates internacionales.\n\nEn el fondo marino del Pacífico predominan planicies y profundas fosas como la de las Marianas. Asimismo, la región oriental cuenta con la cordillera Pacífica Este, mientras que los sedimentos encontrados en su mayoría son de origen pelágico o autigénico debido a la gran distancia de las costas."
+  },
+  {
+   "title": "Propiedades de las aguas y corrientes",
+   "body": "Las temperaturas del agua varían desde el punto de congelación en las zonas polares hasta alcanzar unos 29 grados Celsius cerca del ecuador. La salinidad también presenta contrastes notables determinados por la latitud y por la abundancia de precipitaciones en las áreas ecuatoriales.\n\nLa circulación superficial de las corrientes marinas se desplaza en el sentido de las agujas del reloj en el hemisferio boreal y en dirección contraria en el austral. Destacan corrientes cálidas como la de Kuroshio y sistemas de flujo frío como la corriente de California y la de Humboldt."
+  },
+  {
+   "title": "Clima y zonas atmosféricas",
+   "body": "El clima del Pacífico se divide en cinco regiones diferenciadas que incluyen las latitudes medias, los trópicos, la zona monzónica, la región de tifones y el ecuador. Salvo en el interior de grandes masas terrestres, este océano ejerce una influencia determinante sobre el clima circundante.\n\nCerca del ecuador, los vientos alisios constantes mantienen temperaturas relativamente estables durante todo el año. Por el contrario, en las latitudes medias los vientos contra-alisios generan modificaciones estacionales bastante marcadas tanto en el norte como en el sur.\n\nEn el sector oeste se localiza la región del monzón, caracterizada por vientos estacionales que provocan épocas de abundantes lluvias. Asimismo, los tifones frecuentes en el área occidental suelen ocasionar graves daños materiales en distintas islas y archipiélagos."
+  },
+  {
+   "title": "Rasgos geológicos y tectónicos",
+   "body": "Una de las características geológicas más destacadas es la línea de andesita, la cual separa la cuenca profunda de rocas ígneas básicas de los márgenes continentales compuestos por rocas ácidas. Esta línea marca la transición hacia arcos de islas y fosas submarinas.\n\nDentro del área delimitada por la línea de andesita se encuentran la mayoría de las fosas profundas y montañas volcánicas sumergidas. En esta zona central, las lavas basálticas fluyen de forma lenta para dar origen a diversos archipiélagos y cadenas de islas.\n\nPor el contrario, en el exterior de la línea de andesita el vulcanismo adquiere un carácter marcadamente explosivo. Es allí donde se localiza el Cinturón de Fuego del Pacífico, reconocido como la zona con mayor actividad volcánica en todo el planeta."
+  },
+  {
+   "title": "Historia, exploraciones y economía",
+   "body": "Durante los siglos siguientes, España estableció una amplia red de rutas comerciales, destacando el emblemático Galeón de Manila que unió América con Asia. Posteriormente, las potencias europeas intensificaron la exploración científica y la ocupación territorial decimonónica.\n\nEn la actualidad, la economía de la región se sustenta principalmente en la actividad pesquera, complementada por la extracción de recursos minerales y energéticos en zonas poco profundas. Además, las naciones del área han buscado proteger el entorno declarando zonas libres de armas nucleares."
+  }
+ ],
+ "facts": [
+  "El océano Pacífico contiene aproximadamente veinticinco mil islas, una cantidad superior a la de todos los demás océanos del mundo juntos.",
+  "En una zona del Pacífico Sur no existen islas ni tierra emergida en una extensión comprendida entre determinados meridianos y paralelos.",
+  "El cronista Antonio de Pigafetta documentó que algunas civilizaciones originarias del Pacífico creían inicialmente que eran los únicos habitantes de la Tierra."
+ ],
+ "conclusion": "El océano Pacífico se consolida no sólo como el accidente geográfico más extenso de la Tierra, sino también como un espacio fundamental de la historia humana, la dinámica climática y la biodiversidad marina a nivel mundial.",
+ "sources": [
+  {
+   "name": "Wikipedia: Océano Pacífico (artículo destacado o bueno, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Oc%C3%A9ano_Pac%C3%ADfico"
+  }
+ ]
+}

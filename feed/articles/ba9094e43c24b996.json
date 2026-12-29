@@ -1,0 +1,43 @@
+{
+ "id": "ba9094e43c24b996",
+ "categoryId": "astronomy",
+ "title": "El paso de Venus frente al disco solar",
+ "subtitle": "Historia y mediciones del tránsito astronómico",
+ "eventDate": "Siglos XVII al XIX",
+ "date": "2026-12-29T18:21:27.218Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "El tránsito de Venus ocurre cuando el planeta pasa de manera directa entre la Tierra y el Sol. Este evento es semejante a los eclipses solares de la Luna, pero la distancia y el tamaño aparente hacen que se vea solamente como un pequeño punto negro que cruza la cara visible del Sol durante un lapso de entre 5 y 8 horas.",
+ "sections": [
+  {
+   "title": "Frecuencia y periodicidad orbital",
+   "body": "Los tránsitos de Venus son sucesos astronómicos infrecuentes que siguen un patrón repetitivo cada 243 años. Se presentan en un par de tránsitos separados por 8 años entre ellos, mientras que para el siguiente par transcurre más de un siglo. Esta periodicidad se debe a que los períodos orbitales de la Tierra y Venus cumplen relaciones específicas de conmesurabilidad.\n\nLa órbita de Venus se encuentra inclinada 3,4 grados respecto a la órbita de la Tierra. Por esta razón, el planeta suele aparecer por encima o por debajo del Sol durante la llamada conjunción inferior. Los tránsitos ocurren cuando Venus alcanza la conjunción con el Sol cerca de sus nodos y cruza directamente entre ambos cuerpos celestes.\n\nEl patrón numérico de los tránsitos no es estático y puede cambiar con el tiempo debido a ligeras discrepancias en los momentos de conjunción. Por ejemplo, antes de 1518 los ciclos eran distintos y se prevé que el patrón actual cambie en el año 2846, lo cual demuestra que los intervalos de separación varían a muy largo plazo."
+  },
+  {
+   "title": "Observaciones en la Antigüedad y el Medievo",
+   "body": "En el pasado, diversas culturas como la india, la griega, la egipcia, la babilónica, la maya y la china observaron a Venus y registraron su movimiento. En Grecia se pensaba al principio que las apariciones matutinas y vespertinas eran objetos diferentes, hasta que se atribuyó a Pitágoras la idea de que se trataba del mismo planeta.\n\nPara las civilizaciones precolombinas, especialmente la maya, Venus tuvo gran relevancia. Los mayas lo llamaron con diversos nombres como gran estrella, estrella roja o estrella brillante, relacionándolo con una forma del dios Kukulkán. Aunque describieron su ciclo completo en documentos como el códice de Dresde, no dejaron mención de los tránsitos.\n\nLos astrónomos antiguos desarrollaron registros detallados de los cuerpos celestes sin contar con los instrumentos modernos. A pesar del profundo seguimiento que dieron al lucero matutino y vespertino, no existe evidencia documental de que hayan detectado el paso del planeta por el disco solar en aquellas épocas."
+  },
+  {
+   "title": "Los cálculos de Jeremiah Horrocks",
+   "body": "El día del evento, Horrocks utilizó un sencillo helioscopio para proyectar la imagen del Sol en un papel desde su ubicación en Hoole. A pesar de las condiciones nubladas, logró observar una sombra diminuta que correspondía a Venus y calculó una distancia preliminar entre la Tierra y el Sol.\n\nWilliam Crabtree, amigo y corresponsal de Horrocks, también observó el fenómeno desde su casa en Broughton. Las mediciones de Horrocks permitieron estimar mejor el tamaño del planeta y la distancia al Sol, publicándose posteriormente sus hallazgos en un tratado que despertó gran entusiasmo en la Royal Society."
+  },
+  {
+   "title": "Las expediciones científicas del siglo XVIII",
+   "body": "En 1716, el astrónomo Edmund Halley propuso un método para medir la distancia entre la Tierra y el Sol usando el tránsito de 1761. Gobiernos de diferentes países organizaron expediciones internacionales con observadores desplazados a lugares remotos, lo que constituyó la primera gran empresa científica de colaboración global.\n\nPara el tránsito de 1769 la participación aumentó con numerosos observadores oficiales y aficionados. El capitán James Cook lo observó desde Tahití, mientras que otra exitosa observación en la península de Baja California estuvo a cargo del francés Jean-Baptiste Chappe d'Auteroche junto con científicos españoles y novohispanos."
+  },
+  {
+   "title": "Despliegue internacional en el siglo XIX",
+   "body": "Los tránsitos de Venus ocurridos en 1874 y 1882 convocaron a cientos de especialistas enviados por academias científicas de todo el mundo. Francia organizó múltiples misiones a distintos puntos del planeta, incluyendo una expedición a Japón que contó con la presencia de una comisión mexicana encargada de documentar el fenómeno.\n\nEn el tránsito de 1882, España participó de manera oficial por primera vez tras aprobar un presupuesto gubernamental para adquirir instrumentos especializados. Se enviaron observadores a territorios como Cuba y Puerto Rico, equipados con anteojos ecuatoriales, cronómetros, telescopios y estaciones meteorológicas para mediciones precisas.\n\nDiversos países latinoamericanos también se sumaron a la tarea de registrar el evento astronómico. Por ejemplo, el astrónomo Luís Cruls encabezó al equipo de Brasil en sus observaciones realizadas en Punta Arenas, Chile, con el propósito fundamental de medir con rigor científico el paralaje solar."
+  }
+ ],
+ "facts": [
+  "Una comisión de México participó en el año 1874 en una expedición oficial hacia Japón para observar el paso del planeta frente al disco solar."
+ ],
+ "conclusion": "El tránsito de Venus ha representado a lo largo de los siglos un motor fundamental para la cooperación científica internacional y el cálculo de distancias astronómicas. Desde los primeros reajustes matemáticos en el siglo XVII hasta las grandes expediciones de los siglos XVIII y XIX, este infrecuente fenómeno permitió a la humanidad afinar su comprensión del sistema solar.",
+ "sources": [
+  {
+   "name": "Wikipedia: Tránsito de Venus (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Tr%C3%A1nsito_de_Venus"
+  }
+ ]
+}

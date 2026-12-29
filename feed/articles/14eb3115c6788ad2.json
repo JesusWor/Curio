@@ -1,0 +1,45 @@
+{
+ "id": "14eb3115c6788ad2",
+ "categoryId": "latam-history",
+ "title": "Cuando México perdió la mitad de su mapa",
+ "subtitle": "La guerra de 1846 a 1848 frente a los Estados Unidos y la configuración de una nueva frontera",
+ "eventDate": "1846-1848",
+ "date": "2026-12-29T18:38:12.700Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "Bajo el sol de la frontera norte, una patrulla estadounidense avanzaba por terrenos disputados en 1846 sin imaginar que encendería un conflicto armado. Aquella chispa desató una invasión que transformaría el mapa de la región para siempre. Las tensiones acumuladas durante décadas por el poblamiento de Texas y el expansionismo del vecino país desembocaron en una guerra desigual que enfrentó a una nación fracturada contra un ejército en plena industrialización.",
+ "sections": [
+  {
+   "title": "Los antecedentes del conflicto y la colonización",
+   "body": "Las ambiciones territoriales de los Estados Unidos sobre el norte mexicano se observaban desde principios del siglo XIX. Tras las compras de Luisiana y la cesión de Florida por parte de España, Washington intentó en repetidas ocasiones adquirir la provincia de Texas mediante ofertas económicas que el gobierno mexicano rechazó sistemáticamente en varias oportunidades.\n\nLa situación se agravó con la llegada de Antonio López de Santa Anna al poder y el establecimiento de un régimen centralista que buscaba el desarme obligatorio de los colonos. Como consecuencia de estas tensiones crecientes, la República de Texas declaró su independencia de México en 1836 tras una serie de enfrentamientos militares en el sur."
+  },
+  {
+   "title": "El inicio de las hostilidades armadas",
+   "body": "La incorporación de Texas como estado estadounidense en 1845 rompió definitivamente las relaciones diplomáticas entre ambos vecinos. El presidente James K. Polk ordenó al general Zachary Taylor cruzar el límite histórico del río Nueces e instalar tropas en territorio de Tamaulipas, donde comenzaron a construir un fuerte cerca del río Bravo del Norte.\n\nMéxico declaró la guerra pocos días después, enfrentando la contienda con graves carencias económicas y militares. Según el análisis del historiador Vicente Riva Palacio, las acciones de los jefes militares y de Santa Anna estuvieron marcadas por deficiencias e intereses personales durante el desarrollo de los combates en el norte."
+  },
+  {
+   "title": "La apertura de frentes y la campaña en California",
+   "body": "Mientras el ejército principal avanzaba por el norte, las fuerzas navales estadounidenses bloquearon puertos clave en ambos litorales e invadieron los territorios de la Alta California y Nuevo México. En Sonoma, un grupo de colonos sublevados proclamó una efímera república independiente utilizando una bandera con la figura de un oso.\n\nA pesar de los intentos de defensa en el extremo norte, la falta de coordinación y las sublevaciones locales restaron eficacia a las tropas mexicanas. No obstante, en ciudades como Los Ángeles se organizaron valientes levantamientos populares que lograron expulsar temporalmente a los ocupantes antes de ser dominados definitivamente.\n\nHacia el sur del país, la estrategia estadounidense incluyó la apertura de un segundo frente marítimo comandado por Winfield Scott. Tras un intenso bombardeo, las tropas extranjeras tomaron el puerto de Veracruz para iniciar su marcha directa hacia el centro del territorio nacional y la capital."
+  },
+  {
+   "title": "La defensa de la capital y las batallas decisivas",
+   "body": "Con el ejército invasor a las puertas de la Ciudad de México tras tomar Puebla sin resistencia, se libraron cruentos combates en los alrededores. En las Lomas de Padierna, las fuerzas del norte sufrieron una derrota tras una serie de decisiones desobedientes y maniobras confusas que debilitaron la línea de defensa.\n\nEl asedio culminó en septiembre de 1847 con el asalto al Castillo de Chapultepec, defendido por soldados del Batallón de San Blas y cadetes del Colegio Militar. La caída del inmueble propició la ocupación inmediata de la Ciudad de México y la subsecuente renuncia de Santa Anna a la presidencia de la República."
+  },
+  {
+   "title": "El Tratado de Guadalupe Hidalgo y el fin del conflicto",
+   "body": "Las negociaciones de paz culminaron con la firma del Tratado de Guadalupe Hidalgo en febrero de 1848. Mediante este acuerdo diplomático, México cedió formalmente más de dos millones de kilómetros cuadrados de su territorio, abarcando lo que hoy comprende California, Nevada, Utah, Arizona, Nuevo México y porciones de otros estados actuales.\n\nComo compensación económica por la vasta extensión territorial anexada y los daños ocasionados durante el conflicto, el gobierno de los Estados Unidos acordó realizar pagos monetarios al gobierno mexicano. Las cifras de bajas humanas en ambos bandos fueron elevadas, destacando que una proporción considerable de los decesos ocurrió a causa de enfermedades.\n\nEntre las causas principales que propiciaron la derrota de México se han señalado la enorme diferencia demográfica entre ambas naciones, la inestabilidad política interna y la marcada superioridad tecnológica e industrial estadounidense en la fabricación de armamento y municiones frente a los talleres artesanales nacionales."
+  }
+ ],
+ "facts": [
+  "El Batallón de San Patricio estuvo integrado por inmigrantes europeos, principalmente irlandeses, que desertaron del ejército estadounidense por afinidad católica y simpatía hacia la causa mexicana, siendo recordados de manera controvertida.",
+  "Durante la defensa del Castillo de Chapultepec combatió el Batallón Activo de San Blas, cuyo comandante, el coronel Felipe Santiago Xicoténcatl, fue herido múltiples veces al intentar rescatar el lábaro patrio hasta que el cuerpo militar quedó prácticamente aniquilado.",
+  "La cobertura informativa de la guerra marcó un hito en los Estados Unidos debido al uso de nuevas tecnologías de comunicación como el telégrafo y al trabajo de corresponsales independientes que alimentaron el interés público."
+ ],
+ "conclusion": "La intervención estadounidense dejó una profunda huella en la historia de México al modificar drásticamente su configuración territorial y evidenciar las debilidades institucionales y militares de la época. La pérdida de la mitad del país marcó el fin de una etapa y transformó de manera definitiva las relaciones geopolíticas en el continente americano.",
+ "sources": [
+  {
+   "name": "Wikipedia: Intervención estadounidense en México (artículo destacado o bueno, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Intervenci%C3%B3n_estadounidense_en_M%C3%A9xico"
+  }
+ ]
+}

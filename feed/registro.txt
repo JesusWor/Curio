@@ -1,4 +1,88 @@
-2026-12-28T23:23:05.049Z
+2026-12-29T18:50:19.119Z
+economics
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_los_precios
+  publicada: La obsesión por el oro y el nacimiento del comercio estatal
+environment
+  publicada: El gigante oculto en una planta festiva
+science
+  descartada (gemini-3.5-flash-lite: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+): https://www.agenciasinc.es/Opinion/ahora-cuesta-mas-que-antes-que-toque-el-gordo-de-navidad
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/encuestas-recuentos-y-reparto-de-escanos-las-elecciones-en-la-clase-de-matematicas
+  nada útil en https://www.agenciasinc.es/feed/Ciencia (5 demasiado cortas)
+  publicada: Cuando la luz logra desprender electrones de la materia
+geography
+  publicada: La inmensa cuenca del océano Pacífico
+inventions
+  descartada (gemini-3.5-flash-lite: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+): https://es.wikipedia.org/wiki/Locomotora_de_vapor
+  publicada: La invención del barómetro y la medición de la presión atmosférica
+art
+  publicada: El relicario de piedra y oro en el corazón de Jerusalén
+astronomy
+  descartada (la fuente no es adecuada): https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/
+  descartada (gemini-3.5-flash-lite: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+): https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/
+  nada útil en https://www.nasa.gov/news-release/feed/ (2 demasiado cortas)
+  publicada: El paso de Venus frente al disco solar
+society
+  publicada: Las practicas mortuorias y la momificacion en el Antiguo Egipto
 psychology
-  publicada: La cuestionable validez del diagnóstico psiquiátrico en el famoso experimento de Rosenhan
-Lecturas nuevas: 1
+  nada útil en Wikipedia (0 demasiado cortas)
+feminism
+  descartada (gemini-3.5-flash-lite: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+): https://es.wikipedia.org/wiki/El_segundo_sexo
+  descartada (gemini-3.5-flash-lite: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+): https://es.wikipedia.org/wiki/Mayo_de_1968_en_Francia
+  publicada: Simone de Beauvoir y la construccion del pensamiento feminista
+technology
+  publicada: Luz y átomos: una nueva mirada a la química de los materiales
+philosophy
+  publicada: El debate filosófico sobre los universales y el nominalismo
+latam-history
+  descartada (no pertenece al tema): https://es.wikipedia.org/wiki/Revoluci%C3%B3n_cubana
+  descartada (no pertenece al tema): https://es.wikipedia.org/wiki/Guerra_del_Chaco
+  publicada: Cuando México perdió la mitad de su mapa
+events
+  descartada (la introducción no tiene respaldo): https://es.wikipedia.org/wiki/Mot%C3%ADn_del_t%C3%A9
+  publicada: La Guerra de Sucesión Española y el Nuevo Orden Europeo
+world-history
+  descartada (gemini-3.5-flash-lite: 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+): https://es.wikipedia.org/wiki/Revoluci%C3%B3n_rusa
+  publicada: El ocaso feudal: las raíces de la prolongada guerra europea
+Lecturas nuevas: 14
