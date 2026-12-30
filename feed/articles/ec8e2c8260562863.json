@@ -1,0 +1,45 @@
+{
+ "id": "ec8e2c8260562863",
+ "categoryId": "economics",
+ "title": "La arquitectura del dinero global y sus dilemas",
+ "subtitle": "El origen, funcionamiento y controversias del Fondo Monetario Internacional",
+ "eventDate": "1944-1945",
+ "date": "2026-12-30T18:45:48.390Z",
+ "minutes": 6,
+ "generated": true,
+ "intro": "En julio de 1944, delegados de 44 naciones se reunieron en un hotel de Bretton Woods para diseñar un nuevo orden financiero. En medio de las ruinas de la Segunda Guerra Mundial, dos mentes guiaron el debate: el británico John Maynard Keynes y el estadounidense Harry Dexter White. De esa discusión nació el Fondo Monetario Internacional, concebido para vigilar la estabilidad cambiaria y asistir a países con problemas en su balanza de pagos mediante un fondo cooperativo.",
+ "sections": [
+  {
+   "title": "La fundación del nuevo orden y las propuestas rivales",
+   "body": "El organismo surgió para garantizar la estabilidad monetaria internacional tras el conflicto bélico. Empezó a operar oficialmente el 27 de diciembre de 1945, cuando 29 naciones ratificaron el convenio constitutivo. El esquema adoptado se basó en el planteamiento de Harry Dexter White, quien propuso fijar el valor de las monedas respecto al oro o al dólar. Además, exigía que la cotización fluctuara en un margen estrecho del 1 % sobre la paridad oficial.\n\nDurante las negociaciones en Estados Unidos, John Maynard Keynes propuso una ruta distinta: crear una auténtica banca central mundial que emitiera una moneda internacional llamada bancor. Esta alternativa buscaba evitar que una sola nación dominara los intercambios globales. Sin embargo, los representantes estadounidenses desecharon la idea de Keynes debido a que habría significado una merma directa de la influencia global del dólar en el naciente sistema financiero.\n\nEl FMI nació de forma complementaria a otras entidades multilaterales de la época, como el Banco Internacional de Reconstrucción y Desarrollo y el posterior acuerdo arancelario GATT. En 1976, tras desaparecer el sistema de paridades fijas, la institución transformó sus funciones y cobró un papel preponderante en la concesión de créditos a gobiernos. Estos préstamos quedaron sujetos a que los países deudores adoptaran las recomendaciones formuladas por los técnicos del organismo."
+  },
+  {
+   "title": "Financiamiento, cuotas y el reparto del poder",
+   "body": "Los recursos del organismo provienen esencialmente de dos vías: aportes de cuotas y préstamos. Cada nación socia entrega una suma proporcional calculada según el tamaño de su economía medida por el PIB, sus reservas internacionales y su cuenta corriente. Por esta regla, las potencias aportan montos más cuantiosos que los países con economías reducidas. En 2010, durante la decimocuarta revisión general de cuotas, los fondos disponibles sumaron 755 700 millones de dólares.\n\nEl peso en las votaciones depende del aporte económico individual. Aunque las resoluciones ordinarias requieren el 70 % de los votos, dieciséis asuntos de máxima relevancia demandan una mayoría calificada del 85 %. Estados Unidos concentra el 16,74 % del sufragio total, lo que le confiere un poder de veto efectivo en la práctica. Si Washington vota en contra o se abstiene, ninguna de esas decisiones prioritarias puede aprobarse.\n\nEl Directorio Ejecutivo consta de 25 directores. Únicamente Estados Unidos, Japón, Alemania, Francia y el Reino Unido designan representantes de manera individual sin recurrir a coaliciones, mientras que China y Arabia Saudita eligen uno propio de facto. Los demás dieciséis puestos representan a bloques de países agrupados. La disparidad es notoria: el voto de un director estadounidense equivale al 16,74 %, mientras un solo representante coordina el 1,34 % de 24 naciones africanas."
+  },
+  {
+   "title": "Mecanismos y ventanillas de crédito a los Estados",
+   "body": "Cualquier socio con problemas en su balanza de pagos puede retirar de inmediato hasta el 25 % de su cuota aportada. Si requiere sumas mayores, debe pactar un programa de estabilización y comprometerse a solucionar sus desequilibrios para restituir el crédito en plazos de tres a cinco años, prorrogables a quince. La meta declarada es que los recursos regresen con prontitud para asegurar el financiamiento a otros socios que lo necesiten.\n\nEl eje tradicional de financiamiento corresponde a los acuerdos de derechos de giro, diseñados para atender apuros coyunturales a lo largo de 12 a 18 meses. Para fallas estructurales prolongadas, el Servicio Ampliado concede plazos de tres a cuatro años. A su vez, el Servicio de Complementación de Reservas financia emergencias derivadas de fugas súbitas de capital ocasionadas por desconfianza en los mercados, aplicando un recargo sobre el interés común.\n\nEl organismo ofrece también ventanillas singulares para atender contingencias sociales o siniestros imprevistos. En 1962 inauguró la Asistencia de Emergencia para enfrentar desastres naturales, instrumento que en 1995 integró apoyos tras conflictos armados. Por su parte, el Servicio para el Crecimiento y la Lucha contra la Pobreza, creado en noviembre de 1999 con fondos de ventas de oro y donaciones, presta a tasas bajas a las naciones más desfavorecidas."
+  },
+  {
+   "title": "La supervisión técnica y la crisis de 2008",
+   "body": "Para evaluar la situación de los miembros, misiones del FMI visitan anualmente cada país y se entrevistan con autoridades gubernamentales, bancarias, legisladores y sindicatos. Con esa información recopilada elaboran balances macroeconómicos que entregan a los funcionarios locales. No obstante, una evaluación independiente de la OIE que revisó el periodo de 2004 a 2007 reveló que la institución falló al no anticipar el colapso financiero global que estalló en 2008.\n\nLa auditoría interna expuso que el organismo difundía un optimismo ininterrumpido y desestimó el deterioro del balance bancario y la burbuja hipotecaria estadounidense. En 2007, el FMI aseguraba que las perspectivas de Islandia eran envidiables, pasando por alto que su sistema bancario había crecido del 100 % al 1 000 % de su PIB. Incluso en mayo de 2008, Dominique Strauss-Kahn aseveró en Bruselas que lo peor de la crisis había quedado atrás.\n\nLa oficina evaluadora atribuyó estas omisiones a metodologías incompletas, pensamiento doctrinario y la convicción de que los mercados financieros eran capaces de autorregularse. Asimismo, reprochó que el fondo desalentara las barreras estructurales de Canadá y Alemania, las cuales curiosamente salvaron a sus economías. Ante estos tropiezos, mandatarios internacionales como Vladímir Putin solicitaron agilizar la toma de decisiones para responder mejor ante transformaciones financieras aceleradas."
+  },
+  {
+   "title": "Ajuste estructural, críticas y pragmatismo político",
+   "body": "Diversos críticos denuncian que los programas impuestos a países en desarrollo promueven el libre mercado del Consenso de Washington. Estas recetas exigen abatir el déficit presupuestario, recortar gastos en salud o educación, privatizar áreas sociales e implantar impuestos regresivos como el IVA para pagar deuda externa. Académicos como el Premio Nobel de Economía Joseph Stiglitz sostienen que estas directrices empeoraron la desigualdad social e incrementaron la marginación de los pobres.\n\nLa relación con regímenes autoritarios quedó ilustrada en Libia. En noviembre de 2008, Dominique Strauss-Kahn aplaudió ante Muamar el Gadafi el crecimiento y las reformas libias orientadas a reducir el aparato estatal. Más llamativo aún resulta que, apenas seis días antes de los enfrentamientos en Bengasi en febrero de 2011, un documento oficial del organismo elogiaba la administración económica del coronel libio y lo alentaba a proseguir su labor."
+  }
+ ],
+ "facts": [
+  "Harry Dexter White, el representante de Estados Unidos en Bretton Woods e ideólogo del FMI, fue identificado con posterioridad como comunista y espía al servicio de la Unión Soviética.",
+  "Por costumbre no escrita, la dirección general del FMI ha recaído históricamente en un europeo, mientras que la presidencia del Banco Mundial queda reservada para un estadounidense.",
+  "En un estudio publicado en 2013, autores del organismo plantearon confiscar hasta un 10 % de los ahorros familiares privados para reducir la deuda pública acumulada en naciones desarrolladas."
+ ],
+ "conclusion": "A lo largo de sus transformaciones desde 1944, el Fondo Monetario Internacional ha transitado de garante de los tipos de cambio fijos a prestamista de última instancia para economías en apuros. A pesar de cuadriplicar su capacidad operativa a un billón de dólares en la cumbre del G20 de 2009, el organismo encara constantes reproches por su falta de previsión en crisis financieras, el desequilibrio en sus cuotas de voto y el rigor social de sus ajustes.",
+ "sources": [
+  {
+   "name": "Wikipedia: Fondo Monetario Internacional (artículo destacado o bueno, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Fondo_Monetario_Internacional"
+  }
+ ]
+}
