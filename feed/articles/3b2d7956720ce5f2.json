@@ -1,0 +1,45 @@
+{
+ "id": "3b2d7956720ce5f2",
+ "categoryId": "society",
+ "title": "Las huellas de arcilla de la antigua Mesopotamia",
+ "subtitle": "Un recorrido por el origen, evolución y descifrado de la escritura cuneiforme",
+ "eventDate": "IV milenio a. C.",
+ "date": "2026-12-30T17:37:29.619Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "La escritura cuneiforme representa uno de los testimonios más antiguos de la civilización humana. Surgida en Mesopotamia por necesidades contables, esta tradición milenaria transformó la manera en que los pueblos del Próximo Oriente registraron su historia, su economía y sus creencias a lo largo de milenios.",
+ "sections": [
+  {
+   "title": "El surgimiento contable",
+   "body": "La necesidad de llevar un control preciso de los bienes y las transacciones comerciales motivó el nacimiento de la escritura cuneiforme en Mesopotamia. En sus etapas iniciales, este sistema se basaba en fichas de diferentes formas geométricas que representaban objetos materiales y cantidades específicas.\n\nPara asegurar que las cantidades registradas no sufrieran alteraciones, las fichas se introducían dentro de esferas de barro llamadas bullae, las cuales posteriormente se sellaban. Con el paso del tiempo, este método evolucionó hasta plasmar las marcas directamente sobre la superficie de la arcilla.\n\nEl uso de este sistema requirió que la sociedad estableciera un código compartido donde cada forma tuviera un significado preciso. Las cuentas simples se asociaban con materias primas agrícolas, mientras que las complejas correspondían a la naciente economía urbana y manufacturera."
+  },
+  {
+   "title": "De los pictogramas a las cuñas",
+   "body": "En sus inicios, los sumerios utilizaron pictogramas para representar entidades visibles, aunque este método resultaba insuficiente para expresar conceptos abstractos o tiempos verbales. La complejidad de registrar ideas llevó a una simplificación gradual de los símbolos y al desarrollo de los logogramas.\n\nPara superar estas limitaciones, ciertos símbolos adquirieron un valor fonético silábico mediante el principio de transferencia fonética. Mediante este mecanismo, palabras homófonas comenzaron a emplearse para denotar elementos gramaticales abstractos, conformando poco a poco un corpus silábico estructurado.\n\nEl soporte físico por excelencia fue la tablilla de arcilla húmeda, sobre la cual se incidía utilizando un tallo vegetal biselado denominado cálamo. Debido a la forma triangular de las incisiones, el profesor Thomas Hyde acuñó posteriormente el término cuneiforme, derivado del latín cuneus."
+  },
+  {
+   "title": "La labor de los escribas",
+   "body": "La alfabetización en la sociedad mesopotámica estuvo estrictamente limitada a las élites, lo que otorgó a la profesión de escriba un gran prestigio y un carácter hereditario. Los estudiantes comenzaban su aprendizaje desde temprana edad bajo la tutela de figuras divinas como la diosa Nisaba.\n\nEl proceso educativo requería dominar la técnica de manufactura de las tablillas y la manipulación correcta de la cuña mediante ejercicios repetitivos. Los alumnos debían memorizar signos básicos y sus múltiples valores fonéticos antes de avanzar hacia la copia de textos literarios sumerios.\n\nLas escuelas de escribas organizaban bibliotecas meticulosamente catalogadas que servían tanto para la consulta como para la formación. Las tablillas incluían datos sobre la serie, el texto principal y un colofón con detalles sobre el escriba, el año de reinado y el propietario."
+  },
+  {
+   "title": "Diversidad lingüística",
+   "body": "El sistema cuneiforme no fue exclusivo de una sola lengua, sino que se adaptó a lo largo de los milenios para expresar una gran variedad de idiomas en el Próximo Oriente. El sumerio, la lengua más antigua conocida en la región, coexistió y dio paso posteriormente al acadio, una lengua de origen semítico.\n\nOtras importantes culturas de la región también adoptaron este sistema de escritura para sus propias lenguas, como el elamita en Irán, el hurrita y el urarteo. Asimismo, los hititas, pertenecientes al grupo indoeuropeo, emplearon adaptaciones cuneiformes en sus extensos archivos reales encontrados en Hattusas.\n\nCon el transcurso del tiempo, algunas variantes evolucionaron hacia formas más sencillas y plenamente alfabéticas, como ocurrió con el ugarítico y el persa antiguo. Estas adaptaciones simplificaron notablemente el número de signos necesarios para la comunicación escrita en comparación con los complejos silabarios originales."
+  },
+  {
+   "title": "El redescubrimiento moderno",
+   "body": "El conocimiento europeo sobre esta escritura comenzó gracias a los viajes de exploración realizados a las ruinas de Persépolis a principios del siglo XVII. Viajeros como el diplomático español García de Silva Figueroa y el italiano Pietro Della Valle documentaron la existencia de extraños signos grabados en los palacios.\n\nLa validez del descifrado académico quedó confirmada en 1857 mediante un experimento riguroso en Londres. En dicha prueba, varios expertos tradujeron de manera independiente un texto asirio reciente con resultados virtualmente idénticos, validando de este modo los métodos científicos aplicados a las lenguas cuneiformes."
+  }
+ ],
+ "facts": [
+  "El término cuneiforme proviene de la palabra latina cuneus, que significa cuña, debido a la forma triangular característica de las incisiones dejadas por el cálamo en la arcilla.",
+  "La inscripción de Behistún, encontrada por Henry Rawlinson en un acantilado en Persia, cumplió un papel equivalente al de la piedra de Rosetta para el descifrado de los jeroglíficos.",
+  "Desde julio de 2006, la escritura cuneiforme forma parte del estándar Unicode, permitiendo la codificación digital tanto de sus signos como de sus numerales y marcas de puntuación."
+ ],
+ "conclusion": "La escritura cuneiforme trascendió su propósito económico inicial para convertirse en el vehículo de expresión de múltiples civilizaciones en el Próximo Oriente. Su estudio actual, respaldado tanto por los descubrimientos decimonónicos como por las modernas herramientas de procesamiento digital, permite comprender el pensamiento, la administración y la literatura de los pueblos antiguos.",
+ "sources": [
+  {
+   "name": "Wikipedia: Escritura cuneiforme (artículo destacado o bueno, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Escritura_cuneiforme"
+  }
+ ]
+}

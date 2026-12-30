@@ -1,0 +1,44 @@
+{
+ "id": "39dc3fefe0ee5a3a",
+ "categoryId": "science",
+ "title": "Un nuevo sistema de supertierras adolescentes alrededor de una estrella enana roja",
+ "subtitle": "Astrónomos descubren un sistema planetario inusual a poca distancia de la Tierra",
+ "eventDate": "2026",
+ "date": "2026-12-30T17:56:50.237Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "Las estrellas de tipo M, llamadas enanas rojas, son los astros más abundantes pero menos explorados en sus etapas iniciales. Ahora, un estudio astronómico revela un sistema multiplanetario singular.",
+ "sections": [
+  {
+   "title": "El hallazgo de las supertierras en una estrella joven",
+   "body": "Un equipo de investigadores del Instituto de Astrofísica de Canarias y del Instituto de Astrofísica de Andalucía ha presentado el descubrimiento de dos planetas tipo supertierra. Estos mundos orbitan alrededor de una estrella conocida como TOI-2079, ubicada a una distancia aproximada de ciento veinte años luz de nuestro planeta.\n\nAlberto Peláez Torres, investigador y líder del estudio, señala que este es el primer sistema multiplanetario con supertierras conocido alrededor de una enana roja cuya edad se ha determinado con precisión dentro de ese rango específico. Hasta este momento, solo se habían identificado seis sistemas de este tipo y ninguno albergaba supertierras."
+  },
+  {
+   "title": "Características y temperaturas de los mundos descubiertos",
+   "body": "El sistema descubierto alberga dos planetas que muestran diferencias notables entre sí. El primero de ellos, identificado como TOI-2079 b, es el más cercano a la estrella y completa su órbita en un tiempo muy breve de apenas un día y medio, alcanzando temperaturas cercanas a los seiscientos grados centígrados.\n\nPor otra parte, el segundo planeta, llamado TOI-2079 c, necesita nueve días y medio para completar una vuelta alrededor de su astro. Este cuerpo celeste registra una temperatura aproximada de doscientos grados centígrados, lo que demuestra la diversidad térmica que existe dentro de este mismo sistema planetario.\n\nEnric Pallé, investigador del Instituto de Astrofísica de Canarias y co-líder de la investigación, detalla estas mediciones térmicas y orbitales que permiten comprender mejor la dinámica que rige el movimiento y el calor en este tipo de vecindarios estelares tan particulares."
+  },
+  {
+   "title": "El misterio del valle de radios y la radiación",
+   "body": "El planeta exterior del sistema presenta una peculiaridad relevante al encontrarse dentro del denominado valle de radios. Esta zona se caracteriza por una notable escasez de cuerpos celestes con dimensiones intermedias entre las supertierras rocosas y aquellos planetas que conservan grandes envolturas gaseosas a su alrededor.\n\nLos científicos explican que esta distribución espacial y de tamaños podría deberse a un proceso en el cual algunos mundos pierden de manera gradual su atmósfera original. Como consecuencia de este fenómeno, dichos cuerpos evolucionan con el tiempo hasta transformarse en planetas de naturaleza completamente rocosa.\n\nAsimismo, el investigador indica que el planeta exterior recibe una cantidad de radiación comparable a la que impacta sobre Venus. Esto proporciona una oportunidad atractiva para estudiar cuerpos celestes que comparten condiciones de irradiación muy similares a las de nuestro propio vecino planetario."
+  },
+  {
+   "title": "Colaboración internacional y tecnología de análisis",
+   "body": "El descubrimiento fue posible gracias a la combinación de información obtenida por el satélite TESS de la NASA con observaciones provenientes de diversos telescopios situados en la superficie terrestre. En este esfuerzo colaboraron instituciones como la Agencia Espacial Europea, la Universidad de Tokio y el Observatorio de Carnegie.\n\nEntre los telescopios terrestres participantes destacan el telescopio Carlos Sánchez, ubicado en el Observatorio del Teide, así como pequeños observatorios locales distribuidos por el mundo, entre los que se incluye el Observatorio de Forcarei situado en la región de Galicia.\n\nPara procesar toda esta información, los investigadores utilizaron un programa informático desarrollado en el Instituto de Astrofísica de Andalucía. Dicha herramienta permitió filtrar las señales detectadas y emplear inteligencia artificial, específicamente redes neuronales, con el fin de descartar falsos positivos como los eclipses estelares."
+  },
+  {
+   "title": "Futuras observaciones con el telescopio James Webb",
+   "body": "Una vez confirmada la existencia de ambos planetas, el equipo científico calculó el tiempo de observación necesario para determinar con precisión las masas de estos cuerpos. Además, se llevaron a cabo simulaciones computacionales para anticipar los datos que podrían obtenerse mediante las futuras mediciones científicas.\n\nFrancisco J. Pozuelos, investigador y colíder del trabajo, señala que estos análisis preliminares ayudan a evaluar el alcance que tendrán las próximas observaciones para esclarecer si los planetas estudiados retienen una capa atmosférica o si muestran directamente una superficie rocosa expuesta.\n\nDebido a que la estrella central posee un brillo adecuado, el sistema se ha convertido en un escenario óptimo para examinar en detalle tanto la masa como la composición de las atmósferas planetarias empleando instalaciones avanzadas como el telescopio espacial James Webb."
+  }
+ ],
+ "facts": [
+  "El planeta TOI-2079 b completa una vuelta alrededor de su estrella anfitriona en un tiempo récord de apenas un día y medio.",
+  "En el estudio de las señales astronómicas se utilizaron técnicas de inteligencia artificial mediante redes neuronales para validar la naturaleza real de los planetas."
+ ],
+ "conclusion": "El descubrimiento de este sistema multiplanetario alrededor de una enana roja abre nuevas vías para comprender la evolución estelar y planetaria, estableciendo un banco de pruebas idóneo para que instrumentos como el telescopio James Webb investiguen la presencia de atmósferas en mundos distantes.",
+ "sources": [
+  {
+   "name": "Agencia SINC (CC BY 4.0): Hallan un sistema formado por dos supertierras que orbitan una estrella adolescente",
+   "url": "https://www.agenciasinc.es/Noticias/hallan-un-sistema-formado-por-dos-supertierras-que-orbitan-una-estrella-adolescente"
+  }
+ ]
+}

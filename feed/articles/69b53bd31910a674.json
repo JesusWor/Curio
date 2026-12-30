@@ -1,0 +1,44 @@
+{
+ "id": "69b53bd31910a674",
+ "categoryId": "latam-history",
+ "title": "Las campañas y frentes de la Guerra de la Independencia argentina",
+ "subtitle": "Un conflicto armado de quince años que transformó el antiguo virreinato del Río de la Plata en nuevos estados americanos.",
+ "eventDate": "1810-1825",
+ "date": "2026-12-30T18:10:57.010Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "La guerra de la Independencia argentina abarcó un conjunto de combates ocurridos entre fuerzas patriotas y realistas en diversos países de América del Sur. Con una duración de quince años, el conflicto culminó con la victoria de los independentistas y la consolidación de la soberanía nacional.",
+ "sections": [
+  {
+   "title": "Antecedentes políticos y la crisis de la monarquía",
+   "body": "Las invasiones inglesas de 1806 y 1807 consolidaron milicias locales para defender Buenos Aires y Montevideo ante la falta de ayuda de la metrópoli. Este rechazo sin apoyo externo aumentó la conciencia política y el descontento de la burguesía mercantil frente a las restricciones económicas impuestas por España.\n\nLa invasión francesa a España y el destronamiento del rey Fernando VII provocaron el surgimiento de juntas de gobierno en la península y en América. Los intentos de autogobierno en el Río de la Plata fueron reprimidos, pero la noticia de la caída total de España ante Napoleón Bonaparte desencadenó finalmente la Revolución de Mayo."
+  },
+  {
+   "title": "La Revolución de Mayo y la formación del ejército",
+   "body": "Como resultado de la revolución, el 25 de mayo de 1810 se estableció la Primera Junta de Gobierno presidida por Cornelio Saavedra. La nueva administración exigió acatamiento a todo el territorio del virreinato y solicitó el envío de diputados a la capital, negándose a reconocer al Consejo de Regencia establecido en España.\n\nEl mismo día de su formación, la Junta reclamó la creación de un ejército para enviar al interior del antiguo virreinato. Para ello, reorganizó los batallones de la capital en regimientos e implementó una leva obligatoria de personas desocupadas de entre 18 y 40 años con el fin de cubrir las vacantes militares.\n\nLas fuerzas iniciales se originaron en las milicias urbanas de Buenos Aires e incluían infantería, caballería y artillería. Aunque la tropa era numerosa, carecía de experiencia bélica previa más allá de las invasiones inglesas, y sus primeros comandantes fueron oficiales de menor graduación o civiles designados por motivos políticos."
+  },
+  {
+   "title": "Armamento, tácticas y resistencia en el interior",
+   "body": "En el interior del virreinato, la ciudad de Córdoba rechazó la autoridad de la Junta y organizó la resistencia militar bajo el liderazgo del exvirrey Santiago Liniers. Ante esta sublevación, la Junta envió al norte un ejército auxiliar al mando de Francisco Ortiz de Ocampo y Juan José Castelli para sofocar a los contrarrevolucionarios.\n\nTras la captura de los líderes contrarrevolucionarios en Córdoba, estos fueron fusilados por orden directa de la Junta en la posta de Cabeza de Tigre. Posteriormente, el ejército patriota continuó su avance hacia el Alto Perú para asegurar el territorio y combatir a las fuerzas realistas leales a la corona española.\n\nLas fuerzas de vanguardia obtuvieron una importante victoria en la Batalla de Suipacha, lo que generó un fuerte impacto moral y permitió que ciudades como Potosí, Chuquisaca y La Paz depusieran a sus autoridades coloniales y reconocieran a la Junta de Buenos Aires."
+  },
+  {
+   "title": "Las campañas en el Paraguay y la Banda Oriental",
+   "body": "La Junta envió al vocal Manuel Belgrano al mando de una pequeña fuerza para someter a la provincia del Paraguay, la cual había jurado fidelidad al Consejo de Regencia. Tras cruzar el río Paraná, el ejército patriota avanzó por un territorio difícil y hostil, enfrentando la resistencia organizada por el gobernador Bernardo de Velasco.\n\nEn la Banda Oriental, el gobernador Francisco Javier de Elío declaró la guerra a Buenos Aires. Como respuesta, los patriotas locales iniciaron un levantamiento rural conocido como el Grito de Asencio, y con el apoyo de las tropas enviadas desde Buenos Aires y el liderazgo de José Artigas, derrotaron a los realistas en la Batalla de Las Piedras e iniciaron el sitio de Montevideo."
+  },
+  {
+   "title": "La derrota de Huaqui y el inicio del Primer Triunvirato",
+   "body": "En el frente del Alto Perú, el ejército patriota comandado por Castelli se instaló en el campamento de Huaqui. Las medidas drásticas y hostiles hacia la religión católica tomadas por Castelli y Bernardo de Monteagudo generaron el rechazo de gran parte de la población local y de las clases acomodadas.\n\nLas fuerzas realistas dirigidas por José Manuel de Goyeneche aprovecharon un armisticio para reforzar sus tropas y atacaron a los independentistas el 20 de junio de 1811 en la Batalla de Huaqui. Las tropas patriotas demostraron falta de espíritu combativo y se desbandaron por completo tras una amplia victoria realista."
+  }
+ ],
+ "facts": [
+  "Las milicias urbanas formadas en Buenos Aires para rechazar las invasiones inglesas alcanzaron un total de 7253 hombres en octubre de 1806.",
+  "Durante la expedición al Paraguay, las tropas de la vanguardia patriota se dedicaron al pillaje tras tomar una posición enemiga y llegaron a confundir los refuerzos propios con fuerzas contrarias."
+ ],
+ "conclusion": "La Guerra de la Independencia argentina constituyó un proceso prolongado y complejo marcado por divisiones políticas, enfrentamientos armados en múltiples frentes y campañas militares que definieron el fin del orden colonial español en la región y sentaron las bases de los nuevos estados sudamericanos.",
+ "sources": [
+  {
+   "name": "Wikipedia: Guerra de la Independencia Argentina (artículo destacado o bueno, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Guerra_de_la_Independencia_Argentina"
+  }
+ ]
+}

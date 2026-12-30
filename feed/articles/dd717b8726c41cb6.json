@@ -1,0 +1,45 @@
+{
+ "id": "dd717b8726c41cb6",
+ "categoryId": "environment",
+ "title": "El debilitamiento de la capacidad natural para amortiguar el impacto humano",
+ "subtitle": "Un estudio advierte sobre el colapso funcional en los ciclos biogeoquímicos de la Tierra",
+ "eventDate": "2026",
+ "date": "2026-12-30T17:58:21.687Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "Durante décadas, la naturaleza ha absorbido en silencio una parte sustancial de los excesos generados por las actividades humanas. Sin embargo, un estudio advierte que esta capacidad reguladora se debilita progresivamente sin que exista un sistema de seguimiento global que permita medir este fenómeno.",
+ "sections": [
+  {
+   "title": "El funcionamiento y la estabilidad de los ciclos naturales",
+   "body": "Los océanos y los suelos capturan parte del dióxido de carbono, los microorganismos eliminan el nitrógeno sobrante de los fertilizantes, los sedimentos atrapan el fósforo y las bacterias destruyen el metano antes de que alcance la atmósfera terrestre.\n\nEstas funciones se encuentran estrechamente ligadas a los ciclos del carbono, el nitrógeno y el fósforo, tres elementos clave para la vida que han ayudado a mantener al planeta en condiciones estables durante los últimos 11 700 años.\n\nEl periodo reciente mencionado destaca por ser el marco temporal en el cual surgieron tanto la agricultura como las diversas concentraciones urbanas que caracterizan la historia de la civilización humana."
+  },
+  {
+   "title": "El concepto de colapso funcional y la pérdida de oxígeno",
+   "body": "Los autores de la investigación denominan colapso funcional a la situación en la cual los elementos naturales dejan de cumplir su papel regulador fundamental dentro del sistema planetario.\n\nEl investigador Salvador Sánchez-Carrillo explica este fenómeno comparándolo con un motor que sigue arrancando pero ya no hace avanzar el vehículo, lo que significa que hay actividad pero el sistema deja de amortiguar.\n\nEste proceso suele iniciarse a partir del oxígeno, ya que cuando grandes cantidades de materia orgánica o aguas residuales llegan a los ecosistemas acuáticos, los microorganismos descomponedores consumen el oxígeno disponible."
+  },
+  {
+   "title": "El círculo vicioso del deterioro acuático",
+   "body": "Cuando el oxígeno escasea en el agua, las funciones de limpieza comienzan a fallar, provocando que el fósforo atrapado en el fondo se libere y alimente un mayor crecimiento de algas.\n\nA su vez, cuando dichas algas mueren y se descomponen, consumen todavía más oxígeno en un círculo vicioso que acelera la degradación ambiental de los cuerpos de agua afectados.\n\nAdemás, las distintas funciones trabajan en condiciones concretas de oxígeno, por lo que al descender este elemento, unas defensas naturales dejan de funcionar antes que otras."
+  },
+  {
+   "title": "La inversión de los procesos y la emisión de gases",
+   "body": "Uno de los aspectos más inquietantes señalados por los expertos es que ciertas defensas naturales pueden invertir su efecto, pasando de amortiguar la contaminación a emitir sustancias nocivas.\n\nUn ejemplo claro ocurre con la eliminación del nitrógeno, pues cuando las condiciones fluctúan, el proceso queda incompleto y el sistema libera óxido nitroso, un potente gas de efecto invernadero.\n\nLas señales de alerta ya se observan en los océanos, los cuales han perdido cerca del 2 % de su contenido de oxígeno desde el año 1 950."
+  },
+  {
+   "title": "Propuestas de seguimiento y límites planetarios",
+   "body": "Ante la ausencia actual de un seguimiento oficial que analice a escala global si estos procesos biogeoquímicos siguen funcionando, los investigadores proponen desarrollar herramientas de diagnóstico basadas en procesos.\n\nLos autores sugieren empezar por monitorizar el oxígeno como una señal de alerta temprana e integrar dicha variable en los sistemas de observación ya existentes en el planeta.\n\nEl investigador Salvador Sánchez-Carrillo concluye que la humanidad sigue aplicando un modelo de crecimiento ilimitado sobre un planeta que sí tiene límites físicos definidos."
+  }
+ ],
+ "facts": [
+  "El océano ha perdido aproximadamente el 2 % de su oxígeno total desde el año 1 950.",
+  "Más de 5 00 zonas costeras en todo el mundo sufren actualmente problemas relacionados con la falta de oxígeno.",
+  "En el mar Báltico, la superficie de aguas que presentan escasez de oxígeno se ha multiplicado por diez en el transcurso de un siglo."
+ ],
+ "conclusion": "El estudio advierte que la erosión de las funciones naturales puede avanzar de forma imperceptible mientras las cifras habituales aparentan normalidad. La propuesta científica busca implementar herramientas para detectar el deterioro ecológico de manera temprana y actuar antes de que las consecuencias resulten irreversibles para la vida compleja en la Tierra.",
+ "sources": [
+  {
+   "name": "Agencia SINC (CC BY 4.0): Los procesos naturales que amortiguan el impacto humano en el planeta empiezan a fallar",
+   "url": "https://www.agenciasinc.es/Noticias/los-procesos-naturales-que-amortiguan-el-impacto-humano-en-el-planeta-empiezan-a-fallar"
+  }
+ ]
+}

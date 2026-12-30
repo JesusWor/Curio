@@ -1,4 +1,41 @@
-2026-12-29T20:46:31.524Z
+2026-12-30T18:14:22.008Z
+events
+  publicada: La Gran Hambruna China: el desastre humano de los años cincuenta
+astronomy
+  descartada (la fuente no es adecuada): https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/
+  descartada (la fuente no es adecuada): https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/
+  nada útil en https://www.nasa.gov/news-release/feed/ (5 demasiado cortas)
+  publicada: La huella de la explosión estelar de 1054
+society
+  publicada: Las huellas de arcilla de la antigua Mesopotamia
+feminism
+  publicada: La trayectoria de Lucretia Mott en la defensa de los derechos de las mujeres y la abolición
+geography
+  publicada: Aislamiento y destino de Rapa Nui en el Pacífico
+science
+  publicada: Un nuevo sistema de supertierras adolescentes alrededor de una estrella enana roja
+environment
+  publicada: El debilitamiento de la capacidad natural para amortiguar el impacto humano
+inventions
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Term%C3%B3metro
+  publicada: Del rey Luis XV a la oficina moderna
 psychology
-  publicada: Los lazos invisibles que moldean la mente desde la cuna
-Lecturas nuevas: 1
+  descartada (la introducción no tiene respaldo): https://es.wikipedia.org/wiki/Efecto_Hawthorne
+  nada útil en Wikipedia (0 demasiado cortas)
+world-history
+  publicada: La Dinastia Han: Esplendor y Legado de la Edad de Oro en China
+economics
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Crisis_financiera_asi%C3%A1tica
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Revoluci%C3%B3n_de_los_precios
+  nada útil en Wikipedia (1 demasiado cortas)
+latam-history
+  descartada (la introducción no tiene respaldo): https://es.wikipedia.org/wiki/Revoluci%C3%B3n_cubana
+  publicada: Las campañas y frentes de la Guerra de la Independencia argentina
+philosophy
+  descartada (la introducción no tiene respaldo): https://es.wikipedia.org/wiki/%C3%89tica_(Spinoza)
+  publicada: La génesis del Discurso del método
+technology
+  publicada: La amenaza oculta de los programas maliciosos autónomos con inteligencia artificial
+art
+  publicada: La construcción y evolución del Anfiteatro Flavio en Roma
+Lecturas nuevas: 13
