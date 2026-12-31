@@ -1,0 +1,45 @@
+{
+ "id": "63afc8a7fe868dda",
+ "categoryId": "world-history",
+ "title": "El auge y la transformación del Estado otomano",
+ "subtitle": "De un pequeño principado en Anatolia a un vasto imperio entre tres continentes",
+ "eventDate": "1288-1923",
+ "date": "2026-12-31T18:15:59.961Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "La historia del Imperio otomano comenzó con un grupo de pastores y comerciantes trashumantes en las estepas de Asia Central que terminaron por fundar uno de los Estados más poderosos del mundo. Conquistaron territorios en tres continentes y se convirtieron en el centro de las interacciones entre Oriente y Occidente durante seis siglos, hasta su disolución en el siglo XX.",
+ "sections": [
+  {
+   "title": "Los orígenes y la expansión inicial",
+   "body": "Los antepasados de los otomanos provenían de las estepas de Asia Central y se establecieron en Anatolia tras la decadencia de los selyúcidas. Después de la muerte del fundador Ertuğrul, su hijo Osmán I inició una campaña de expansión territorial que sentó las bases de un nuevo imperio.\n\nDurante los gobiernos de Orhan I y Murad I, los otomanos cruzaron hacia Europa y establecieron su capital en Adrianópolis. En esta etapa se consolidó el cuerpo de los jenízaros y se aplicó una política de tolerancia hacia los pueblos conquistados que aceptaban pagar tributos.\n\nLas victorias otomanas en los Balcanes alarmaron a las potencias europeas y motivaron la organización de cruzadas. A pesar de los intentos de contención por parte de reinos como el de Hungría, el avance turco culminó con la toma definitiva de Constantinopla en el año 1453."
+  },
+  {
+   "title": "Apogeo y organización clásica",
+   "body": "Bajo el mandato de sultanes como Selim I y Solimán el Magnífico, el imperio alcanzó su máxima extensión territorial y un gran desarrollo civil. Solimán consolidó la estabilidad interior, reformó la legislación y fomentó las artes, convirtiendo a Estambul en una metrópoli floreciente.\n\nPara administrar los vastos dominios, los gobernantes estructuraron un sistema en el que las comunidades no musulmanas, llamadas millet, gozaban de cierta autonomía bajo la guía de sus propios líderes religiosos elegidos o ratificados por el propio sultán.\n\nLa ubicación geográfica estratégica permitió a los otomanos controlar las rutas comerciales entre Europa y Asia. Ciudades como Venecia comerciaban activamente con el imperio, asegurando un periodo de gran prosperidad económica y superávit en las arcas públicas."
+  },
+  {
+   "title": "El inicio de las transformaciones y el sultanato de las mujeres",
+   "body": "Tras la muerte de Solimán el Magnífico en 1566, el imperio experimentó un cambio en su liderazgo con la llegada de monarcas menos preparados. La costumbre de enviar a los príncipes a gobernar provincias fue reemplazada por su encierro en el harén, lo que propició intrigas políticas."
+  },
+  {
+   "title": "Crisis administrativa y presión exterior",
+   "body": "A medida que las guerras de expansión dejaron de producir botines, el tesoro público entró en déficit. Para compensar la falta de fondos, la administración comenzó a adjudicar cargos públicos a cambio de sobornos, instalando un sistema de nepotismo que afectó la eficiencia del gobierno.\n\nEn las zonas rurales, el aumento de la población y el mal gobierno de los recaudadores de impuestos generaron miseria entre los campesinos. Muchos de ellos perdieron sus tierras y optaron por emigrar a las ciudades o unirse a bandas de bandoleros que desafiaban la autoridad central.\n\nAprovechando esta debilidad interna, las potencias vecinas como el Imperio de los Habsburgo y el naciente Imperio ruso comenzaron a arrebatar territorios a los otomanos, especialmente tras derrotas militares clave como el segundo sitio de Viena en 1683."
+  },
+  {
+   "title": "Reformas tardías y fin del imperio",
+   "body": "Ante la pérdida de prestigio y territorios a finales del siglo XVIII y principios del XIX, el Estado otomano emprendió un proceso de modernización conocido como el Tanzimat. A pesar de lograr una mayor organización interna, el imperio continuó sufriendo pérdidas territoriales en los Balcanes debido al nacionalismo.\n\nLos intelectuales intentaron liberalizar la sociedad mediante la Revolución de los Jóvenes Turcos en 1908, estableciendo una monarquía constitucional. Sin embargo, tras las guerras balcánicas, el régimen se radicalizó y llevó al imperio a participar en la Primera Guerra Mundial junto a las Potencias Centrales.\n\nLa derrota en la contienda mundial y la posterior ocupación de Constantinopla aceleraron la desintegración del imperio. Finalmente, el sultanato fue abolido en 1922 y los movimientos revolucionarios fundaron la República de Turquía en 1923, poniendo fin a la era otomana."
+  }
+ ],
+ "facts": [
+  "Los gobernantes de la dinastía osmanlí jamás utilizaron el nombre de Imperio turco para referirse a su Estado, denominación que sí empleaban sus contemporáneos.",
+  "Para evitar disputas dinásticas, los sultanes establecieron la práctica de ejecutar a todos los hermanos inmediatos tras subir al trono, una norma institucionalizada por Mehmed II.",
+  "Los turcos introdujeron en Europa diversos cultivos y costumbres, entre ellos el consumo de café, así como nuevas variedades de frutas como el albaricoque y el melón."
+ ],
+ "conclusion": "El Imperio otomano transitó desde un pequeño principado hasta convertirse en una potencia mundial que unió tradiciones de Oriente y Occidente. Aunque su estructura decayó por problemas administrativos, crisis militares y el auge de los nacionalismos, su legado marcó profundamente la historia y la configuración política de Europa oriental, el Próximo Oriente y el norte de África.",
+ "sources": [
+  {
+   "name": "Wikipedia: Imperio otomano (artículo destacado o bueno, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Imperio_otomano"
+  }
+ ]
+}

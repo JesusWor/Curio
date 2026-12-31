@@ -1,0 +1,45 @@
+{
+ "id": "939a4244d781dee5",
+ "categoryId": "geography",
+ "title": "El mar Caribe: naturaleza y territorio",
+ "subtitle": "Una revisión geográfica y cultural del océano americano",
+ "eventDate": "1492",
+ "date": "2026-12-31T17:53:30.823Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "El mar Caribe es una enorme porción marginal del océano Atlántico ubicada en América, limitada por las Antillas, América del Sur y Centroamérica. Esta cuenca destaca por albergar una gran diversidad de ecosistemas marinos, arrecifes de coral y manglares, además de una compleja estructura política y económica en la que sus países dependen fuertemente de los recursos del mar.",
+ "sections": [
+  {
+   "title": "Orígenes geológicos y configuración del territorio",
+   "body": "El mar Caribe se localiza a lo largo de la placa del Caribe y se originó hace entre 160 y 180 millones de años debido a una fractura horizontal que dividió el supercontinente Pangea durante la Era Mesozoica. Su superficie actual se divide en cinco cuencas oceánicas que están separadas por diferentes cadenas montañosas submarinas.\n\nLa región cuenta con la fosa de las Caimán, donde se alcanzan los puntos más profundos que llegan a los 7686 metros. A pesar de estas marcas, el cuerpo de agua se considera relativamente poco profundo si se compara con otros grandes océanos del planeta.\n\nLa dinámica geológica de la zona incluye una alta actividad volcánica en las Antillas Menores, provocada por la presión de la placa Sudamericana. Como consecuencia de esto, se han registrado eventos históricos graves, como la erupción volcánica del monte Pelée ocurrida en 1902."
+  },
+  {
+   "title": "Dinámica oceanográfica y corrientes marinas",
+   "body": "Las corrientes marinas del Caribe cumplen la función de transportar importantes volúmenes de agua desde el océano Atlántico hacia el noroeste, cruzando los pasos orientales de las Antillas Menores hasta desembocar en el golfo de México a través del canal de Yucatán.\n\nSe calcula que entre un 15 y un 20 por ciento del agua superficial que ingresa al Caribe proviene de los aportes de agua dulce de los grandes estuarios de los ríos Orinoco y Amazonas, los cuales son conducidos hacia el sector noroeste por la corriente Caribeña.\n\nEn el área comprendida entre Venezuela, Colombia y Nicaragua se genera una corriente circular que gira en sentido contrario a las manecillas del reloj. Este fenómeno es impulsado por las precipitaciones locales, lo que aporta nutrientes esenciales como nitrógeno y fósforo."
+  },
+  {
+   "title": "Hidrografía y grandes cuencas fluviales",
+   "body": "La vertiente hidrográfica del mar Caribe destaca por ser una de las más extensas a nivel mundial. El río de mayor longitud que desemboca en sus aguas es el Magdalena, el cual cruza el territorio colombiano a lo largo de aproximadamente 1540 kilómetros.\n\nAdemás del Magdalena, una gran diversidad de ríos tributan en este mar desde distintos países, como el Unare y el Tocuyo en Venezuela, el Atrato en Colombia, el Coco en la frontera de Honduras y Nicaragua, o el Cauto en Cuba.\n\nEn las desembocaduras de estos ríos se forman estuarios que generan condiciones ecológicas particulares, caracterizadas por una salinidad variable, aportes de materia orgánica y una importante acumulación de sedimentos que influyen en la productividad biológica."
+  },
+  {
+   "title": "Clima tropical y la temporada de huracanes",
+   "body": "El territorio caribeño experimenta un clima tropical marítimo que se mantiene moderado durante todo el año debido a la acción constante de los vientos alisios del noreste. Las temperaturas presentan variaciones estacionales muy reducidas en la región.\n\nLa cuenca se encuentra plenamente dentro de la zona atlántica de ciclones tropicales. La temporada oficial de huracanes se extiende de manera formal desde el 1 de junio hasta el 30 de noviembre, registrando su pico más alto de actividad entre los meses de agosto y octubre.\n\nLos ciclones representan la principal amenaza natural para la zona. Eventos de gran intensidad, como el huracán Irma de categoría 5 registrado en septiembre de 2017, han provocado daños graves tanto en la infraestructura humana como en los arrecifes coralinos."
+  },
+  {
+   "title": "Conservación y estado de los arrecifes de coral",
+   "body": "El mar Caribe resguarda aproximadamente el 9 por ciento de los arrecifes de coral existentes en el planeta, abarcando una superficie cercana a las 20 000 millas cuadradas. Entre ellos sobresale la Barrera del Arrecife de Belice, la cual forma parte del gran Sistema Arrecifal Mesoamericano.\n\nEstos ecosistemas se enfrentan a graves amenazas derivadas del incremento en la temperatura de las aguas marinas. Cuando las temperaturas superan los 30 grados centígrados durante periodos prolongados, las algas que proveen alimento y color a los corales mueren, lo que genera un proceso de blanqueamiento masivo.\n\nComo respuesta a la degradación ambiental, distintos países han adoptado medidas de protección. En 1986 entró en vigencia el protocolo de la convención para la protección y el desarrollo del ambiente marino, ratificado por 15 naciones para prohibir actividades humanas destructivas."
+  }
+ ],
+ "facts": [
+  "El lago de Maracaibo, conectado al Caribe a través del golfo de Venezuela, es el lago más grande de Sudamérica con una superficie de 13 820 kilómetros cuadrados.",
+  "La fauna del Caribe es endémica en un 42 por ciento de sus especies, destacando alrededor de 450 especies de peces y 500 especies de reptiles.",
+  "El navegante Américo Vespucio afirmó que el término indígena Charaibi significaba hombres sabios, término que posiblemente se usaba para describir a los europeos en su llegada."
+ ],
+ "conclusion": "El mar Caribe constituye un espacio geográfico, ecológico y cultural de relevancia internacional. Sus cuencas, corrientes y sistemas arrecifales forman una unidad compleja que enfrenta retos ambientales derivados del cambio climático y la actividad humana, lo que subraya la importancia de la cooperación regional para su preservación.",
+ "sources": [
+  {
+   "name": "Wikipedia: Mar Caribe (artículo destacado o bueno, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Mar_Caribe"
+  }
+ ]
+}

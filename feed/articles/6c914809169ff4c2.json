@@ -1,0 +1,45 @@
+{
+ "id": "6c914809169ff4c2",
+ "categoryId": "astronomy",
+ "title": "Los faros del cosmos: la física y el hallazgo de los púlsares",
+ "subtitle": "Cómo el giro vertiginoso de diminutas estrellas de neutrones transformó nuestra comprensión del universo",
+ "eventDate": "Julio de 1967",
+ "date": "2026-12-31T17:28:28.921Z",
+ "minutes": 6,
+ "generated": true,
+ "intro": "En julio de 1967, los astrónomos observaron un destello de radio tan rítmico que creyeron haber captado un mensaje de seres extraterrestres. La señal provenía en realidad de un cadáver estelar diminuto que gira a velocidades descomunales en la profundidad del espacio. Aquel hallazgo bautizó a los púlsares, estrellas de neutrones densas e hiperactivas que proyectan haces de radiación como faros marítimos. Estos astros singulares permiten investigar la materia bajo condiciones extremas que ningún laboratorio terrestre puede reproducir.",
+ "sections": [
+  {
+   "title": "Materia comprimida al límite de la física",
+   "body": "Un púlsar es una estrella de neutrones que se distingue por dos rasgos: posee un campo magnético muy potente y gira con gran rapidez. En la superficie, un punto puede desplazarse a velocidades de hasta 70 000 km/s. Debido a esta rotación tan acelerada, estos cuerpos celestes presentan un ensanchamiento en la zona de su ecuador, completando hasta cientos de vueltas en un solo segundo de tiempo.\n\nEl diámetro de estos objetos oscila entre 10 y 20 kilómetros, apenas el tamaño de una pequeña ciudad. Esta pequeñez resulta indispensable para su supervivencia. La fuerza centrífuga que experimentan por girar a ese ritmo es colosal, y únicamente la intensa gravedad que poseen, provocada por su alta densidad, evita que se desintegren por completo en el espacio interestelar durante el giro incesante.\n\nEn la superficie estelar, protones y electrones se desplazan alrededor del núcleo a velocidades vertiginosas, lo que genera un campo magnético de tremenda intensidad. Al combinarse con la densidad de la estrella, este entorno magnético succiona gas y polvo exterior. Las partículas foráneas caen aceleradas a ritmos extremos, describiendo trayectorias en espiral sumamente cerradas que desembocan directo en los polos magnéticos del astro."
+  },
+  {
+   "title": "La mecánica del efecto faro",
+   "body": "Los polos magnéticos de estas estrellas actúan como zonas de violencia mayúscula. Desde allí brotan chorros angostos de radiación en frecuencias de radio, rayos X o rayos gamma, funcionando a manera de cañones electromagnéticos dirigidos. En 2018 se registró un caso fuera de lo común: el púlsar RX J0806.4-4123 emitió radiación infrarroja, una propiedad única jamás detectada antes en ningún otro objeto similar conocido.\n\nPor causas que la ciencia todavía no comprende del todo, los polos magnéticos no coinciden con el eje de rotación estelar. Debido a este desalineamiento, los haces energéticos no se quedan estáticos, sino que barren el firmamento mientras la estrella da vueltas. Un observador situado en un punto fijo del espacio únicamente interceptará la radiación de forma fugaz, una sola vez en cada revolución.\n\nCuando el polo apunta temporalmente hacia la Tierra, nuestros instrumentos captan un destello breve de rayos X o radio, el cual desaparece una milésima de segundo después por el propio giro. Este ciclo regular se conoce como efecto faro. Si la rotación de la estrella se frena paulatinamente, el intervalo entre pulsos se alarga; aun así, su exactitud permite usarlos para calibrar relojes."
+  },
+  {
+   "title": "De sospecha alienígena a premio Nobel",
+   "body": "En julio de 1967, Jocelyn Bell y Antony Hewish captaron con un radiotelescopio pulsos breves y estrictamente periódicos con un compás de 1.33730113 s. La regularidad de la fuente PSR B1919+21 desconcertó tanto a los científicos que le asignaron la etiqueta preliminar LGM, alusiva a pequeños hombres verdes. No obstante, al hallar rápidamente otros 3 emisores semejantes a distintas frecuencias, confirmaron su origen natural.\n\nEl descubrimiento generó discrepancias históricas en la entrega de reconocimientos. En 1974, Hewish obtuvo el Premio Nobel de Física por el hallazgo y por concebir el modelo teórico correspondiente. No obstante, Jocelyn Bell, quien cursaba su posgrado bajo su tutela y advirtió inicialmente la señal de radio, quedó excluida del galardón. Décadas antes, en 1899, Nikola Tesla ya había registrado emisiones de radio semejantes sin interpretarlas.\n\nAl presente se han registrado más de 3200 púlsares. Sus giros abarcan desde fracciones mínimas de milisegundo hasta varios segundos, registrando una media de 0.82 s medida con exactitud de una parte en 100 millones. Entre ellos sobresale el púlsar de la Nebulosa del Cangrejo, PSR B0531+21, con ciclo de 0.033 s, ubicado donde astrónomos árabes y chinos presenciaron una supernova en 1054."
+  },
+  {
+   "title": "Sistemas binarios, rayos X y canibalismo estelar",
+   "body": "La atmósfera terrestre impide la llegada directa de los rayos X, de modo que estos púlsares se observan mediante detectores montados en satélites. Varios de ellos forman parte de sistemas binarios junto a estrellas jóvenes de clase O o B. La estrella principal expulsa radiación y viento estelar que resultan absorbidos por la compañera compacta, fenómeno que produce los rayos X, como ocurre en Cen X-3.\n\nExisten configuraciones binarias llamadas púlsares arañas, nombradas así por recordar el canibalismo sexual de ciertos arácnidos. En estos conjuntos, el púlsar desintegra o devora a su acompañante a causa de un viento de partículas cargadas que viajan a velocidades relativistas. Este viento violento, expulsado directamente por la estrella de neutrones, castiga de forma implacable la estructura física del astro vecino hasta consumirlo por completo.\n\nLa distinción entre estas parejas destructivas radica en la clase de estrella sometida. En las viudas negras, la acompañante devorada corresponde a una enana marrón o a un cuerpo compuesto de materia degenerada. En cambio, en los sistemas denominados lomos rojos, el objeto que padece el embate del viento relativista es una estrella evolucionada o una perteneciente a la secuencia principal que almacena abundante hidrógeno."
+  },
+  {
+   "title": "Mundos extrasolares y códigos astronómicos",
+   "body": "Los púlsares también albergan mundos lejanos. En torno a PSR B1257+12, que rota en 6.22 ms, se detectaron leves fluctuaciones de radio con oscilación de 0.7 ms. Los radioastrónomos Aleksander Wolszczan y Dale A. Frail interpretaron que la anomalía se debe a 3 planetas en órbitas casi circulares, situados a 0.2, 0.36 y 0.47 ua, con masas de 0.02, 4.3 y 3.9 masas terrestres.\n\nLa nomenclatura astronómica se modificó con el aumento de descubrimientos. Al inicio se unían las siglas del observatorio con la ascensión recta, como CP 1919. Después se fijó el acrónimo PSR junto a la ascensión y la declinación en grados. Cuando aparecen objetos sumamente próximos en el cielo, la convención agrega letras al final del código para diferenciarlos con claridad, como ocurrió con PSR 0021-72C.\n\nEl sistema contemporáneo añade una letra antes de la cifra: la B indica coordenadas relativas a 1950.0, mientras que la J señala la época 2000.0 e incorpora minutos de declinación para mayor precisión espacial. Los objetos catalogados antes de 1993 comúnmente retienen la denominación B, mientras que los púlsares identificados en años recientes disponen únicamente de un código J para señalar su posición exacta."
+  }
+ ],
+ "facts": [
+  "El púlsar PSR B0531+21, ubicado en la Nebulosa del Cangrejo, coincide con el punto exacto donde astrónomos árabes y chinos vieron una supernova en 1054, confirmando que estas estrellas de neutrones son remanentes de tales explosiones.",
+  "La regularidad de la primera señal descubierta en 1967 hizo pensar a Jocelyn Bell y Antony Hewish en un contacto con civilizaciones extraterrestres, por lo que llamaron a la fuente LGM, acrónimo de Little Green Men.",
+  "En 2018 se comprobó que el púlsar RX J0806.4-4123 emitía luz en el espectro infrarrojo, una cualidad nunca antes observada en ningún cuerpo celeste de este tipo."
+ ],
+ "conclusion": "Desde las desconcertantes señales de radio captadas en 1967 hasta el descubrimiento de mundos orbitando cadáveres estelares, los púlsares han demostrado ser laboratorios naturales incomparables. Sus diminutas dimensiones de apenas decenas de kilómetros encierran densidades y campos magnéticos capaces de devorar estrellas vecinas, impulsar partículas a velocidades relativistas y proporcionar patrones de rotación tan exactos que rivalizan con los mejores instrumentos de medición humana.",
+ "sources": [
+  {
+   "name": "Wikipedia: Púlsar (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/P%C3%BAlsar"
+  }
+ ]
+}
