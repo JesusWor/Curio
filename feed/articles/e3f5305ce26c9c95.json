@@ -1,0 +1,45 @@
+{
+ "id": "e3f5305ce26c9c95",
+ "categoryId": "inventions",
+ "title": "La historia del ábaco y los instrumentos de cálculo",
+ "subtitle": "Un recorrido por el origen y la evolución de una de las herramientas aritméticas más antiguas de la humanidad.",
+ "eventDate": "5000 años",
+ "date": "2027-01-01T19:04:56.377Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "El ábaco es un instrumento de cálculo de hace 5000 años que sirve para efectuar operaciones aritméticas sencillas y otras más complejas como calcular raíces. Su invención marcó un hito en la historia del pensamiento humano al ofrecer una superficie estructurada para procesar cantidades mediante cuentas y fichas deslizantes.",
+ "sections": [
+  {
+   "title": "Orígenes y etimología del instrumento",
+   "body": "La época de origen del ábaco se sitúa entre el 1000 a. C. y el 500 a. C., aunque existen indicios muy tempranos en diversas regiones del planeta. El vocablo tiene múltiples posibles orígenes etimológicos debatidos en diferentes lenguas antiguas.\n\nEn latín se empleaba abăcus, mientras que en griego se usaba abax o abakos, con el significado de superficie plana o tabla. Otras posibles raíces provienen del hebreo y del bereber relacionadas con el polvo y las semillas.\n\nLas semillas, junto con pequeñas varillas y guijarros llamados calculi en latín, fueron los primeros elementos empleados para realizar el cómputo en la historia humana, dando origen también a la palabra cálculo."
+  },
+  {
+   "title": "Evidencias arqueológicas y su paso por Europa",
+   "body": "Diversos testimonios escritos de la antigüedad muestran el uso de este tipo de herramientas. Autores como Demóstenes y Heródoto dejaron constancia de la necesidad de emplear piedras para realizar cálculos complejos que resultaban difíciles de efectuar de forma mental.\n\nEntre las evidencias físicas destacan el Vaso de Darío de 1851 y el tablero de Salamis descubierto en 1846, el cual es una pieza de mármol utilizada probablemente en Babilonia alrededor del 300 a. C.\n\nDurante la Edad Media, los mercaderes utilizaron el ábaco por todo el mundo árabe y Europa, aunque posteriormente fue reemplazado de manera gradual por la aritmética basada en los números indo-árabes."
+  },
+  {
+   "title": "Desarrollo y variantes en el continente asiático",
+   "body": "En China se descubrieron cuentas de cerámica con más de 3000 años de antigüedad que representan indicios tempranos. Con el paso de los siglos, el sistema evolucionó y se popularizó enormemente durante las dinastías Song, Yuan y Ming.\n\nEl modelo tradicional chino conocido como Suanpan se propagó hacia Corea en el 1400 y hacia Japón en el 1600, donde se diseñó una variante propia denominada Sorobán, caracterizada por tener una cuenta superior y cuatro inferiores.\n\nPor otra parte, en Rusia se desarrolló el schëty, un ábaco con una cubierta inclinada única y alambres provistos de cuentas de diez en diez, diseñado para usarse de forma vertical."
+  },
+  {
+   "title": "Modalidades de cálculo en el continente americano",
+   "body": "Las culturas prehispánicas también desarrollaron sistemas propios para registrar cantidades. El imperio incaico utilizó los quipus, que consistían en cuerdas anudadas de diversas maneras para transmitir noticias y contabilizar mensajes a gran velocidad.\n\nEn Mesoamérica, los mexicas idearon el nepohualtzintzin, un ábaco fabricado con madera, hilos y granos de maíz que también es conocido popularmente como la computadora azteca.\n\nEl uso de este dispositivo de cálculo mesoamericano cayó en desuso tras la conquista de México acontecida en el año 1521."
+  },
+  {
+   "title": "Pruebas modernas y miniaturización contemporánea",
+   "body": "La eficacia del ábaco frente a las máquinas modernas quedó demostrada el 12 de noviembre de 1946 en Tokio, durante una competencia patrocinada por el periódico del ejército estadounidense Stars and Stripes.\n\nEn dicho enfrentamiento, el experto japonés Kiyoshi Matsuzaki utilizó un ábaco tradicional para competir contra Thomas Nathan Wood, quien operaba una calculadora electromecánica. Matsuzaki resultó vencedor en cuatro de las cinco pruebas realizadas.\n\nAños más tarde, el 13 de noviembre de 1996, científicos del laboratorio de IBM en Suiza construyeron un ábaco molecular cuyas cuentas tienen un tamaño inferior a la millonésima parte de un milímetro, manipuladas mediante un microscopio."
+  }
+ ],
+ "facts": [
+  "En 1946, un experto en ábaco japonés venció a una calculadora electromecánica en cuatro de cinco pruebas de cálculo.",
+  "En 1996, científicos de IBM construyeron un ábaco molecular manipulado con un microscopio de efecto túnel cuyas cuentas miden menos de una millonésima parte de milímetro.",
+  "El imperio inca utilizó un sistema de cuerdas anudadas llamado quipu para transmitir mensajes y registrar cantidades a gran velocidad."
+ ],
+ "conclusion": "El ábaco ha demostrado ser uno de los instrumentos de cálculo más perdurables de la humanidad. Desde sus tempranos orígenes en superficies con polvo y guijarros hasta su adaptación en diversas culturas asiáticas y americanas, esta herramienta evolucionó constantemente y conservó su utilidad práctica frente a la llegada de las calculadoras modernas.",
+ "sources": [
+  {
+   "name": "Wikipedia: Ábaco (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/%C3%81baco"
+  }
+ ]
+}

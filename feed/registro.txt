@@ -1,43 +1,6 @@
-2027-01-01T18:31:17.812Z
-philosophy
-  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Vigilar_y_castigar
-  publicada: El orden geométrico de la libertad humana
-society
-  publicada: La voz aislada de Europa: el largo viaje del euskera
+2027-01-01T19:05:11.072Z
+inventions
+  publicada: La historia del ábaco y los instrumentos de cálculo
 psychology
   nada útil en Wikipedia (0 demasiado cortas)
-inventions
-  nada útil en Wikipedia (0 demasiado cortas)
-art
-  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Mezquita-catedral_de_C%C3%B3rdoba
-  publicada: El avance implacable del ejército de esqueletos en la tabla de Pieter Brueghel el Viejo
-world-history
-  publicada: Del campo de batalla a la ley de la no violencia: el ascenso de los Maurya
-economics
-  publicada: El control del taller: cómo los gremios gobernaron la economía antes del mercado libre
-geography
-  publicada: El mar de piedras y frío en el corazón de Asia
-environment
-  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/los-neandertales-retiraban-la-carne-de-sus-muertos-pero-no-como-alimento
-  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/el-pez-cebra-apunta-a-nuevas-regiones-del-adn-implicadas-en-malformaciones-oculares
-  nada útil en https://www.agenciasinc.es/feed/Tierra (1 demasiado cortas)
-  publicada: Viajeros sin retorno: la silenciosa propagación de especies invasoras
-technology
-  publicada: La cámara espacial que retrata el escudo invisible de la Tierra
-science
-  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/ahora-cuesta-mas-que-antes-que-toque-el-gordo-de-navidad
-  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/encuestas-recuentos-y-reparto-de-escanos-las-elecciones-en-la-clase-de-matematicas
-  nada útil en https://www.agenciasinc.es/feed/Ciencia (5 demasiado cortas)
-  publicada: La arquitectura fundamental de los elementos químicos
-latam-history
-  descartada (no pertenece al tema): https://es.wikipedia.org/wiki/Independencia_de_la_Argentina
-  publicada: El dominio español en Sudamérica
-events
-  publicada: La mutación del pensamiento: cuando Europa descifró el cosmos
-astronomy
-  descartada (la fuente no es adecuada): https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/
-  publicada: Un mes de observaciones astronómicas con la guía de la NASA
-feminism
-  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Kate_Millett
-  publicada: La protección integral contra la violencia de género en España
-Lecturas nuevas: 13
+Lecturas nuevas: 1
