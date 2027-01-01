@@ -1,0 +1,45 @@
+{
+ "id": "5306d57cce28c343",
+ "categoryId": "science",
+ "title": "La arquitectura fundamental de los elementos químicos",
+ "subtitle": "Un recorrido por la historia, estructura y evolución de la tabla periódica",
+ "eventDate": "1869",
+ "date": "2027-01-01T18:22:36.511Z",
+ "minutes": 5,
+ "generated": true,
+ "intro": "La tabla periódica de los elementos es una disposición de los elementos químicos en forma de tabla, ordenados por su número atómico, por su configuración de electrones y sus propiedades químicas. Este ordenamiento muestra tendencias periódicas como elementos con comportamiento similar en la misma columna.",
+ "sections": [
+  {
+   "title": "Orígenes y antecedentes históricos",
+   "body": "La historia de la tabla periódica se relaciona con diversos elementos de la física y química, destacando el descubrimiento de los elementos, el estudio de propiedades comunes y la noción de masa atómica. En los siglos XVII y XVIII se descubrieron diversos elementos nuevos y se consolidó la concepción moderna de elemento químico con las aportaciones de Antoine Lavoisier.\n\nA principios del siglo XIX, John Dalton desarrolló una concepción nueva del atomismo químico que permitía integrar la nueva definición de elemento y las leyes ponderales. Dalton empleó los conocimientos sobre proporciones de las sustancias para construir un sistema de masas atómicas relativas, estableciendo como unidad de referencia la masa de un átomo de hidrógeno.\n\nDurante el siglo XIX, los químicos buscaron un esquema de clasificación más preciso. Johann Wolfgang Döbereiner propuso las llamadas tríadas, agrupando elementos con propiedades análogas cuyos pesos atómicos guardaban relación aritmética. Posteriormente, otros investigadores como John Newlands con su ley de las octavas intentaron ordenar los elementos según el aumento de peso atómico."
+  },
+  {
+   "title": "La consolidación del modelo de Mendeléyev",
+   "body": "En 1869, el profesor de química ruso Dmitri Mendeléyev publicó su primera tabla periódica, colocando los elementos por orden creciente de sus masas atómicas y agrupándolos en períodos y familias con propiedades químicas similares. Julius Lothar Meyer publicó de forma independiente una versión basada en los volúmenes atómicos.\n\nEl reconocimiento de la tabla de Mendeléyev se debió a dos decisiones clave. La primera consistió en dejar huecos vacíos para predecir la existencia y las propiedades de elementos aún no descubiertos, como el galio y el germanio. La segunda fue alterar el riguroso orden de los pesos atómicos para agrupar correctamente a los elementos en familias químicas.\n\nEn 1913, Henry Moseley determinó experimentalmente la carga nuclear o número atómico de cada elemento mediante espectros de rayos X, demostrando que el orden de Mendeléyev correspondía al aumento del número atómico. Este descubrimiento resolvió las irregularidades previas y proporcionó la base científica actual para la ley periódica."
+  },
+  {
+   "title": "Estructura y organización actual",
+   "body": "La tabla periódica actual clasifica los elementos conocidos colocándolos de izquierda a derecha y de arriba abajo en orden creciente de sus números atómicos. Consta de siete hileras horizontales llamadas períodos, determinadas por el número de niveles energéticos de un átomo, y dieciocho columnas verticales llamadas grupos o familias.\n\nLos elementos de un mismo grupo poseen configuraciones electrónicas similares y la misma valencia en su capa más externa. Debido a esto, comparten propiedades químicas semejantes y muestran tendencias claras en el radio atómico, la energía de ionización y la electronegatividad al aumentar el número atómico a lo largo de la columna.\n\nAsimismo, la tabla periódica se divide en cuatro bloques según el orbital en el que reside el último electrón: s, p, d y f. De acuerdo con sus propiedades físicas y químicas generales, los elementos también se pueden clasificar en tres grandes categorías fundamentales que son los metales, los metaloides y los no metales."
+  },
+  {
+   "title": "Expansión y mecánica cuántica",
+   "body": "Durante el primer tercio del siglo XX, el desarrollo de la teoría de la mecánica cuántica permitió explicar la ley periódica a partir de la estructura electrónica de los átomos. Esto facilitó la integración de nuevos descubrimientos, como los gases nobles, las tierras raras y los elementos radiactivos que ampliaron significativamente el alcance de la tabla.\n\nEn 1945, Glenn Seaborg sugirió que los actínidos y lantánidos llenaban un subnivel f, lo que posteriormente le valió el Premio Nobel de Química. Paralelamente, la síntesis de elementos transuránicos en laboratorios continuó expandiendo los límites de la tabla a través de la obtención de sustancias altamente inestables y de corta vida media.\n\nLa Unión Internacional de Química Pura y Aplicada ha confirmado oficialmente en fechas recientes la incorporación de nuevos elementos que completan la séptima fila de la tabla periódica. Entre ellos se encuentran el nihonio, el moscovio, el teneso y el oganesón, cuyos nombres y símbolos oficiales fueron anunciados en noviembre de 2016."
+  },
+  {
+   "title": "Variantes y modelos alternativos",
+   "body": "A lo largo de los años se han publicado más de setecientas versiones alternativas de la tabla periódica debido a discusiones sobre su eficiencia y a la necesidad de ajustarla a formatos impresos. Algunos científicos han propuesto modelos tridimensionales, en espiral, piramidales o en forma de triángulo para destacar diferentes propiedades y relaciones entre los elementos.\n\nEntre las representaciones alternativas destaca la espiral continua de Theodor Benfey, diseñada con criterios pedagógicos para evitar saltos o elementos flotantes y adaptada para incluir nuevos elementos transuránicos. Otras propuestas como la tabla fractal buscan representar la continuidad de las características de los elementos mediante arcos radiales en lugar de columnas.\n\nLa existencia de múltiples formas de representación refleja el debate sobre si la periodicidad química posee una verdad subyacente objetiva o si es el resultado de interpretaciones humanas. Mientras que la tabla estándar sigue siendo la más utilizada por su equilibrio pedagógico, las variantes continúan explorando las diversas perspectivas físicas y químicas de los elementos."
+  }
+ ],
+ "facts": [
+  "La Unesco declaró el año 2019 como el Año Internacional de la Tabla Periódica de los Elementos Químicos para celebrar su centésimo cincuenta aniversario.",
+  "El químico Theodor Benfey diseñó una representación alternativa de la tabla periódica en forma de espiral continua, similar a un campo de fútbol, con el hidrógeno en el centro.",
+  "Se han ideado tablas periódicas en tres y hasta cuatro dimensiones, como la Tabla de Stowe creada en 1989 que emplea tres dimensiones espaciales y una de color."
+ ],
+ "conclusion": "La tabla periódica constituye el marco fundamental de la química moderna, integrando el conocimiento sobre la estructura atómica y las propiedades de la materia. Desde sus primeras clasificaciones basadas en pesos atómicos hasta los modelos cuánticos y las representaciones alternativas actuales, este sistema continúa evolucionando con el descubrimiento y la síntesis de nuevos elementos químicos.",
+ "sources": [
+  {
+   "name": "Wikipedia: Tabla periódica de los elementos (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Tabla_peri%C3%B3dica_de_los_elementos"
+  }
+ ]
+}

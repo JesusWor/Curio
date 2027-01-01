@@ -1,0 +1,45 @@
+{
+ "id": "22f4483aac813a01",
+ "categoryId": "astronomy",
+ "title": "Un mes de observaciones astronómicas con la guía de la NASA",
+ "subtitle": "Descubre los eventos celestes más destacados de enero, desde conjunciones planetarias hasta cráteres lunares y cometas.",
+ "eventDate": "Enero",
+ "date": "2027-01-01T18:30:02.716Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "El firmamento nocturno ofrece diversos espectáculos visuales que permiten a los aficionados a la astronomía observar planetas brillantes, lluvias de estrellas fugaces y cometas en movimiento utilizando herramientas accesibles.",
+ "sections": [
+  {
+   "title": "La posición privilegiada de Venus en la madrugada",
+   "body": "Al mirar hacia el sureste antes de que salga el Sol, es posible observar un punto muy brillante cerca de la Luna creciente, el cual corresponde al planeta Venus.\n\nLa causa de que este planeta solo sea visible durante unas pocas horas antes del amanecer o después del anochecer radica en que su órbita se encuentra más cerca del Sol que la de la Tierra.\n\nLos astrónomos denominan mayor elongación occidental al momento en que el planeta alcanza una distancia de unos 47 grados respecto al Sol, permitiendo que se eleve con suficiente tiempo sobre el horizonte antes del amanecer."
+  },
+  {
+   "title": "El paso anual de las Cuadrántidas",
+   "body": "Durante la noche del 3 al 4 de enero ocurre el punto máximo de la lluvia de estrellas de las Cuadrántidas, un fenómeno que se beneficia este año de una fase lunar que deja gran parte de la noche oscura.\n\nEl origen de estos destellos de luz se produce cuando la Tierra cruza los rastros de polvo dejados por un asteroide conocido como 2003 EH1, cuyos fragmentos se desintegran al entrar velozmente en la atmósfera terrestre.\n\nPara apreciar mejor este acontecimiento desde el hemisferio norte, los expertos sugieren buscar un sitio oscuro con vista despejada durante las horas previas al amanecer del 4 de enero."
+  },
+  {
+   "title": "Una superluna cercana y sus formaciones",
+   "body": "Al utilizar un telescopio y esperar a que el satélite gane altura, resulta posible enfocar la atención en su borde meridional para identificar cráteres específicos como Kircher y Schomberger.\n\nLa apariencia ovalada que adquieren estos cráteres cerca de los bordes contrasta con la forma más redonda de los ubicados en el centro, debido a la perspectiva en ángulo con la que se observan desde la Tierra."
+  },
+  {
+   "title": "La búsqueda del cometa Encke",
+   "body": "Los últimos días de enero brindan la oportunidad de localizar el cometa Encke en el cielo occidental, justo después de la puesta del Sol, situándose bajo en el horizonte.\n\nPara los observadores situados en el hemisferio norte, las noches comprendidas entre el 23 y el 25 de enero resultan adecuadas para intentar su avistamiento, aunque se requiere el uso obligatorio de un telescopio.\n\nEste cuerpo celeste tarda algo más de tres años en completar una vuelta alrededor del Sol y se observa como una mancha difusa entre las estrellas, la cual cambia de posición paulatinamente cada noche."
+  },
+  {
+   "title": "Participación comunitaria en la astronomía",
+   "body": "La difusión de estos acontecimientos astronómicos cuenta con el apoyo de diversas iniciativas de divulgación científica que acercan el conocimiento al público en general.\n\nLas agrupaciones de astrónomos aficionados colaboran activamente para difundir los proyectos y descubrimientos impulsados por las agencias espaciales mediante redes nacionales.\n\nAsimismo, existen herramientas interactivas disponibles para consultar el seguimiento diario de las misiones y la observación detallada de la superficie lunar a lo largo de todo el año."
+  }
+ ],
+ "facts": [
+  "Venus alcanza una separación máxima de unos 47 grados respecto al Sol en su mayor elongación occidental.",
+  "El asteroide 2003 EH1 es el responsable de dejar el rastro de polvo que genera la lluvia de las Cuadrántidas cada mes de enero.",
+  "El cometa Encke completa una órbita alrededor del Sol en un periodo ligeramente superior a tres años."
+ ],
+ "conclusion": "La observación del cielo nocturno durante enero expone eventos recurrentes como conjunciones planetarias, lluvias de meteoros y el tránsito de cometas, los cuales pueden ser estudiados mediante herramientas ópticas y mapas de referencia astronómica.",
+ "sources": [
+  {
+   "name": "NASA: What’s Up: January 2027 Skywatching Tips from NASA",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+  }
+ ]
+}
