@@ -1,0 +1,45 @@
+{
+ "id": "36ab91c7378d93e4",
+ "categoryId": "society",
+ "title": "La transformación doctrinal de la Iglesia católica durante el Concilio de Trento",
+ "subtitle": "Un recorrido histórico por el concilio que definió las bases de la Contrarreforma",
+ "eventDate": "1545-1563",
+ "date": "2027-01-02T16:32:03.615Z",
+ "minutes": 6,
+ "generated": true,
+ "intro": "La ciudad imperial de Trento fue el escenario elegido en 1545 para albergar un cónclave que marcaría el rumbo de la Iglesia católica durante los siguientes siglos. En medio de tensiones políticas y de la presión ejercida por el auge del protestantismo, diversas autoridades eclesiásticas y monarcas buscaron reorganizar la doctrina, la disciplina y las normas éticas de la institución en un proceso que se extendió, de forma discontinua, a lo largo de dieciocho años.",
+ "sections": [
+  {
+   "title": "Antecedentes y presiones políticas",
+   "body": "Desde 1518, los sectores protestantes de Alemania exigían la celebración de un concilio. El emperador Carlos I de España y V del Sacro Imperio intentó conciliar las diferencias entre católicos y reformistas para hacer frente a la amenaza de los turcos. Sin embargo, los esfuerzos en la Dieta de Worms en 1521 no lograron resolver las disputas, mientras que Martín Lutero acusó a Roma de tiranía y el emperador se comprometió por escrito a defender la fe católica.\n\nEl emperador presionó intensamente al papa Clemente VII para que convocara el cónclave, a lo cual el pontífice se mostró reacio. A pesar de los compromisos adquiridos en 1529, la oposición del legado papal en la Dieta de Augsburgo en 1530 retrasó el proyecto. No obstante, el principal obstáculo fue la firme negativa del rey Francisco I de Francia, ya que se requería el respaldo de la mayoría de los monarcas para asegurar el éxito de la reunión.\n\nAntes de que estallara esta crisis extrema, la Iglesia católica ya había intentado corregir sus deficiencias internas. En España, figuras como los cardenales Francisco Jiménez de Cisneros y Pedro González de Mendoza buscaron mejorar la moral de la institución nombrando obispos calificados y fundando centros educativos. En Italia surgió el Oratorio del Amor Divino en 1517, una asociación piadosa enfocada en el amor al prójimo, aunque estos esfuerzos previos resultaron insuficientes."
+  },
+  {
+   "title": "La convocatoria y el desarrollo de las sesiones",
+   "body": "Tras los intentos fallidos de los papas anteriores, fue Paulo III quien asumió el compromiso de unificar a los católicos. Tras intentar reunir el concilio en Mantua y Vicenza, lo convocó oficialmente en Trento el 13 de diciembre de 1545. A la primera sesión asistieron veinticinco obispos y cinco superiores generales, y las reuniones continuaron, con suspensiones esporádicas, hasta el 4 de diciembre de 1563.\n\nEl desarrollo del concilio se dividió en tres periodos principales bajo diferentes pontífices: Paulo III, Julio III y Pío IV. La asamblea sufrió múltiples traslados e interrupciones debido a brotes de peste, disputas militares y presiones políticas. Por ejemplo, en 1547 el concilio se trasladó temporalmente a Bolonia, y en 1552 una ofensiva militar liderada por el elector Mauricio de Sajonia obligó a suspenderlo nuevamente hasta el año 1562.\n\nEl emperador intentó que todas las partes estuvieran representadas e invitó reiteradamente a los protestantes ofreciéndoles salvoconductos. Sin embargo, debido a su previa excomunión, los delegados protestantes solo contaban con derecho a palabra y carecían de voto. Sumado a las escaramuzas militares y al complejo mapa político alemán, esto impidió la asistencia de representantes de la Reforma."
+  },
+  {
+   "title": "Definiciones doctrinales y relación con la fe",
+   "body": "En cuanto a los fundamentos de la fe y la revelación, el concilio abordó las discrepancias con los protestantes, quienes defendían el principio de la Sola Scriptura. La asamblea decretó que la revelación se contiene tanto en los libros escritos como en las tradiciones no escritas relativas a la fe y las costumbres, evitando detallar de forma específica cuáles prácticas eclesiásticas formaban parte directa de la Tradición constitutiva.\n\nLa institución reafirmó la validez de los siete sacramentos y la necesidad de conjuntar la fe con las buenas obras para alcanzar la salvación, restando crédito a la postura de Martín Lutero de que el hombre se salva únicamente mediante la fe. Asimismo, se opuso a la teoría de la predestinación defendida por Calvino, sosteniendo que el pecado original únicamente daña la naturaleza humana sin destruirla por completo.\n\nEl concilio también ratificó la existencia del purgatorio, la veneración de los santos y de las reliquias, y definió dogmáticamente la Eucaristía como un auténtico sacrificio expiatorio. Para unificar la liturgia, se abolieron los ritos eucarísticos locales más recientes y se estableció la Misa Tridentina como el rito general para toda la iglesia latina."
+  },
+  {
+   "title": "Reformas disciplinarias y formación del clero",
+   "body": "Con el fin de asegurar un clero más instruido y moral, el concilio implementó estrictas medidas disciplinarias. Se ordenó la creación de seminarios especializados destinados a la formación de los sacerdotes y se confirmó la obligatoriedad del celibato clerical, prohibiendo de manera definitiva el matrimonio de los sacerdotes y suprimiendo el concubinato en los eclesiásticos.\n\nEn el plano administrativo, el concilio eliminó prácticas cuestionadas como la venta de indulgencias y fortaleció la jerarquía eclesiástica al reafirmar enérgicamente la supremacía del papa como pastor universal de toda la Iglesia, consolidando de esta manera la unidad católica frente a las disidencias de la Reforma."
+  },
+  {
+   "title": "Mecanismos de control y censura",
+   "body": "Para asegurar la tutela de la doctrina y vigilar la moral en el mundo católico, el concilio reinstauró la práctica de la Inquisición, operando bajo la denominación de Santo Oficio. Esta herramienta de persecución de herejías demostró ser especialmente efectiva frente al avance del protestantismo en países como España, Portugal e Italia.\n\nAsimismo, en 1557 se creó el Índice de libros prohibidos para establecer una censura estricta contra la publicación de pensamientos considerados contrarios a la fe católica, lo que derivó en la quema de numerosas obras catalogadas como heréticas. Esta labor de control editorial fue encomendada posteriormente al Papa.\n\nComo parte de la consolidación de sus fuentes doctrinales, en 1592 se publicó una edición definitiva de la Biblia. Se reafirmó su rol como fuente de la revelación divina junto a la Tradición, negando la libre interpretación de los textos sagrados y reservando dicha labor exclusivamente al Papa y a los obispos."
+  }
+ ],
+ "facts": [
+  "Desde el Concilio de Trento se estableció la obligación de llevar registros parroquiales para documentar bautismos, confirmaciones, matrimonios, defunciones y entierros, aunque en algunos lugares como Givry ya existían registros previos desde el siglo XIV.",
+  "El cónclave papal experimentó breves periodos de duración extrema, como el papado de Marcelo II, quien falleció tras haber gobernado durante tan solo veintitrés días.",
+  "Durante el desarrollo de las sesiones en 1547, la propagación de una plaga obligó a trasladar temporalmente las reuniones desde la ciudad de Trento hasta Bolonia, aunque un sector de los obispos se negó a realizar el desplazamiento."
+ ],
+ "conclusion": "A pesar de no haber logrado la reunificación de la cristiandad frente a la escisión protestante, el Concilio de Trento significó una profunda transformación interna para la Iglesia católica. Al fijar con precisión los límites de la ortodoxia, reformar la disciplina eclesiástica y estructurar la formación de su clero, la asamblea consolidó las bases de la Contrarreforma y redefinió la autoridad doctrinal y jerárquica de la institución bajo el liderazgo papal.",
+ "sources": [
+  {
+   "name": "Wikipedia: Concilio de Trento (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Concilio_de_Trento"
+  }
+ ]
+}

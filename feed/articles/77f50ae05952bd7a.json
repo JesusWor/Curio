@@ -1,0 +1,45 @@
+{
+ "id": "77f50ae05952bd7a",
+ "categoryId": "environment",
+ "title": "La gran mortandad: el mayor desastre biológico de la Tierra",
+ "subtitle": "Un recorrido por el evento de extinción masiva que eliminó a la mayoría de las especies marinas y terrestres hace millones de años.",
+ "eventDate": "hace aproximadamente 250 millones de años",
+ "date": "2027-01-02T17:00:45.894Z",
+ "minutes": 4,
+ "generated": true,
+ "intro": "Imagina un planeta donde casi toda la vida desaparece de forma repentina. Hace 250 millones de años ocurrió la mayor extinción de la historia terrestre, un evento que marcó el límite entre los períodos Pérmico y Triásico, acabando con la gran mayoría de las especies marinas y de vertebrados terrestres, y dejando un panorama desolador que tardó eones en recuperarse.",
+ "sections": [
+  {
+   "title": "El misterio de las causas y la magnitud del daño",
+   "body": "Las causas exactas de esta enorme catástrofe biológica siguen siendo un misterio para la ciencia actual. Los expertos debaten diversas hipótesis sobre lo ocurrido, entre las que compiten un vulcanismo extremo, la posible caída de un gran asteroide y la liberación masiva de gases de efecto invernadero que se encontraban atrapados en los fondos de los océanos.\n\nAnte la magnitud de la destrucción, los investigadores consideran que las distintas especies debieron sufrir los efectos negativos de varios factores al mismo tiempo. Actualmente se contempla la posibilidad de una confluencia de elementos que convergieron para generar el evento más devastador que ha conocido la biosfera terrestre en toda su historia.\n\nLa velocidad con la que la vida logró recuperarse de este duro golpe es un tema muy discutido entre la comunidad científica. Algunos especialistas calculan que el proceso tardó cerca de 10 millones de años debido a la gravedad de la crisis y a la repetición periódica de condiciones ambientales adversas durante el Triásico Temprano."
+  },
+  {
+   "title": "Duración y escala global del fenómeno",
+   "body": "Durante mucho tiempo existió la creencia de que este proceso de extinción masiva fue sumamente gradual y se extendió a lo largo de varios millones de años. Sin embargo, nuevos indicios científicos demuestran que el evento en realidad duró menos de un millón de años, ubicándose entre hace 252,3 y 251,4 millones de años.\n\nNuevas pruebas obtenidas directamente de los estratos rocosos en Groenlandia muestran evidencias claras de una doble extinción. Los análisis señalan que la primera fase, que resultó ser mucho más suave, habría ocurrido unos nueve millones de años antes de que concluyera formalmente el período Pérmico."
+  },
+  {
+   "title": "El papel del vulcanismo extremo y los gases",
+   "body": "En la región de Siberia se registraron erupciones masivas que generaron inmensos flujos de basalto durante miles de años. Esta zona, conocida como las traps siberianas, albergó uno de los eventos volcánicos más grandes conocidos en los últimos 500 millones de años de historia geológica en la Tierra.\n\nLos cálculos basados en la enorme cantidad de lava emitida sugieren que se liberó suficiente dióxido de carbono como para elevar la temperatura del planeta en 5 grados centígrados. Asimismo, el vulcanismo provocó una severa contaminación en los océanos debido al incremento de las concentraciones de mercurio en aguas poco profundas.\n\nOtra teoría vinculada al vulcanismo sugiere que el calentamiento de los océanos descongeló depósitos de hidrato de metano ubicados en el fondo marino. Esto habría liberado a la atmósfera una cantidad adicional de metano capaz de subir las temperaturas otros 5 grados centígrados, explicando ciertos cambios en los niveles de carbono."
+  },
+  {
+   "title": "Sulfuro de hidrógeno y el posible impacto de un asteroide",
+   "body": "Por otro lado, en 2006 se descubrió un enorme cráter de impacto en la Tierra de Wilkes, en la Antártida, con un diámetro aproximado de 500 kilómetros. Los científicos especulan que este posible impacto de asteroide pudo haber contribuido de alguna manera a la gran crisis biológica y a la separación de algunas masas continentales.\n\nAunque la datación exacta de este cráter sigue bajo amplio margen de duda, se especula que el impacto pudo haber generado ondas sísmicas capaces de romper la corteza terrestre en las antípodas. Curiosamente, en aquel punto exacto se encontraban las traps siberianas, lo que sugeriría una conexión teórica entre el impacto y el vulcanismo."
+  },
+  {
+   "title": "La lenta reorganización y recuperación biótica",
+   "body": "Una vez superada la extinción, la estructura ecológica de la biosfera actual comenzó a evolucionar a partir de los taxones que lograron sobrevivir. En los ambientes marinos, la llamada fauna evolutiva moderna se convirtió en la fuerza dominante por encima de los viejos elementos de la fauna evolutiva paleozoica."
+  }
+ ],
+ "facts": [
+  "Durante la extinción masiva del Pérmico-Triásico desapareció aproximadamente el 81 por ciento de las especies marinas y el 70 por ciento de los vertebrados terrestres.",
+  "En la Antártida se localiza un cráter de impacto enterrado bajo el hielo con un diámetro de alrededor de 500 kilómetros.",
+  "El área cubierta por los flujos de basalto de las traps siberianas abarca actualmente unos 2 millones de kilómetros cuadrados."
+ ],
+ "conclusion": "La gran mortandad del Pérmico-Triásico representa el episodio más destructivo en la historia natural de nuestro planeta, alterando de forma definitiva el rumbo de la evolución biológica. Aunque las causas específicas y la velocidad exacta con la que ocurrió continúan siendo motivo de estudio y debate científico, el análisis de los estratos y fósiles revela la fragilidad de la vida ante crisis ambientales globales y la lenta pero constante capacidad de los ecosistemas para reorganizarse y prosperar de nuevo.",
+ "sources": [
+  {
+   "name": "Wikipedia: Extinción masiva del Pérmico-Triásico (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Extinci%C3%B3n_masiva_del_P%C3%A9rmico-Tri%C3%A1sico"
+  }
+ ]
+}

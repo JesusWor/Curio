@@ -1,0 +1,45 @@
+{
+ "id": "fde04c830c411149",
+ "categoryId": "astronomy",
+ "title": "El cometa Halley y su paso por el sistema solar",
+ "subtitle": "Historia, órbita y características del cometa más famoso de período corto",
+ "eventDate": "1986",
+ "date": "2027-01-02T17:41:24.103Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "El cometa Halley es un astro grande y brillante que orbita alrededor del Sol cada setenta y seis años en promedio. Se trata del único cometa de período corto visible a simple vista desde la Tierra que puede aparecer dos veces en una vida humana.",
+ "sections": [
+  {
+   "title": "Descubrimiento de la periodicidad",
+   "body": "El regreso del cometa al interior del sistema solar fue observado por astrónomos desde al menos el año 240 antes de Cristo. Diversos cronistas chinos, babilónicos y europeos medievales registraron apariciones como la de 1066, aunque en esos momentos no se reconoció que se trataba del mismo objeto celeste.\n\nLa predicción inicial de Edmund Halley señalaba el retorno para 1757, pero el avistamiento ocurrió hasta el 25 de diciembre de 1758 por el aficionado alemán Johann Georg Palitzsch. El retraso se debió a la atracción de Júpiter y Saturno, mientras que el propio Edmund Halley falleció en 1742 sin contemplar el retorno."
+  },
+  {
+   "title": "Apariciones históricas y registros",
+   "body": "Los cálculos matemáticos de Edmund Halley permitieron rastrear las primeras apariciones del cometa en los registros históricos. La lista de observaciones comienza en el año 239 antes de Cristo y abarca numerosos registros hasta su última observación en el año 1986."
+  },
+  {
+   "title": "Origen inusual en el sistema solar",
+   "body": "Los cometas de ciclo corto suelen proceder del cinturón de Kuiper con órbitas inferiores a 200 años, mientras que los de ciclo largo proceden de la nube de Oort y tardan miles de años. El cometa Halley resulta un caso inusual porque tiene un ciclo corto pero su origen se sitúa en la nube de Oort.\n\nLa explicación para este fenómeno es que el cometa Halley fue capturado originalmente por la atracción gravitatoria de los gigantes gaseosos. De esta manera, su órbita se acortó y quedó atrapado en el interior del sistema solar."
+  },
+  {
+   "title": "Órbita elíptica y retrógrada",
+   "body": "La órbita del cometa Halley se caracteriza por ser altamente elíptica con un foco ubicado en el Sol. Su distancia más cercana al Sol, conocida como el perihelio, se sitúa a 0.6 unidades astronómicas, lo que lo coloca entre las órbitas de Mercurio y Venus.\n\nPor otro lado, la distancia más lejana al Sol, llamada afelio, alcanza las 35.3 unidades astronómicas, una cifra cercana a la órbita de Plutón. Estas variaciones extremas forman parte de su ciclo orbital de entre 75 y 79 años.\n\nComo particularidad dentro de los cuerpos del sistema solar, la trayectoria del cometa Halley es retrógrada. Esto significa que orbita en dirección contraria a los planetas, con una inclinación de 18 grados respecto a la eclíptica."
+  },
+  {
+   "title": "Estructura y misiones espaciales",
+   "body": "Durante la aparición de 1986, varias sondas espaciales conocidas como la Halley Armada se encontraron con el cometa. Entre ellas destacaron las naves Vega 1 y 2, la Giotto, la Suisei, la Sakigake y la ISEE-3/ICE, las cuales proporcionaron las primeras observaciones detalladas de su núcleo.\n\nLas misiones espaciales apoyaron hipótesis antiguas como el modelo de bola de nieve sucia de Fred Lawrence Whipple. Las observaciones determinaron que el núcleo tiene forma de cacahuete con dimensiones aproximadas de 15 kilómetros de largo por 8 de ancho y 8 de alto.\n\nAsimismo, las sondas revelaron que la superficie está compuesta en gran parte por polvo y materiales no volátiles con una capa que retiene el calor. Al aproximarse al Sol, la temperatura se eleva y el núcleo emite toneladas de gas por segundo mediante la sublimación."
+  }
+ ],
+ "facts": [
+  "El cometa Halley tiene un albedo de aproximadamente un 4 por ciento, lo que significa que refleja tanta luz como el carbón y se comporta como un cuerpo negro a pesar de verse brillante desde la Tierra.",
+  "El núcleo del cometa realiza una rotación completa cada 52 horas, y su cara diurna presenta una actividad mucho mayor que su cara oscura al recibir los rayos solares.",
+  "El gas emitido por el cometa Halley al calentarse está compuesto principalmente por un 80 por ciento de vapor de agua, un 17 por ciento de monóxido de carbono y pequeños porcentajes de dióxido de carbono e hidrocarburos."
+ ],
+ "conclusion": "El estudio histórico y las misiones espaciales dedicadas al cometa Halley han permitido comprender la estructura y el comportamiento de los cuerpos celestes procedentes de la nube de Oort, consolidando la información científica sobre su órbita y su composición interna.",
+ "sources": [
+  {
+   "name": "Wikipedia: Cometa Halley (artículo destacado o bueno, CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Cometa_Halley"
+  }
+ ]
+}

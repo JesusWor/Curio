@@ -1,0 +1,52 @@
+{
+ "id": "329db02847f6cec5",
+ "categoryId": "economics",
+ "title": "La Revolución Keynesiana y el Pensamiento Macroeconómico",
+ "subtitle": "Un análisis de la obra central de John Maynard Keynes sobre empleo, interés y dinero.",
+ "eventDate": "1936",
+ "date": "2027-01-02T17:43:33.140Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "La obra más destacada del economista británico John Maynard Keynes transformó radicalmente el pensamiento económico durante una época marcada por las dificultades de la Gran Depresión. Publicado en 1936, el libro introdujo conceptos modernos sobre la demanda agregada y la intervención pública que desafiaron las teorías clásicas vigentes hasta entonces.",
+ "sections": [
+  {
+   "title": "El origen de una nueva perspectiva",
+   "body": "En medio de la Gran Depresión, el autor intentó infructuosamente influir en la opinión pública a comienzos de los años treinta, reflejando sus frustraciones en escritos previos. La teoría posterior representó un esfuerzo por modificar el pensamiento macroeconómico general imperante en aquella época.\n\nEl argumento central sostenía que el nivel de empleo dependía de tres factores principales: la propensión marginal a consumir, la eficiencia marginal del capital y la tasa de interés vigente."
+  },
+  {
+   "title": "La crítica a la ley de Say y los salarios",
+   "body": "El primer libro de la teoría rechaza abiertamente la ley de Say, la cual afirmaba que la oferta crea su propia demanda y que no podía existir sobreproducción industrial generalizada con pérdidas de empleo.\n\nMientras la escuela clásica consideraba que las distorsiones del mercado impedían el equilibrio del pleno empleo, Keynes interpretó dichas rigideces como parte del tejido económico cotidiano.\n\nLos trabajadores y las organizaciones sindicales resisten las presiones a la baja sobre los ingresos mediante convenios monetarios y legislación vigente, impidiendo la reducción salarial automática."
+  },
+  {
+   "title": "El papel de la demanda agregada y el consumo",
+   "body": "El argumento principal establece que el empleo está determinado por la demanda agregada y no por el precio del trabajo. Si la demanda total es menor que la producción, la economía debe contraerse."
+  },
+  {
+   "title": "La eficiencia marginal del capital y las expectativas",
+   "body": "Las opciones de inversión de los operadores económicos están fuertemente influenciadas por la eficiencia marginal del capital, definida como el rendimiento potencial en relación con el costo de reposición.\n\nLas expectativas a largo plazo introducen un grado considerable de incertidumbre, llevando a los inversores a proyectar las condiciones actuales hacia los periodos futuros.\n\nLa introducción de los mercados bursátiles y la separación entre la propiedad y la gestión empresarial fomentaron las inversiones pero incrementaron notablemente la inestabilidad debido a la especulación."
+  },
+  {
+   "title": "Dinero, preferencia por la liquidez y tasas de interés",
+   "body": "Frente a la teoría clásica que situaba a la tasa de interés como el precio que equilibraba el ahorro y la inversión, Keynes argumentó que esta variable equilibra la oferta y la demanda de dinero.\n\nLa demanda de dinero responde a diversos motivos, destacando el motivo de transacción, el motivo de precaución y el motivo especulativo frente a las fluctuaciones previstas.\n\nCuando las expectativas sobre la tasa futura de interés se vuelven unánimes o alcanzan niveles mínimos críticos, la preferencia por la liquidez puede volverse absoluta, limitando la política monetaria."
+  },
+  {
+   "title": "Intervención pública y política fiscal",
+   "body": "A pesar de su éxito inicial, la estanflación de la década de 1970 debilitó la aceptación del enfoque intervencionista debido a su complejidad y sus efectos inflacionarios."
+  },
+  {
+   "title": "Legado y evolución del keynesianismo",
+   "body": "A pesar de las críticas y de los cambios en la teoría económica, el enfoque keynesiano subsiste en la actualidad bajo la denominada Nueva Economía Keynesiana.\n\nLa corriente actual intenta combinar elementos de la economía neoclásica con las conclusiones fundamentales derivadas de la política macroeconómica planteada por Keynes."
+  }
+ ],
+ "facts": [
+  "El primer capítulo de la Teoría general es extremadamente breve y cuenta con apenas media página de extensión.",
+  "Como provocación teórica, Keynes sugirió que enterrar botellas o realizar obras parcialmente improductivas era preferible al desempleo masivo."
+ ],
+ "conclusion": "La obra de John Maynard Keynes redefinió los fundamentos de la macroeconomía al desplazar el foco analítico hacia la demanda agregada y el papel del sector público, dejando un legado teórico que continúa siendo debatido y adaptado en la economía contemporánea.",
+ "sources": [
+  {
+   "name": "Wikipedia: Teoría general del empleo, el interés y el dinero (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Teor%C3%ADa_general_del_empleo%2C_el_inter%C3%A9s_y_el_dinero"
+  }
+ ]
+}

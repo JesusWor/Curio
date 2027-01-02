@@ -1,0 +1,44 @@
+{
+ "id": "8fe410ba2c7895e8",
+ "categoryId": "inventions",
+ "title": "La evolución médica del marcapasos artificial",
+ "subtitle": "Un recorrido histórico por el desarrollo de la tecnología que regula el ritmo cardíaco",
+ "eventDate": "1899-2020",
+ "date": "2027-01-02T17:47:23.333Z",
+ "minutes": 5,
+ "generated": true,
+ "intro": "El marcapasos cardíaco artificial es un aparato generador de impulsos eléctricos que ralentizan la actividad eléctrica del corazón y, según su mecanismo, desencadenan impulsos eléctricos o no. Su desarrollo ha transformado la medicina moderna desde sus primeros experimentos a finales del siglo XIX hasta los diminutos dispositivos actuales.",
+ "sections": [
+  {
+   "title": "Primeros experimentos y origen del término",
+   "body": "A finales del siglo XIX, las investigaciones sobre la estimulación eléctrica del corazón sentaron las bases de lo que más tarde se convertiría en una revolución médica. En 1899, J. A. McWilliam informó sobre sus experimentos acerca de cómo la aplicación de un impulso eléctrico al corazón humano causaba una contracción ventricular. Estas observaciones iniciales demostraron que se podía provocar un ritmo cardíaco específico mediante impulsos eléctricos aplicados a intervalos regulares.\n\nAños más tarde, el doctor Mark C. Lidwell y el físico Edgar H. Booth inventaron un dispositivo portátil conectado a un punto de disparo en el corazón. Este aparato utilizaba electrodos, incluyendo una aguja que se clavaba en la cámara cardíaca. Posteriormente, en 1932, el fisiólogo Albert Hyman desarrolló un instrumento electromecánico con un motor de manivela al que denominó marcapasos artificial, término que se mantiene en la actualidad.\n\nEl avance inicial de estas investigaciones se vio interrumpido debido a la percepción pública y a la escasa aceptación social de la época. Existía la creencia generalizada de que se estaba interfiriendo con la naturaleza al intentar revivir a los muertos. Por esta razón, investigadores como Albert Hyman decidieron no publicar datos sobre el uso de su instrumento en humanos, temiendo la mala publicidad generada tanto por colegas médicos como por los periódicos."
+  },
+  {
+   "title": "Dispositivos externos y primeros prototipos",
+   "body": "Durante la década de 1950 se diseñaron marcapasos externos que utilizaban tubos de vacío para suministrar estimulación cardíaca transcutánea. John Alexander Hopps construyó un aparato basado en las observaciones de Wilfred Gordon Bigelow. Sin embargo, este equipo presentaba limitaciones prácticas importantes, ya que resultaba aparatoso, doloroso para los pacientes y conllevaba riesgos de electrocución al alimentarse directamente de la corriente alterna del tomacorriente.\n\nAnte las dificultades de los modelos anteriores, innovadores como Paul Zoll lograron reducir el tamaño de los dispositivos de estimulación transcutánea empleando baterías recargables. En paralelo, en 1957, el ingeniero Earl Bakken construyó un marcapasos externo que podía llevarse puesto. Este modelo transistorizado contaba con controles para ajustar el ritmo y el voltaje, y se conectaba a cables que atravesaban la piel del paciente hasta la superficie del miocardio."
+  },
+  {
+   "title": "La llegada de los marcapasos implantables",
+   "body": "El paso definitivo hacia la autonomía del paciente ocurrió con la creación de los dispositivos internos. La primera implantación clínica de un marcapasos de este tipo en un ser humano se realizó en 1958 en Suecia, a cargo del cirujano Åke Senning y utilizando un diseño de Rune Elmqvist. Aunque los primeros dispositivos experimentales fallaron a las pocas horas o días, el primer paciente receptor, Arne Larsson, recibió 26 marcapasos diferentes a lo largo de su vida y falleció en 2001.\n\nPor su parte, el ingeniero Wilson Greatbatch comenzó a fabricar marcapasos implantables a partir de abril de 1960 tras realizar pruebas en animales. Estos dispositivos introdujeron el uso de baterías de mercurio como fuente de energía y permitieron que el primer paciente en recibirlos viviera más de 18 meses. Con el tiempo, la incorporación de la celda de yoduro de litio consolidó un nuevo estándar de durabilidad y confiabilidad."
+  },
+  {
+   "title": "Innovaciones tecnológicas y seguridad",
+   "body": "A medida que avanzaba la década de 1960, los procedimientos quirúrgicos evolucionaron para mejorar la seguridad del paciente. La técnica de estimulación transvenosa se convirtió en el método preferido. Este procedimiento consistía en insertar un electrodo a través de una incisión en una vena y guiarlo mediante fluoroscopia hasta el ventrículo derecho, lo que redujo los inconvenientes de los métodos invasivos previos.\n\nUno de los principales problemas de los primeros dispositivos era la falta de durabilidad de las baterías de mercurio y la filtración de vapor de agua a través de la resina que protegía los circuitos. Este obstáculo se solucionó al incorporar una cubierta de metal herméticamente sellada con titanio, tecnología desarrollada inicialmente en Australia y Estados Unidos que se transformó en el estándar industrial a mediados de la década de 1970.\n\nCon el transcurso de los años, la tecnología continuó reduciendo el tamaño de los equipos y mejorando sus capacidades operativas. Los modelos modernos incorporan funciones avanzadas como la sincronización auriculoventricular, la modificación automática de la frecuencia de los latidos según la actividad corporal y el almacenamiento de datos sobre las alteraciones del ritmo cardíaco."
+  },
+  {
+   "title": "Tendencias recientes y futuro de la tecnología",
+   "body": "Los avances tecnológicos recientes han permitido desarrollar marcapasos con dimensiones extremadamente reducidas y procedimientos de colocación menos invasivos. En 2011, el ingeniero Jorge Reynolds Pombo proyectó que los futuros marcapasos medirían lo equivalente a un tercio de un grano de arroz, funcionarían sin baterías tradicionales y se recargarían con la propia energía del corazón.\n\nPosteriormente, en 2013, la empresa Medtronic presentó un marcapasos implantable del tamaño de un dedal. Debido a sus reducidas dimensiones, este dispositivo puede ser insertado mediante un catéter a través de una pequeña incisión en la pierna y dirigido directamente hacia el corazón, simplificando considerablemente la intervención quirúrgica.\n\nLa innovación en la implantación de estos dispositivos sigue avanzando en la actualidad. Como muestra de ello, en 2020 el Hospital Clínico de Valladolid realizó con éxito la colocación simultánea de un marcapasos sin cables y un desfibrilador subcutáneo en un mismo paciente en España, evidenciando el progreso continuo en la atención clínica."
+  }
+ ],
+ "facts": [
+  "El primer paciente portador de un marcapasos interno, Arne Larsson, utilizó 26 modelos diferentes de estos dispositivos a lo largo de su vida y falleció en 2001 a los 86 años.",
+  "En 1932, Albert Hyman utilizó un marcapasos electromecánico para intentar revivir animales de laboratorio, logrando recuperar con éxito a 14 de 43 especímenes."
+ ],
+ "conclusion": "El desarrollo del marcapasos cardíaco artificial refleja el esfuerzo conjunto de médicos, ingenieros y científicos a lo largo de más de un siglo. Desde los voluminosos equipos externos conectados a la corriente eléctrica hasta los dispositivos sin cables del tamaño de un dedal, esta tecnología ha evolucionado para ofrecer mayor seguridad, comodidad y esperanza de vida a quienes padecen alteraciones en el ritmo cardíaco.",
+ "sources": [
+  {
+   "name": "Wikipedia: Marcapasos cardíaco artificial (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Marcapasos_card%C3%ADaco_artificial"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "id": "fbf98bee4610ca1e",
+ "categoryId": "science",
+ "title": "La captura de la luz",
+ "subtitle": "El proceso bioquímico que impulsa la vida en la Tierra",
+ "eventDate": "1905",
+ "date": "2027-01-02T17:37:03.826Z",
+ "minutes": 3,
+ "generated": true,
+ "intro": "Bajo la luz del sol, las hojas de las plantas transforman materia inorgánica en sustancias orgánicas mediante un complejo mecanismo bioquímico. Este proceso milenario sostiene prácticamente toda la biomasa del planeta y ha fascinado a los científicos durante siglos.",
+ "sections": [
+  {
+   "title": "El interior de las células vegetales",
+   "body": "Los orgánulos encargados de llevar a cabo la fotosíntesis son los cloroplastos, estructuras verdes gracias al pigmento clorofila que se hallan en las células vegetales. En su interior contienen un medio interno llamado estroma y unos sáculos llamados tilacoides.\n\nDentro del estroma se localizan enzimas y componentes encargados de la transformación del dióxido de carbono. Por su parte, en las membranas de los tilacoides se ubican los complejos proteínicos que captan la energía lumínica y transportan electrones.\n\nSe diferencian dos tipos principales de procesos fotosintéticos según el dador de electrones utilizado. En la modalidad oxigénica el dador es el agua y se desprende oxígeno, mientras que en la anoxigénica el elemento liberado es azufre."
+  },
+  {
+   "title": "El camino histórico hacia el descubrimiento",
+   "body": "Durante la Antigua Grecia, el filósofo Aristóteles sugirió que la luz solar se relacionaba con el color verde de las hojas, aunque Teofrasto sostenía que el alimento venía de la tierra. Estas ideas fueron retomadas en el siglo XVII por Stephen Hales.\n\nEn el siglo XVIII, Joseph Priestley estableció la producción de oxígeno por los vegetales y descubrió que emitían dióxido de carbono en la penumbra. Posteriormente, Jan Ingenhousz demostró que este desprendimiento de oxígeno requería luz solar.\n\nAvanzado el siglo XIX, Sachs logró relacionar la presencia de clorofila con cuerpos subcelulares y formuló la ecuación básica de la fotosíntesis. Más tarde, Schimper dio el nombre de cloroplastos a dichos cuerpos coloreados."
+  },
+  {
+   "title": "La fase luminosa y la energía química",
+   "body": "La fase luminosa o fotoquímica comienza cuando la energía lumínica es absorbida por los pigmentos en las membranas tilacoidales. Esto provoca una corriente electrónica en el interior del cloroplasto a través de una cadena de transporte.\n\nMediante la fotofosforilación, la energía de los electrones se emplea en la síntesis indirecta de ATP y directa de NADPH. Los electrones cedidos por las clorofilas son repuestos mediante la oxidación del agua, generando oxígeno.\n\nEn la fotofosforilación acíclica intervienen los fotosistemas II y I, produciendo ATP, NADPH y oxígeno. En contraste, la fase cíclica utiliza de forma exclusiva el fotosistema I y genera únicamente ATP para subsanar el déficit de la fase anterior."
+  },
+  {
+   "title": "La fase oscura y la fijación del carbono",
+   "body": "La fase oscura, conocida correctamente como fase de fijación del carbono, no depende directamente de la luz. En el estroma del cloroplasto, el dióxido de carbono se une a la ribulosa-1,5-bifosfato gracias a la enzima RuBisCO.\n\nMediante el consumo de ATP y NADPH, el ácido resultante se reduce para regenerar ribulosa y sintetizar azúcares como la glucosa y la fructosa. Asimismo, se pueden producir compuestos orgánicos nitrogenados y con azufre.\n\nEn ambientes cálidos y secos, algunas plantas desarrollan adaptaciones como la vía C4 o el metabolismo ácido de las crasuláceas para evitar la pérdida excesiva de agua y reducir los efectos negativos de la fotorrespiración."
+  },
+  {
+   "title": "Factores externos y fotosíntesis artificial",
+   "body": "En el ámbito tecnológico, existen numerosos proyectos destinados a la reproducción artificial de la fotosíntesis para capturar energía solar a gran escala. A lo largo de las décadas se han fabricado cloroplastos artificiales y sistemas con clorofila sintética.\n\nAsimismo, se han desarrollado dispositivos fotovoltaicos como las células de Grätzel, cuyos mecanismos de transferencia electrónica imitan los procesos naturales de las plantas, aunque su eficiencia industrial sigue siendo objeto de investigación."
+  }
+ ],
+ "facts": [
+  "Se han descubierto animales excepcionales como la babosa marina Elysia chlorotica, que almacena cloroplastos de algas en su aparato digestivo para realizar la fotosíntesis.",
+  "La salamandra Ambystoma maculatum establece una relación simbiótica con el alga Oophila amblystomatis, la cual aporta oxígeno al embrión mediante la fotosíntesis dentro del huevo.",
+  "A comienzos de 2009 se publicó un estudio que fechó la existencia de fotosíntesis oxigénica desde hace más de 3460 millones de años, a partir del hallazgo de pequeños cristales de hematites en Australia."
+ ],
+ "conclusion": "La fotosíntesis representa uno de los procesos bioquímicos más complejos e indispensables para el mantenimiento de la vida en la Tierra. Desde las investigaciones históricas hasta los modernos intentos de reproducción artificial, este mecanismo continúa siendo objeto de estudio para comprender y aprovechar la conversión de la energía solar en materia orgánica.",
+ "sources": [
+  {
+   "name": "Wikipedia: Fotosíntesis (CC BY-SA 4.0)",
+   "url": "https://es.wikipedia.org/wiki/Fotos%C3%ADntesis"
+  }
+ ]
+}

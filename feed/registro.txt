@@ -1,4 +1,43 @@
-2027-01-01T20:48:30.611Z
+2027-01-02T17:47:23.334Z
+society
+  publicada: La transformación doctrinal de la Iglesia católica durante el Concilio de Trento
+geography
+  publicada: La gran cuenca en forma de ese que transformó al planeta
+environment
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/los-neandertales-retiraban-la-carne-de-sus-muertos-pero-no-como-alimento
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/el-pez-cebra-apunta-a-nuevas-regiones-del-adn-implicadas-en-malformaciones-oculares
+  nada útil en https://www.agenciasinc.es/feed/Tierra (1 demasiado cortas)
+  publicada: La gran mortandad: el mayor desastre biológico de la Tierra
+events
+  descartada (texto sin tildes): https://es.wikipedia.org/wiki/Cruzada_albigense
+  publicada: El nacimiento del Estado moderno en Westfalia
+feminism
+  publicada: La primera ministra de la historia y su revolución femenina
+philosophy
+  publicada: El misterio del gusto y la naturaleza en Immanuel Kant
+art
+  publicada: Las múltiples vidas de El grito de Edvard Munch
+world-history
+  publicada: El maestro rural que soñó ser el hermano de Jesucristo
+science
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/ahora-cuesta-mas-que-antes-que-toque-el-gordo-de-navidad
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Opinion/encuestas-recuentos-y-reparto-de-escanos-las-elecciones-en-la-clase-de-matematicas
+  nada útil en https://www.agenciasinc.es/feed/Ciencia (5 demasiado cortas)
+  publicada: La captura de la luz
+astronomy
+  descartada (la fuente no es adecuada): https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/
+  descartada (la fuente no es adecuada): https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/
+  nada útil en https://www.nasa.gov/news-release/feed/ (5 demasiado cortas)
+  publicada: El cometa Halley y su paso por el sistema solar
 psychology
   nada útil en Wikipedia (0 demasiado cortas)
-Lecturas nuevas: 0
+economics
+  publicada: La Revolución Keynesiana y el Pensamiento Macroeconómico
+latam-history
+  publicada: La Cristiada y el conflicto entre la Iglesia y el Estado
+technology
+  descartada (la fuente no es adecuada): https://www.agenciasinc.es/Noticias/desaparece-la-mancha-oleosa-del-buque-con-7-000-toneladas-de-gasoleo-mientras-se-estudia-su-remolque
+  publicada: Cultivo celular en el laboratorio para la producción de carne bovina
+inventions
+  publicada: La evolución médica del marcapasos artificial
+Lecturas nuevas: 14
